@@ -1,0 +1,801 @@
+id,airline,source,destination,price,time,duration,stops,baggage,cancellation_policy,terminal,amenities
+SP-202,SpiceJet,Mangalore,Chennai,5119,12:15,1h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AK-502,Akasa Air,Surat,Hyderabad,11149,06:45,2h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Extra Legroom, Lounge Access"
+IN-118,IndiGo,Mysore,Haridwar,4643,03:00,3h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+IN-952,IndiGo,Kochi,Agra,10639,10:30,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Free Meal, Extra Legroom"
+AI-863,Air India,Hyderabad,Jaipur,8246,20:00,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Extra Legroom, Priority Check-in"
+IN-650,IndiGo,Dehradun,Vadodara,7328,02:00,4h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AI-767,Air India,Nashik,Gangtok,9826,05:00,2h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+VI-634,Vistara,Bhopal,Goa,10618,10:45,1h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Priority Check-in"
+VI-429,Vistara,Kochi,Port Blair,9222,03:00,3h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Extra Legroom"
+IN-738,IndiGo,Amritsar,Mysore,14680,09:30,1h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AI-568,Air India,Raipur,Kochi,6409,11:30,4h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Free Meal, Extra Legroom"
+ST-544,Star Air,Trichy,Jaipur,11151,10:15,4h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Extra Legroom"
+AI-175,Air India,Vijayawada,Indore,15006,20:45,1h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+ST-936,Star Air,Bhopal,Ludhiana,10248,00:00,2h 55m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AI-910,Air India,Coimbatore,Hyderabad,5190,02:00,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+IN-443,IndiGo,Guwahati,Raipur,3947,22:00,4h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+IN-972,IndiGo,Mangalore,Visakhapatnam,8278,14:45,1h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Free Meal, Lounge Access"
+AK-809,Akasa Air,Patna,Thiruvananthapuram,3975,22:00,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Free Meal, Priority Check-in"
+AK-265,Akasa Air,Chennai,Goa,7092,16:15,1h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Priority Check-in, Free Meal"
+VI-363,Vistara,Vadodara,Bhopal,7901,19:00,2h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+IN-431,IndiGo,Manali,Agra,13256,06:30,2h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AL-137,Alliance Air,Kozhikode,Ahmedabad,12837,20:15,1h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AK-484,Akasa Air,Visakhapatnam,Trichy,11296,07:00,2h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Free Meal"
+AK-258,Akasa Air,Patna,Ludhiana,6143,20:30,3h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AI-910,AirAsia India,Amritsar,Nashik,8915,12:30,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AK-579,Akasa Air,Trichy,Varanasi,11900,00:15,1h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Priority Check-in"
+IN-810,IndiGo,Gwalior,Varanasi,14745,06:45,2h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+VI-605,Vistara,Vijayawada,Udaipur,5466,18:30,1h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+ST-653,Star Air,Shimla,Gangtok,7386,12:00,2h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AL-939,Alliance Air,Srinagar,Jaisalmer,12819,22:45,3h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+AI-938,AirAsia India,Guwahati,Hampi,13110,13:30,3h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+VI-948,Vistara,Mumbai,Vijayawada,3754,08:15,4h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AK-950,Akasa Air,Manali,Rishikesh,6768,06:45,2h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+ST-311,Star Air,Mangalore,Mysore,12644,10:30,4h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AK-931,Akasa Air,Haridwar,Jodhpur,3395,06:15,3h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Free Meal, Priority Check-in"
+AK-220,Akasa Air,Pune,Gwalior,3945,15:30,1h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Lounge Access, Free Meal"
+ST-485,Star Air,Kochi,Port Blair,11461,03:00,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Lounge Access, Free Meal"
+VI-301,Vistara,Jaipur,Mysore,12062,04:00,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AL-791,Alliance Air,Madurai,Kozhikode,5944,09:30,3h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Extra Legroom, Lounge Access"
+VI-101,Vistara,Pune,Gwalior,5372,03:15,2h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Priority Check-in, Free Meal"
+ST-358,Star Air,Thiruvananthapuram,Hampi,9813,07:30,2h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Free Meal"
+IN-593,IndiGo,Lucknow,Kochi,4820,03:30,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Lounge Access, Extra Legroom"
+VI-608,Vistara,Bhopal,Surat,9783,08:00,3h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Free Meal, Extra Legroom"
+AL-636,Alliance Air,Guwahati,Varanasi,3059,03:00,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AI-789,Air India,Madurai,Kochi,7028,08:30,2h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+SP-493,SpiceJet,Visakhapatnam,Bhubaneswar,9853,21:15,2h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+ST-974,Star Air,Ranchi,Guwahati,11310,18:45,4h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Free Meal"
+AK-393,Akasa Air,Ahmedabad,Bhopal,5194,02:30,2h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AI-436,Air India,Kolkata,Guwahati,3682,23:45,2h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Lounge Access, Free Meal"
+AI-623,Air India,Lucknow,Kozhikode,5861,02:00,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+IN-843,IndiGo,Agra,Jodhpur,7653,20:45,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Extra Legroom, Lounge Access"
+AI-716,Air India,Visakhapatnam,Hyderabad,4289,23:45,1h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Extra Legroom, Free Meal"
+SP-157,SpiceJet,Chandigarh,Tirupati,10596,02:15,1h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+SP-882,SpiceJet,Mumbai,Jodhpur,9324,22:45,1h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AL-796,Alliance Air,Chennai,Rishikesh,10136,16:00,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Lounge Access, Free Meal"
+AI-709,Air India,Visakhapatnam,Shimla,11012,19:15,4h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+SP-397,SpiceJet,Aurangabad,Coimbatore,3549,03:15,1h 20m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Free Meal"
+AI-206,Air India,Ahmedabad,Gangtok,4170,17:00,1h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Lounge Access, Extra Legroom"
+AI-244,AirAsia India,Chandigarh,Mangalore,13697,09:30,2h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Lounge Access, Priority Check-in"
+AI-299,AirAsia India,Chennai,Surat,13949,08:30,3h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+IN-725,IndiGo,Coimbatore,Dehradun,12128,09:45,2h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+IN-624,IndiGo,Chandigarh,Kochi,8682,04:15,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AI-280,AirAsia India,Manali,Coimbatore,4740,13:30,4h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+SP-941,SpiceJet,Vadodara,Bangalore,13646,06:00,3h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+SP-696,SpiceJet,Srinagar,Thiruvananthapuram,6808,16:00,1h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+IN-721,IndiGo,Chennai,Coimbatore,7848,01:30,3h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AI-709,AirAsia India,Kozhikode,Kolkata,9729,07:45,1h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Free Meal, Priority Check-in"
+VI-704,Vistara,Shimla,Varanasi,10777,20:00,3h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+ST-476,Star Air,Kochi,Ludhiana,3010,12:30,2h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Priority Check-in, Extra Legroom"
+IN-737,IndiGo,Patna,Jodhpur,6463,08:00,2h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Priority Check-in, Extra Legroom"
+AL-925,Alliance Air,Dehradun,Srinagar,9511,13:15,2h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Priority Check-in, Extra Legroom"
+SP-216,SpiceJet,Indore,Mysore,6597,11:30,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+IN-271,IndiGo,Ranchi,Delhi,5957,04:15,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+IN-439,IndiGo,Manali,Ranchi,4177,04:15,3h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Priority Check-in, Extra Legroom"
+AI-369,Air India,Ahmedabad,Visakhapatnam,9546,20:45,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AI-604,Air India,Jodhpur,Indore,11610,06:00,1h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+IN-892,IndiGo,Trichy,Haridwar,11151,08:30,4h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Free Meal"
+VI-938,Vistara,Thiruvananthapuram,Chandigarh,11759,21:45,3h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Priority Check-in, Lounge Access"
+VI-562,Vistara,Port Blair,Mumbai,12298,17:15,4h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Free Meal, Priority Check-in"
+AK-172,Akasa Air,Surat,Darjeeling,11640,09:15,1h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AK-530,Akasa Air,Gangtok,Varanasi,10501,14:15,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+ST-605,Star Air,Lucknow,Tirupati,4473,05:45,4h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AL-894,Alliance Air,Patna,Vadodara,9229,06:30,4h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Lounge Access, Extra Legroom"
+AL-280,Alliance Air,Ahmedabad,Chennai,5348,16:15,1h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AI-255,Air India,Pune,Bangalore,14996,08:00,1h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Lounge Access, Free Meal"
+ST-866,Star Air,Chandigarh,Bangalore,12226,21:00,4h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+VI-922,Vistara,Srinagar,Mangalore,15368,02:00,3h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Free Meal, Lounge Access"
+AL-852,Alliance Air,Chennai,Kolkata,13444,09:15,1h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+SP-606,SpiceJet,Trichy,Haridwar,10987,14:30,3h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Free Meal, Lounge Access"
+AK-658,Akasa Air,Goa,Raipur,7773,22:30,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AI-426,AirAsia India,Thiruvananthapuram,Dehradun,8091,21:15,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+AK-669,Akasa Air,Gwalior,Mangalore,5039,15:00,4h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Priority Check-in, Free Meal"
+AL-947,Alliance Air,Manali,Bangalore,5400,03:30,3h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AI-329,AirAsia India,Vijayawada,Delhi,5827,02:15,2h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Lounge Access, Free Meal"
+AI-793,AirAsia India,Pune,Manali,7547,01:45,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AK-116,Akasa Air,Mumbai,Ahmedabad,14817,22:15,2h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+VI-845,Vistara,Surat,Chandigarh,6663,19:15,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Priority Check-in"
+VI-912,Vistara,Amritsar,Jodhpur,5302,19:30,1h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AL-639,Alliance Air,Pune,Bhopal,14365,07:00,1h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+IN-782,IndiGo,Varanasi,Visakhapatnam,12394,21:00,3h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Priority Check-in, Extra Legroom"
+SP-125,SpiceJet,Goa,Nashik,10652,14:00,3h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+SP-929,SpiceJet,Raipur,Surat,8907,16:15,3h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Extra Legroom, Free Meal"
+AL-636,Alliance Air,Vijayawada,Chennai,11161,17:45,4h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+IN-969,IndiGo,Aurangabad,Jaipur,9739,21:45,2h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+SP-982,SpiceJet,Haridwar,Lucknow,12583,00:00,4h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Priority Check-in"
+IN-963,IndiGo,Varanasi,Vadodara,2700,15:00,4h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AK-102,Akasa Air,Vadodara,Ludhiana,10610,01:15,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+ST-748,Star Air,Jodhpur,Mysore,11391,16:45,3h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AL-987,Alliance Air,Lucknow,Bhubaneswar,7823,22:30,2h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Free Meal, Extra Legroom"
+AK-907,Akasa Air,Vijayawada,Mangalore,10639,22:45,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Free Meal"
+AI-520,Air India,Agra,Indore,6953,02:00,4h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+SP-619,SpiceJet,Agra,Nagpur,3266,20:45,1h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AI-131,AirAsia India,Varanasi,Visakhapatnam,3791,08:00,1h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Lounge Access, Free Meal"
+SP-285,SpiceJet,Amritsar,Gangtok,12055,12:15,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Priority Check-in, Extra Legroom"
+IN-788,IndiGo,Manali,Nagpur,11746,12:15,2h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Free Meal, Lounge Access"
+IN-568,IndiGo,Raipur,Ludhiana,13044,00:30,3h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Priority Check-in, Lounge Access"
+ST-966,Star Air,Shimla,Bangalore,6402,07:15,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AI-298,Air India,Chandigarh,Bhopal,13275,10:00,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Free Meal, Extra Legroom"
+SP-940,SpiceJet,Mumbai,Hampi,11472,13:00,3h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Free Meal, Extra Legroom"
+AI-613,Air India,Mysore,Thiruvananthapuram,15138,22:30,1h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Lounge Access, Free Meal"
+AI-952,Air India,Indore,Kolkata,7478,05:30,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Lounge Access, Free Meal"
+AI-698,Air India,Mysore,Nagpur,10214,04:30,3h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+IN-989,IndiGo,Patna,Surat,13881,12:00,2h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Lounge Access, Priority Check-in"
+AI-325,AirAsia India,Ahmedabad,Haridwar,13542,06:45,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Priority Check-in, Free Meal"
+SP-552,SpiceJet,Madurai,Rishikesh,11296,08:45,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Extra Legroom, Lounge Access"
+VI-698,Vistara,Ranchi,Hampi,3641,10:00,2h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Lounge Access, Priority Check-in"
+AI-386,Air India,Vijayawada,Mysore,7803,20:30,3h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+IN-821,IndiGo,Kozhikode,Bangalore,14780,08:30,1h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Extra Legroom, Lounge Access"
+IN-671,IndiGo,Port Blair,Udaipur,9821,19:30,1h 55m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Extra Legroom, Priority Check-in"
+AI-177,AirAsia India,Port Blair,Gwalior,8073,20:15,1h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+SP-329,SpiceJet,Chennai,Srinagar,8503,10:00,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+ST-601,Star Air,Manali,Jaipur,3183,16:00,2h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Free Meal, Lounge Access"
+AK-531,Akasa Air,Udaipur,Ahmedabad,5695,19:00,2h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+VI-901,Vistara,Chennai,Aurangabad,7357,08:30,4h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Lounge Access, Extra Legroom"
+AL-799,Alliance Air,Raipur,Jaisalmer,12506,17:30,1h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AI-554,Air India,Delhi,Tirupati,14892,00:00,4h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AK-944,Akasa Air,Ranchi,Visakhapatnam,10224,02:30,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Free Meal, Priority Check-in"
+AL-178,Alliance Air,Ahmedabad,Darjeeling,8373,15:00,3h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Lounge Access, Extra Legroom"
+SP-625,SpiceJet,Hyderabad,Haridwar,12266,23:30,2h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Lounge Access, Extra Legroom"
+ST-640,Star Air,Mangalore,Manali,6561,11:00,4h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Extra Legroom, Priority Check-in"
+ST-168,Star Air,Haridwar,Indore,2978,08:30,1h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Priority Check-in, Free Meal"
+AL-221,Alliance Air,Coimbatore,Mysore,9180,18:30,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Free Meal"
+ST-692,Star Air,Tirupati,Mysore,2641,23:30,2h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AL-123,Alliance Air,Aurangabad,Patna,8764,22:30,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Lounge Access"
+AI-993,AirAsia India,Coimbatore,Nagpur,13028,13:30,4h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+SP-861,SpiceJet,Guwahati,Kozhikode,2685,23:15,3h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+IN-150,IndiGo,Jaisalmer,Gwalior,12054,16:30,4h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Priority Check-in, Free Meal"
+AL-938,Alliance Air,Srinagar,Hampi,6541,08:45,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AL-545,Alliance Air,Ahmedabad,Mysore,14638,13:30,4h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+ST-227,Star Air,Mumbai,Hyderabad,3123,15:00,3h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Lounge Access, Extra Legroom"
+AI-701,Air India,Goa,Dehradun,7999,02:30,1h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Extra Legroom"
+AL-891,Alliance Air,Raipur,Pune,9129,11:30,3h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Free Meal, Priority Check-in"
+SP-798,SpiceJet,Shimla,Port Blair,4862,18:15,1h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Extra Legroom, Free Meal"
+VI-919,Vistara,Port Blair,Coimbatore,9627,19:45,3h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Free Meal, Extra Legroom"
+AI-697,AirAsia India,Vadodara,Shimla,12282,01:00,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AL-559,Alliance Air,Nashik,Goa,12173,04:00,3h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+AK-557,Akasa Air,Nagpur,Goa,12246,07:00,2h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Lounge Access"
+AL-852,Alliance Air,Nashik,Gwalior,10943,05:00,3h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+ST-938,Star Air,Agra,Kochi,12871,18:00,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Extra Legroom, Lounge Access"
+AL-888,Alliance Air,Srinagar,Madurai,5696,17:30,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AL-928,Alliance Air,Kochi,Nagpur,3654,22:15,4h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Priority Check-in, Extra Legroom"
+SP-196,SpiceJet,Vadodara,Nagpur,9486,04:45,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AI-185,Air India,Bhubaneswar,Gangtok,12280,05:30,1h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Priority Check-in, Lounge Access"
+VI-534,Vistara,Srinagar,Ahmedabad,13264,11:00,1h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Lounge Access, Priority Check-in"
+AK-203,Akasa Air,Bangalore,Surat,14771,06:00,1h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Free Meal, Priority Check-in"
+AK-627,Akasa Air,Aurangabad,Jaisalmer,6292,20:30,2h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AI-451,Air India,Manali,Jaisalmer,14793,19:15,4h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AI-748,Air India,Hampi,Indore,9192,18:15,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Lounge Access, Priority Check-in"
+VI-132,Vistara,Hyderabad,Visakhapatnam,13865,01:00,4h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Free Meal, Extra Legroom"
+AI-287,AirAsia India,Chennai,Ahmedabad,11276,22:45,3h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+SP-653,SpiceJet,Mangalore,Hampi,9911,12:00,1h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AL-476,Alliance Air,Bhopal,Jaipur,11770,03:45,2h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+SP-334,SpiceJet,Kozhikode,Agra,13687,07:00,4h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Free Meal, Extra Legroom"
+AK-146,Akasa Air,Agra,Chennai,2812,13:00,2h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+VI-141,Vistara,Jaipur,Nashik,4198,13:45,1h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Extra Legroom, Lounge Access"
+AI-589,Air India,Rishikesh,Guwahati,12930,02:15,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Lounge Access"
+VI-699,Vistara,Vadodara,Shimla,15929,03:15,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Free Meal"
+VI-851,Vistara,Darjeeling,Thiruvananthapuram,6474,07:00,3h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+IN-296,IndiGo,Kochi,Bhopal,9369,18:00,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+VI-577,Vistara,Vijayawada,Indore,7978,18:30,1h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Priority Check-in, Free Meal"
+ST-619,Star Air,Coimbatore,Patna,8735,10:30,4h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+ST-589,Star Air,Bhopal,Kozhikode,3383,06:15,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AK-231,Akasa Air,Tirupati,Visakhapatnam,14472,02:15,1h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AK-235,Akasa Air,Rishikesh,Patna,7681,04:30,3h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Free Meal, Priority Check-in"
+AK-213,Akasa Air,Kolkata,Hyderabad,11008,00:45,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+VI-455,Vistara,Kochi,Udaipur,12543,05:15,4h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+VI-715,Vistara,Shimla,Agra,6869,23:15,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AI-658,Air India,Visakhapatnam,Chennai,7073,09:00,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Lounge Access, Extra Legroom"
+AL-931,Alliance Air,Chennai,Kozhikode,6504,17:00,1h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AL-876,Alliance Air,Guwahati,Trichy,4527,14:15,1h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AK-919,Akasa Air,Lucknow,Bhopal,14316,09:00,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AI-809,AirAsia India,Visakhapatnam,Bhopal,7472,17:45,4h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+SP-158,SpiceJet,Rishikesh,Thiruvananthapuram,13884,03:15,1h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Extra Legroom, Free Meal"
+IN-866,IndiGo,Chandigarh,Kochi,9189,12:00,2h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Lounge Access, Priority Check-in"
+AI-806,AirAsia India,Rishikesh,Haridwar,6342,05:00,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+SP-109,SpiceJet,Kolkata,Amritsar,6742,16:45,3h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Free Meal, Priority Check-in"
+AI-772,AirAsia India,Nagpur,Agra,10638,20:15,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Free Meal, Priority Check-in"
+VI-134,Vistara,Visakhapatnam,Surat,10266,00:15,3h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AI-565,Air India,Jaisalmer,Chandigarh,8459,03:30,1h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Priority Check-in, Extra Legroom"
+IN-523,IndiGo,Guwahati,Hampi,6327,04:45,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Free Meal"
+ST-423,Star Air,Bhopal,Ludhiana,8309,15:15,4h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AI-554,AirAsia India,Jodhpur,Nagpur,6118,21:45,3h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Extra Legroom, Lounge Access"
+AK-569,Akasa Air,Manali,Surat,4712,14:15,1h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Free Meal, Extra Legroom"
+ST-967,Star Air,Nashik,Jaipur,2702,10:30,4h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Free Meal, Lounge Access"
+AI-454,Air India,Amritsar,Agra,4012,17:30,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Free Meal, Lounge Access"
+VI-722,Vistara,Shimla,Pune,15037,14:15,4h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Lounge Access, Free Meal"
+ST-835,Star Air,Darjeeling,Gangtok,10401,15:00,3h 20m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Lounge Access, Extra Legroom"
+AI-913,Air India,Gangtok,Srinagar,11301,08:30,1h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+VI-598,Vistara,Patna,Coimbatore,7365,08:00,1h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AI-329,AirAsia India,Gwalior,Guwahati,12453,04:45,3h 55m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Extra Legroom, Priority Check-in"
+IN-557,IndiGo,Chandigarh,Ahmedabad,14238,11:45,1h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AI-493,AirAsia India,Kolkata,Indore,3826,07:30,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Extra Legroom, Priority Check-in"
+AI-803,Air India,Nashik,Bhopal,7371,10:00,1h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+ST-341,Star Air,Mumbai,Mangalore,13502,09:45,3h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Extra Legroom, Lounge Access"
+AI-403,AirAsia India,Shimla,Goa,14989,00:30,3h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Lounge Access"
+SP-335,SpiceJet,Port Blair,Gangtok,8934,22:30,2h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AL-705,Alliance Air,Madurai,Rishikesh,2829,09:00,1h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+ST-321,Star Air,Bhopal,Jodhpur,14248,03:30,3h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+IN-197,IndiGo,Ranchi,Darjeeling,8904,04:45,3h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Priority Check-in"
+IN-220,IndiGo,Jaipur,Goa,10336,21:00,4h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+ST-182,Star Air,Patna,Nagpur,14200,15:15,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+VI-350,Vistara,Srinagar,Indore,4289,10:15,1h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AI-126,Air India,Tirupati,Thiruvananthapuram,7183,17:15,3h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+IN-982,IndiGo,Aurangabad,Mumbai,14923,04:15,2h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Extra Legroom, Free Meal"
+AK-616,Akasa Air,Gangtok,Nagpur,9769,12:15,2h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Lounge Access"
+AL-547,Alliance Air,Vijayawada,Vadodara,10618,00:30,3h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+IN-740,IndiGo,Coimbatore,Aurangabad,9856,23:30,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Priority Check-in, Free Meal"
+VI-944,Vistara,Kolkata,Chandigarh,8792,20:45,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AL-186,Alliance Air,Jodhpur,Trichy,3747,05:00,1h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Extra Legroom"
+ST-407,Star Air,Vadodara,Srinagar,12985,10:30,1h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AI-195,AirAsia India,Manali,Amritsar,5044,16:45,3h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+SP-343,SpiceJet,Mangalore,Jaipur,4066,00:30,3h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+SP-272,SpiceJet,Manali,Chandigarh,2893,00:15,2h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Free Meal, Lounge Access"
+AI-921,AirAsia India,Haridwar,Aurangabad,7371,03:45,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Lounge Access, Priority Check-in"
+SP-795,SpiceJet,Haridwar,Mysore,6064,22:15,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Priority Check-in"
+AL-891,Alliance Air,Nagpur,Kochi,11220,03:30,2h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+VI-491,Vistara,Jaisalmer,Varanasi,10917,09:00,1h 20m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+VI-811,Vistara,Shimla,Delhi,15835,13:15,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AI-110,AirAsia India,Chandigarh,Hampi,8116,15:15,4h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Lounge Access"
+AI-132,AirAsia India,Delhi,Nashik,11733,00:15,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Extra Legroom, Priority Check-in"
+ST-259,Star Air,Chandigarh,Kochi,5200,18:45,1h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Lounge Access, Extra Legroom"
+AL-646,Alliance Air,Kochi,Kozhikode,7760,19:45,3h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AL-882,Alliance Air,Thiruvananthapuram,Bangalore,3742,12:45,2h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Priority Check-in, Free Meal"
+AI-831,Air India,Shimla,Trichy,4397,13:15,4h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Free Meal, Lounge Access"
+AI-390,AirAsia India,Ludhiana,Patna,8083,19:00,1h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AK-118,Akasa Air,Ranchi,Ahmedabad,3223,19:00,3h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Lounge Access, Priority Check-in"
+VI-591,Vistara,Varanasi,Haridwar,10558,17:45,4h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AK-439,Akasa Air,Shimla,Pune,3428,10:00,4h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Free Meal, Priority Check-in"
+AI-853,Air India,Hyderabad,Bangalore,15482,20:45,1h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Extra Legroom, Priority Check-in"
+IN-713,IndiGo,Port Blair,Gangtok,5306,20:30,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AI-999,Air India,Haridwar,Shimla,10150,07:15,3h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Priority Check-in, Lounge Access"
+SP-483,SpiceJet,Ranchi,Kochi,11867,20:45,1h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Extra Legroom, Priority Check-in"
+SP-847,SpiceJet,Goa,Agra,3097,04:15,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Priority Check-in, Free Meal"
+ST-833,Star Air,Madurai,Jaipur,8533,02:45,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Lounge Access, Free Meal"
+ST-380,Star Air,Dehradun,Ludhiana,12445,09:30,1h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Free Meal, Extra Legroom"
+AK-275,Akasa Air,Indore,Mysore,10270,23:00,1h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AI-939,AirAsia India,Ludhiana,Bhopal,9885,02:00,1h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Extra Legroom, Lounge Access"
+AL-946,Alliance Air,Kochi,Kozhikode,7449,16:30,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+VI-411,Vistara,Indore,Gwalior,8377,13:30,3h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+ST-130,Star Air,Goa,Ahmedabad,3367,09:00,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Lounge Access, Extra Legroom"
+AI-724,AirAsia India,Surat,Jodhpur,2693,21:30,3h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Extra Legroom, Lounge Access"
+AI-300,Air India,Tirupati,Kolkata,11614,07:15,1h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Lounge Access, Extra Legroom"
+ST-224,Star Air,Gwalior,Nagpur,5615,02:45,2h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+VI-938,Vistara,Shimla,Ranchi,5678,04:45,4h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Lounge Access, Priority Check-in"
+AK-218,Akasa Air,Mumbai,Pune,7874,21:30,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AI-896,Air India,Mangalore,Mysore,9761,08:45,4h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Lounge Access, Priority Check-in"
+AI-290,AirAsia India,Srinagar,Nashik,13008,04:30,3h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Lounge Access, Extra Legroom"
+ST-140,Star Air,Kolkata,Madurai,9773,04:00,1h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Free Meal"
+AL-140,Alliance Air,Haridwar,Vijayawada,13275,14:45,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Lounge Access, Free Meal"
+AK-862,Akasa Air,Gwalior,Hyderabad,10758,12:15,2h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AL-412,Alliance Air,Gangtok,Visakhapatnam,7165,16:45,3h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Extra Legroom, Priority Check-in"
+VI-541,Vistara,Trichy,Jaipur,7024,07:15,3h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Extra Legroom"
+VI-428,Vistara,Chennai,Tirupati,6177,10:00,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+AL-379,Alliance Air,Bhopal,Delhi,12687,07:15,4h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Extra Legroom, Priority Check-in"
+AL-587,Alliance Air,Agra,Jaisalmer,4994,14:15,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Priority Check-in, Lounge Access"
+AK-409,Akasa Air,Ranchi,Tirupati,7937,06:45,2h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Lounge Access, Free Meal"
+SP-743,SpiceJet,Mangalore,Varanasi,2922,19:45,2h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AL-553,Alliance Air,Bhopal,Jodhpur,14851,09:00,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+ST-845,Star Air,Ranchi,Manali,6506,22:15,3h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AI-583,Air India,Ranchi,Kozhikode,6418,03:00,2h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Extra Legroom, Priority Check-in"
+IN-170,IndiGo,Jaisalmer,Patna,4313,15:45,3h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AL-932,Alliance Air,Mysore,Gwalior,11008,21:30,2h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+SP-779,SpiceJet,Bhopal,Aurangabad,4521,16:15,2h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Priority Check-in, Extra Legroom"
+AI-499,AirAsia India,Shimla,Aurangabad,2551,08:45,4h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Lounge Access, Free Meal"
+AL-980,Alliance Air,Amritsar,Indore,3102,21:00,3h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+ST-553,Star Air,Kozhikode,Hyderabad,10878,12:15,2h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Free Meal"
+SP-190,SpiceJet,Guwahati,Shimla,13479,14:45,1h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AI-739,AirAsia India,Patna,Vadodara,5849,22:00,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Lounge Access, Priority Check-in"
+AI-794,AirAsia India,Hyderabad,Delhi,11639,21:45,4h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Lounge Access, Extra Legroom"
+VI-222,Vistara,Kolkata,Hyderabad,5971,08:30,3h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Extra Legroom, Free Meal"
+SP-387,SpiceJet,Chennai,Dehradun,5710,04:30,2h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Extra Legroom"
+VI-180,Vistara,Ludhiana,Mangalore,8593,01:30,2h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Priority Check-in"
+AK-837,Akasa Air,Visakhapatnam,Port Blair,8161,16:30,4h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Lounge Access"
+AL-734,Alliance Air,Dehradun,Vadodara,13442,03:00,2h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+IN-192,IndiGo,Thiruvananthapuram,Mysore,8981,02:45,3h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+ST-245,Star Air,Ludhiana,Ahmedabad,8720,10:00,4h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Free Meal, Priority Check-in"
+AI-722,AirAsia India,Vadodara,Bhubaneswar,4849,16:30,2h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AK-371,Akasa Air,Goa,Vadodara,14279,06:15,1h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+VI-859,Vistara,Kozhikode,Jaisalmer,12400,12:15,3h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Lounge Access, Extra Legroom"
+AI-649,AirAsia India,Jaisalmer,Jodhpur,3413,11:45,4h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+IN-728,IndiGo,Srinagar,Delhi,7409,04:00,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Priority Check-in, Lounge Access"
+ST-138,Star Air,Nashik,Kochi,14261,11:45,3h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+SP-541,SpiceJet,Jodhpur,Patna,6205,05:15,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Lounge Access"
+AI-707,Air India,Vijayawada,Pune,5565,09:45,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+SP-822,SpiceJet,Bhubaneswar,Ranchi,2773,14:15,3h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+IN-520,IndiGo,Manali,Coimbatore,14465,17:00,1h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+IN-487,IndiGo,Thiruvananthapuram,Bhopal,12454,13:30,3h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Lounge Access, Priority Check-in"
+IN-883,IndiGo,Dehradun,Haridwar,6237,22:15,1h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Lounge Access"
+VI-272,Vistara,Kolkata,Gwalior,9015,09:00,1h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Priority Check-in, Lounge Access"
+AI-671,AirAsia India,Ranchi,Bhubaneswar,7691,13:00,4h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AI-725,Air India,Coimbatore,Mangalore,9891,00:00,4h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+IN-102,IndiGo,Lucknow,Kolkata,11287,17:30,4h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Extra Legroom, Free Meal"
+AK-374,Akasa Air,Bhubaneswar,Jodhpur,10436,18:45,1h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AK-280,Akasa Air,Haridwar,Bangalore,12040,14:00,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Extra Legroom, Priority Check-in"
+AK-335,Akasa Air,Udaipur,Coimbatore,10207,18:45,2h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Extra Legroom, Priority Check-in"
+AI-613,Air India,Kochi,Nashik,7502,08:30,1h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+SP-204,SpiceJet,Darjeeling,Agra,12410,15:00,3h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AI-624,AirAsia India,Kochi,Agra,7681,03:45,3h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Free Meal, Lounge Access"
+AK-270,Akasa Air,Surat,Guwahati,7023,08:45,4h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Free Meal, Priority Check-in"
+AL-697,Alliance Air,Tirupati,Ahmedabad,4316,15:15,1h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AI-290,Air India,Indore,Kochi,10373,06:00,2h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Priority Check-in, Extra Legroom"
+SP-647,SpiceJet,Raipur,Bhubaneswar,6203,15:30,2h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Lounge Access, Extra Legroom"
+AI-274,AirAsia India,Ranchi,Nashik,4477,05:45,2h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AI-492,AirAsia India,Delhi,Ranchi,13237,03:30,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Free Meal, Lounge Access"
+VI-744,Vistara,Surat,Jaisalmer,14178,08:30,4h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AK-155,Akasa Air,Chandigarh,Trichy,14329,13:15,4h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Priority Check-in, Lounge Access"
+AL-560,Alliance Air,Mysore,Raipur,11273,10:30,3h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Priority Check-in"
+AI-690,AirAsia India,Mysore,Jaisalmer,13267,16:45,3h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+IN-471,IndiGo,Gangtok,Kozhikode,12786,20:00,4h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AI-277,AirAsia India,Indore,Agra,9318,21:45,2h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+AI-214,Air India,Mumbai,Haridwar,3771,22:15,1h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Free Meal, Lounge Access"
+SP-192,SpiceJet,Shimla,Gwalior,7488,10:00,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Extra Legroom, Lounge Access"
+AK-307,Akasa Air,Chennai,Bangalore,5194,07:30,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+ST-390,Star Air,Guwahati,Indore,5148,08:00,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AI-267,AirAsia India,Bhopal,Trichy,12859,00:45,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+VI-301,Vistara,Gwalior,Mysore,9886,10:15,4h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Free Meal, Lounge Access"
+AL-161,Alliance Air,Manali,Raipur,5265,05:30,2h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Extra Legroom"
+AI-225,Air India,Port Blair,Vadodara,3702,09:15,1h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+VI-512,Vistara,Ranchi,Bhubaneswar,14077,03:30,2h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Free Meal"
+IN-136,IndiGo,Bangalore,Udaipur,7760,09:15,1h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+ST-247,Star Air,Agra,Bhubaneswar,12795,23:00,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Lounge Access, Priority Check-in"
+IN-535,IndiGo,Tirupati,Mangalore,4803,22:00,2h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Free Meal"
+SP-479,SpiceJet,Nashik,Udaipur,8236,00:45,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Extra Legroom"
+ST-876,Star Air,Guwahati,Manali,12295,05:00,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AI-737,Air India,Aurangabad,Nashik,8885,07:15,3h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AK-831,Akasa Air,Hampi,Chandigarh,13295,02:30,2h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+ST-126,Star Air,Bangalore,Agra,2702,09:15,4h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Priority Check-in, Lounge Access"
+SP-967,SpiceJet,Vadodara,Indore,4960,03:30,1h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Lounge Access"
+AI-344,Air India,Agra,Dehradun,7899,22:15,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Free Meal, Priority Check-in"
+VI-629,Vistara,Goa,Hyderabad,15420,04:45,2h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AI-994,Air India,Ludhiana,Kolkata,4609,21:00,4h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Priority Check-in, Extra Legroom"
+VI-756,Vistara,Jaisalmer,Ludhiana,8461,00:15,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AI-254,Air India,Darjeeling,Kozhikode,6952,23:00,4h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Extra Legroom, Lounge Access"
+AI-648,AirAsia India,Chandigarh,Bhubaneswar,2795,02:00,1h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AI-248,AirAsia India,Thiruvananthapuram,Vijayawada,4125,04:30,1h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AI-206,AirAsia India,Nashik,Lucknow,14856,12:45,4h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Extra Legroom, Priority Check-in"
+IN-776,IndiGo,Aurangabad,Varanasi,6275,06:15,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+AI-897,AirAsia India,Guwahati,Rishikesh,3758,18:30,1h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Priority Check-in, Free Meal"
+AI-239,AirAsia India,Ranchi,Dehradun,5402,14:15,4h 55m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AI-512,Air India,Ahmedabad,Darjeeling,12194,07:15,3h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AI-674,Air India,Amritsar,Jodhpur,11842,06:30,2h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Extra Legroom, Lounge Access"
+AI-961,AirAsia India,Srinagar,Kozhikode,13681,01:00,3h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+VI-534,Vistara,Lucknow,Bhubaneswar,9338,10:00,2h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Free Meal, Lounge Access"
+AL-934,Alliance Air,Pune,Hyderabad,4546,15:45,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Priority Check-in"
+AL-496,Alliance Air,Guwahati,Gangtok,14990,22:00,3h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AK-736,Akasa Air,Mangalore,Udaipur,14551,23:15,2h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AK-493,Akasa Air,Goa,Vadodara,5239,07:45,1h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AK-627,Akasa Air,Varanasi,Madurai,2715,15:45,4h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+IN-484,IndiGo,Chandigarh,Delhi,7878,02:45,2h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Free Meal"
+IN-432,IndiGo,Dehradun,Bhopal,12001,04:00,1h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Free Meal, Priority Check-in"
+SP-931,SpiceJet,Delhi,Coimbatore,4885,00:00,1h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+AI-865,Air India,Jaipur,Vadodara,8702,07:00,3h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+SP-246,SpiceJet,Amritsar,Haridwar,6607,06:00,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Extra Legroom, Free Meal"
+AL-114,Alliance Air,Darjeeling,Indore,10116,13:15,2h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AL-862,Alliance Air,Darjeeling,Chennai,10941,06:15,4h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Lounge Access"
+AI-756,AirAsia India,Nagpur,Ludhiana,11574,07:15,1h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AI-817,Air India,Nashik,Visakhapatnam,4854,06:45,1h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+SP-307,SpiceJet,Thiruvananthapuram,Trichy,13388,19:30,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AL-914,Alliance Air,Darjeeling,Patna,7079,14:30,2h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+IN-170,IndiGo,Trichy,Darjeeling,4774,10:15,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Free Meal, Lounge Access"
+IN-623,IndiGo,Ahmedabad,Amritsar,13522,01:30,2h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AK-544,Akasa Air,Kochi,Madurai,4527,12:00,4h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AI-320,AirAsia India,Aurangabad,Jaipur,9429,11:30,1h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Free Meal, Priority Check-in"
+AI-821,AirAsia India,Delhi,Gangtok,12445,00:30,3h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Priority Check-in, Lounge Access"
+ST-792,Star Air,Jaipur,Rishikesh,5463,12:30,3h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+VI-226,Vistara,Srinagar,Nashik,11192,15:30,3h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AK-356,Akasa Air,Manali,Varanasi,13009,20:30,1h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+VI-322,Vistara,Kozhikode,Guwahati,6528,07:30,4h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+VI-462,Vistara,Agra,Raipur,10443,08:15,2h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Priority Check-in, Lounge Access"
+AL-536,Alliance Air,Amritsar,Indore,2888,10:00,2h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Priority Check-in, Free Meal"
+ST-944,Star Air,Jodhpur,Ranchi,13950,00:00,2h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Free Meal, Extra Legroom"
+AL-362,Alliance Air,Jaisalmer,Chennai,10563,21:45,2h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Lounge Access, Extra Legroom"
+IN-363,IndiGo,Bhubaneswar,Agra,4520,02:15,3h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AL-267,Alliance Air,Kochi,Ludhiana,4688,22:00,4h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Free Meal, Lounge Access"
+AI-911,Air India,Tirupati,Aurangabad,5181,19:30,1h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Free Meal, Priority Check-in"
+AK-816,Akasa Air,Jaipur,Bhopal,10056,13:00,2h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+VI-433,Vistara,Darjeeling,Jaisalmer,3588,08:15,3h 20m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+AL-707,Alliance Air,Kolkata,Manali,5266,21:45,4h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AK-246,Akasa Air,Delhi,Bhopal,8690,23:00,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Free Meal"
+VI-778,Vistara,Kolkata,Amritsar,12480,09:30,1h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+ST-144,Star Air,Mangalore,Shimla,7338,06:45,3h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AI-302,Air India,Trichy,Lucknow,6869,10:45,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AK-249,Akasa Air,Dehradun,Aurangabad,12136,10:15,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Extra Legroom, Free Meal"
+AI-710,Air India,Indore,Vijayawada,14838,03:30,3h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+IN-533,IndiGo,Aurangabad,Kochi,8498,09:15,2h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+ST-906,Star Air,Madurai,Nashik,5258,17:15,1h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AL-487,Alliance Air,Indore,Surat,4472,13:15,3h 55m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+IN-379,IndiGo,Lucknow,Hampi,12139,17:15,4h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AI-190,AirAsia India,Pune,Shimla,7908,10:00,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AL-684,Alliance Air,Nashik,Jaisalmer,12508,11:15,3h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+IN-516,IndiGo,Mysore,Ahmedabad,13038,04:00,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AI-500,AirAsia India,Goa,Rishikesh,6991,20:45,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Priority Check-in, Extra Legroom"
+ST-660,Star Air,Visakhapatnam,Mysore,2941,19:30,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Extra Legroom, Lounge Access"
+AI-380,AirAsia India,Mysore,Agra,4556,05:00,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+ST-134,Star Air,Chennai,Tirupati,11799,08:45,1h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AI-380,AirAsia India,Tirupati,Ahmedabad,13544,11:45,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Priority Check-in, Lounge Access"
+VI-934,Vistara,Patna,Trichy,15217,07:30,4h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+SP-937,SpiceJet,Mysore,Vadodara,8677,19:15,1h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AI-344,Air India,Nashik,Tirupati,3536,22:30,2h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Free Meal, Extra Legroom"
+AI-918,AirAsia India,Ahmedabad,Hyderabad,11687,03:15,3h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Lounge Access, Extra Legroom"
+AL-837,Alliance Air,Trichy,Goa,11606,04:00,2h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AL-845,Alliance Air,Gwalior,Jaisalmer,5778,16:00,2h 55m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Lounge Access, Priority Check-in"
+ST-297,Star Air,Amritsar,Rishikesh,10178,10:45,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Lounge Access, Extra Legroom"
+AL-985,Alliance Air,Bhopal,Manali,9982,18:00,3h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+ST-702,Star Air,Gangtok,Manali,2957,13:15,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Priority Check-in, Lounge Access"
+SP-981,SpiceJet,Udaipur,Vijayawada,7239,02:45,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+IN-578,IndiGo,Raipur,Manali,8116,19:30,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Free Meal, Priority Check-in"
+AK-152,Akasa Air,Dehradun,Haridwar,9174,05:00,1h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Free Meal, Priority Check-in"
+IN-951,IndiGo,Vadodara,Rishikesh,8875,15:45,4h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+VI-477,Vistara,Chennai,Port Blair,8867,21:15,4h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Lounge Access, Priority Check-in"
+AL-365,Alliance Air,Kozhikode,Bhopal,3792,13:45,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Priority Check-in, Extra Legroom"
+AI-672,AirAsia India,Chandigarh,Gwalior,3830,07:00,1h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Free Meal, Lounge Access"
+AL-544,Alliance Air,Darjeeling,Manali,3186,16:45,2h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AI-432,AirAsia India,Vijayawada,Ludhiana,5461,10:30,4h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Priority Check-in, Extra Legroom"
+VI-399,Vistara,Bhopal,Jodhpur,12504,14:45,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AK-536,Akasa Air,Manali,Mumbai,5309,17:00,1h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+ST-410,Star Air,Indore,Kolkata,2606,04:45,1h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+SP-705,SpiceJet,Darjeeling,Agra,5747,15:15,4h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+ST-130,Star Air,Hyderabad,Lucknow,4679,22:30,3h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+VI-187,Vistara,Udaipur,Manali,13183,22:45,1h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Lounge Access, Extra Legroom"
+AK-730,Akasa Air,Varanasi,Chandigarh,4402,02:15,2h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Priority Check-in"
+AK-835,Akasa Air,Mysore,Aurangabad,4514,14:15,2h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AL-954,Alliance Air,Raipur,Vadodara,6491,10:30,3h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Extra Legroom"
+SP-948,SpiceJet,Vijayawada,Bhubaneswar,12514,02:45,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AL-226,Alliance Air,Hyderabad,Aurangabad,14151,23:30,4h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+SP-642,SpiceJet,Rishikesh,Raipur,12377,07:00,4h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AI-266,AirAsia India,Haridwar,Jaisalmer,6412,19:00,3h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Extra Legroom, Priority Check-in"
+VI-827,Vistara,Darjeeling,Manali,7649,23:00,3h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+ST-819,Star Air,Visakhapatnam,Haridwar,6429,00:45,2h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Free Meal, Extra Legroom"
+VI-487,Vistara,Hyderabad,Jodhpur,7647,22:45,3h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AI-993,AirAsia India,Dehradun,Vijayawada,11594,08:30,3h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Lounge Access"
+ST-613,Star Air,Shimla,Bhopal,6194,23:30,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AL-910,Alliance Air,Guwahati,Vijayawada,4600,07:30,3h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Priority Check-in, Lounge Access"
+IN-504,IndiGo,Mysore,Jaisalmer,10625,00:45,4h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Lounge Access, Priority Check-in"
+VI-660,Vistara,Kozhikode,Chandigarh,3858,05:00,3h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AI-170,Air India,Darjeeling,Patna,13707,19:00,2h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+VI-457,Vistara,Visakhapatnam,Aurangabad,11878,22:30,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Free Meal, Extra Legroom"
+AL-963,Alliance Air,Ahmedabad,Visakhapatnam,8727,19:45,2h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Lounge Access, Priority Check-in"
+AL-222,Alliance Air,Port Blair,Nashik,12858,17:30,2h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Free Meal"
+SP-900,SpiceJet,Bhubaneswar,Chandigarh,6689,09:00,2h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Priority Check-in, Extra Legroom"
+ST-441,Star Air,Madurai,Jaipur,8474,03:45,2h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AK-852,Akasa Air,Shimla,Delhi,6713,09:30,2h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Extra Legroom, Priority Check-in"
+AL-237,Alliance Air,Mangalore,Agra,4431,09:00,4h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Extra Legroom, Priority Check-in"
+VI-174,Vistara,Bangalore,Trichy,13913,08:15,4h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+VI-277,Vistara,Rishikesh,Patna,13902,18:45,3h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+AL-254,Alliance Air,Haridwar,Ahmedabad,8311,15:00,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+VI-550,Vistara,Dehradun,Varanasi,3706,18:30,1h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Extra Legroom, Priority Check-in"
+AI-797,AirAsia India,Vadodara,Port Blair,6741,16:30,3h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AK-539,Akasa Air,Srinagar,Mangalore,13875,10:00,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Free Meal, Priority Check-in"
+ST-650,Star Air,Goa,Pune,13283,23:00,4h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+ST-284,Star Air,Ludhiana,Rishikesh,2579,00:15,4h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AI-778,AirAsia India,Jodhpur,Hyderabad,3587,05:00,1h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+SP-553,SpiceJet,Coimbatore,Ludhiana,7892,12:00,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+IN-446,IndiGo,Manali,Guwahati,14389,11:45,4h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Lounge Access, Extra Legroom"
+SP-459,SpiceJet,Amritsar,Raipur,6510,22:15,1h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AK-633,Akasa Air,Surat,Chennai,2627,12:15,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Extra Legroom"
+AI-678,AirAsia India,Gangtok,Gwalior,10748,05:30,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Priority Check-in, Lounge Access"
+ST-567,Star Air,Coimbatore,Manali,10909,04:45,2h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+IN-572,IndiGo,Indore,Lucknow,12378,06:45,4h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Priority Check-in, Extra Legroom"
+IN-419,IndiGo,Kozhikode,Tirupati,4303,18:30,1h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+SP-340,SpiceJet,Thiruvananthapuram,Kozhikode,10150,07:30,1h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Free Meal, Priority Check-in"
+AL-911,Alliance Air,Varanasi,Mumbai,9827,12:30,3h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+AI-802,AirAsia India,Srinagar,Pune,7449,16:00,2h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+SP-849,SpiceJet,Udaipur,Port Blair,4431,09:45,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Extra Legroom, Priority Check-in"
+IN-408,IndiGo,Port Blair,Goa,8495,09:00,2h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AI-575,Air India,Jaipur,Kozhikode,10920,08:00,3h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Extra Legroom, Priority Check-in"
+AL-854,Alliance Air,Nashik,Udaipur,8687,14:45,1h 20m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Priority Check-in, Extra Legroom"
+IN-971,IndiGo,Vijayawada,Nashik,2597,20:45,4h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+ST-317,Star Air,Nagpur,Tirupati,3731,03:45,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+IN-871,IndiGo,Indore,Visakhapatnam,11842,07:30,2h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+SP-329,SpiceJet,Nagpur,Manali,3713,01:30,1h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AK-870,Akasa Air,Kolkata,Dehradun,4937,10:00,4h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+VI-546,Vistara,Mysore,Rishikesh,8845,19:45,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AK-213,Akasa Air,Mumbai,Thiruvananthapuram,14277,13:45,4h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Lounge Access, Extra Legroom"
+VI-611,Vistara,Jaipur,Mangalore,13029,19:15,3h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+IN-451,IndiGo,Mangalore,Pune,14785,03:45,2h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Extra Legroom, Lounge Access"
+AI-250,Air India,Nagpur,Srinagar,11157,13:45,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+VI-567,Vistara,Raipur,Shimla,4383,11:00,1h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Priority Check-in, Free Meal"
+ST-114,Star Air,Guwahati,Gangtok,12303,03:00,4h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Lounge Access, Free Meal"
+ST-795,Star Air,Surat,Visakhapatnam,12247,17:15,2h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+SP-998,SpiceJet,Surat,Jaipur,6843,05:30,3h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Extra Legroom, Priority Check-in"
+IN-277,IndiGo,Goa,Kochi,3856,17:15,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AI-900,AirAsia India,Ahmedabad,Kozhikode,6570,22:45,2h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Priority Check-in, Lounge Access"
+AI-931,Air India,Varanasi,Bhopal,6453,04:00,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AL-522,Alliance Air,Jaisalmer,Chandigarh,11428,14:45,4h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+IN-246,IndiGo,Kozhikode,Srinagar,7423,16:00,3h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AL-687,Alliance Air,Chandigarh,Trichy,9885,07:30,1h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AL-928,Alliance Air,Jodhpur,Mysore,12700,13:30,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+VI-767,Vistara,Mumbai,Vijayawada,4895,23:00,3h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AL-762,Alliance Air,Hyderabad,Chennai,10737,20:45,3h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AL-301,Alliance Air,Kolkata,Tirupati,3126,17:15,1h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+VI-875,Vistara,Varanasi,Madurai,13228,06:45,3h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AI-801,AirAsia India,Pune,Mangalore,6475,21:00,1h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+VI-175,Vistara,Lucknow,Jaisalmer,6794,18:45,3h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+IN-164,IndiGo,Jodhpur,Goa,2937,04:15,1h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Free Meal, Extra Legroom"
+AI-556,AirAsia India,Manali,Kolkata,7356,10:00,2h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Free Meal, Priority Check-in"
+ST-415,Star Air,Bhopal,Nagpur,12619,03:15,4h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AI-537,Air India,Aurangabad,Chennai,10306,09:15,2h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Free Meal, Lounge Access"
+AL-194,Alliance Air,Aurangabad,Kolkata,4740,05:30,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+ST-796,Star Air,Rishikesh,Trichy,6654,20:00,4h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+ST-885,Star Air,Hampi,Chennai,5126,13:00,2h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Free Meal, Extra Legroom"
+AL-759,Alliance Air,Darjeeling,Nashik,6581,08:30,3h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Extra Legroom, Lounge Access"
+AI-457,AirAsia India,Mangalore,Udaipur,14117,11:30,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+ST-136,Star Air,Shimla,Gangtok,6314,08:30,4h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Priority Check-in, Lounge Access"
+SP-826,SpiceJet,Raipur,Amritsar,11327,08:15,4h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+SP-293,SpiceJet,Chennai,Thiruvananthapuram,7329,02:00,3h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+VI-186,Vistara,Delhi,Hyderabad,5460,09:45,3h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Extra Legroom, Free Meal"
+SP-154,SpiceJet,Darjeeling,Bhubaneswar,11884,15:00,3h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Priority Check-in, Extra Legroom"
+SP-486,SpiceJet,Gwalior,Amritsar,2767,01:15,1h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Free Meal"
+ST-256,Star Air,Ranchi,Manali,7029,13:00,3h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Free Meal, Priority Check-in"
+AK-437,Akasa Air,Delhi,Port Blair,13295,03:30,4h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Lounge Access, Priority Check-in"
+VI-130,Vistara,Madurai,Mangalore,8090,12:45,4h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AI-981,Air India,Visakhapatnam,Dehradun,8911,11:30,4h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AI-336,Air India,Bangalore,Manali,11699,08:00,4h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AI-151,AirAsia India,Coimbatore,Chennai,9122,07:30,1h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Priority Check-in, Lounge Access"
+VI-813,Vistara,Guwahati,Thiruvananthapuram,5761,22:45,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AL-955,Alliance Air,Gwalior,Gangtok,7468,06:15,4h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Priority Check-in, Free Meal"
+ST-490,Star Air,Kolkata,Trichy,11005,05:15,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AL-961,Alliance Air,Madurai,Delhi,10910,04:15,1h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AK-750,Akasa Air,Udaipur,Vadodara,3751,23:30,4h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Priority Check-in, Extra Legroom"
+AI-488,AirAsia India,Delhi,Aurangabad,13001,02:00,3h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Priority Check-in, Extra Legroom"
+ST-109,Star Air,Hyderabad,Mangalore,8953,19:00,4h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AK-757,Akasa Air,Udaipur,Srinagar,9414,14:45,4h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AK-100,Akasa Air,Lucknow,Goa,2866,01:00,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Lounge Access, Priority Check-in"
+IN-683,IndiGo,Trichy,Aurangabad,13068,09:15,3h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AK-314,Akasa Air,Jaipur,Mysore,2516,14:45,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+ST-345,Star Air,Udaipur,Vadodara,6001,07:15,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+VI-814,Vistara,Bhubaneswar,Varanasi,12025,03:30,3h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AI-480,Air India,Srinagar,Visakhapatnam,9957,03:45,3h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AI-783,AirAsia India,Haridwar,Amritsar,9301,21:00,2h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Priority Check-in, Lounge Access"
+AI-776,Air India,Varanasi,Indore,12777,01:30,2h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Lounge Access, Free Meal"
+AL-299,Alliance Air,Visakhapatnam,Pune,6534,11:30,2h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Lounge Access, Priority Check-in"
+SP-580,SpiceJet,Shimla,Agra,3157,17:15,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+VI-265,Vistara,Shimla,Lucknow,11952,04:45,3h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Lounge Access, Free Meal"
+VI-384,Vistara,Ludhiana,Shimla,12779,03:45,3h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+VI-539,Vistara,Gangtok,Bangalore,12540,12:30,2h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Free Meal, Priority Check-in"
+VI-163,Vistara,Ranchi,Shimla,8347,01:30,3h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AI-838,Air India,Ahmedabad,Bhubaneswar,9298,08:30,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Free Meal, Lounge Access"
+AK-537,Akasa Air,Jaisalmer,Ranchi,14380,04:30,3h 20m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Free Meal, Extra Legroom"
+AI-954,AirAsia India,Chennai,Vijayawada,13456,23:15,4h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AL-565,Alliance Air,Coimbatore,Pune,13946,16:00,3h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+AI-477,Air India,Visakhapatnam,Mysore,4196,17:15,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Free Meal"
+IN-211,IndiGo,Jaipur,Haridwar,3687,03:30,2h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+ST-508,Star Air,Darjeeling,Jodhpur,6069,19:00,4h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Free Meal, Lounge Access"
+VI-647,Vistara,Bhopal,Srinagar,9937,18:45,3h 55m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Priority Check-in, Extra Legroom"
+IN-552,IndiGo,Srinagar,Chandigarh,8034,03:00,3h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+IN-717,IndiGo,Pune,Madurai,3383,08:00,1h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Lounge Access"
+IN-583,IndiGo,Udaipur,Kozhikode,14807,11:45,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Lounge Access, Extra Legroom"
+ST-600,Star Air,Thiruvananthapuram,Ludhiana,12614,00:45,1h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AI-169,Air India,Coimbatore,Mangalore,12721,04:30,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AI-574,Air India,Chennai,Ahmedabad,6528,09:15,2h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AL-690,Alliance Air,Indore,Coimbatore,12348,17:00,2h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Lounge Access, Extra Legroom"
+VI-705,Vistara,Bhopal,Delhi,4559,02:45,4h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Extra Legroom, Priority Check-in"
+AI-620,AirAsia India,Jaisalmer,Nagpur,14156,19:00,3h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+VI-947,Vistara,Mangalore,Gwalior,6873,03:00,3h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AK-908,Akasa Air,Nagpur,Amritsar,8205,17:15,3h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AI-151,Air India,Indore,Hampi,8174,00:30,1h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Priority Check-in, Free Meal"
+AL-121,Alliance Air,Haridwar,Nagpur,5208,13:45,3h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+ST-377,Star Air,Jaisalmer,Nashik,8422,08:45,3h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+AI-154,AirAsia India,Shimla,Ludhiana,10458,14:15,3h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+SP-610,SpiceJet,Jaisalmer,Bangalore,14560,17:45,2h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Lounge Access"
+SP-714,SpiceJet,Thiruvananthapuram,Amritsar,8095,22:00,1h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Priority Check-in, Extra Legroom"
+AI-411,Air India,Hyderabad,Aurangabad,10845,09:45,1h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Lounge Access, Free Meal"
+IN-646,IndiGo,Coimbatore,Udaipur,14656,17:45,3h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+SP-605,SpiceJet,Coimbatore,Jodhpur,5153,03:30,3h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Free Meal, Lounge Access"
+SP-709,SpiceJet,Darjeeling,Lucknow,9418,09:15,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+IN-222,IndiGo,Trichy,Hampi,5681,11:15,2h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AK-943,Akasa Air,Trichy,Gwalior,10678,20:00,2h 20m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+IN-696,IndiGo,Ahmedabad,Mysore,7918,01:30,2h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+AL-438,Alliance Air,Madurai,Pune,9715,07:00,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Extra Legroom, Free Meal"
+SP-186,SpiceJet,Agra,Bangalore,9445,06:30,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Priority Check-in, Extra Legroom"
+ST-833,Star Air,Ahmedabad,Chennai,11309,02:15,3h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Free Meal, Priority Check-in"
+AI-924,AirAsia India,Ludhiana,Nagpur,8296,06:45,3h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+ST-673,Star Air,Ludhiana,Port Blair,13392,10:00,3h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Priority Check-in"
+VI-704,Vistara,Coimbatore,Surat,13801,12:00,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Free Meal, Extra Legroom"
+IN-276,IndiGo,Coimbatore,Delhi,4956,00:30,2h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Extra Legroom, Lounge Access"
+AK-742,Akasa Air,Vijayawada,Chennai,4476,22:00,2h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Free Meal, Priority Check-in"
+SP-292,SpiceJet,Raipur,Darjeeling,11224,23:15,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AL-608,Alliance Air,Haridwar,Patna,12660,21:45,2h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Free Meal, Extra Legroom"
+AI-616,Air India,Coimbatore,Agra,5433,02:15,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Free Meal, Extra Legroom"
+AI-194,Air India,Hyderabad,Kozhikode,6842,22:30,3h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+IN-958,IndiGo,Madurai,Jodhpur,8210,22:30,2h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Free Meal, Priority Check-in"
+ST-213,Star Air,Jaipur,Mangalore,3200,08:00,1h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Lounge Access"
+VI-832,Vistara,Jaisalmer,Kolkata,9416,09:45,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Priority Check-in, Free Meal"
+VI-395,Vistara,Patna,Coimbatore,8366,21:15,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AL-699,Alliance Air,Visakhapatnam,Chandigarh,14938,12:45,4h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AI-293,Air India,Mysore,Mangalore,9520,04:45,2h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Priority Check-in"
+SP-239,SpiceJet,Coimbatore,Kochi,12763,06:45,1h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AI-703,AirAsia India,Haridwar,Hampi,12246,01:45,4h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Priority Check-in, Lounge Access"
+AI-527,AirAsia India,Chandigarh,Madurai,2511,11:15,1h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Free Meal, Priority Check-in"
+ST-660,Star Air,Mysore,Tirupati,6166,14:30,4h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Extra Legroom, Lounge Access"
+AI-911,Air India,Darjeeling,Thiruvananthapuram,7203,05:30,1h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+SP-460,SpiceJet,Delhi,Udaipur,5163,23:00,1h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+SP-686,SpiceJet,Shimla,Hampi,3528,05:45,3h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+SP-408,SpiceJet,Bangalore,Madurai,10647,03:15,2h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+IN-777,IndiGo,Madurai,Hampi,12091,11:45,2h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Free Meal, Priority Check-in"
+VI-610,Vistara,Bhopal,Gwalior,11513,03:15,2h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+VI-687,Vistara,Mysore,Chennai,13984,11:00,2h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AI-244,Air India,Lucknow,Delhi,6945,02:15,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+SP-782,SpiceJet,Jodhpur,Hampi,5149,06:00,3h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Priority Check-in, Free Meal"
+AL-366,Alliance Air,Mysore,Indore,9696,06:45,3h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Free Meal"
+SP-350,SpiceJet,Darjeeling,Kozhikode,11364,13:45,1h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AI-554,Air India,Srinagar,Hyderabad,5865,02:30,2h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Extra Legroom, Free Meal"
+ST-592,Star Air,Mysore,Thiruvananthapuram,5598,09:45,3h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Extra Legroom, Lounge Access"
+AL-808,Alliance Air,Bangalore,Nashik,14042,14:15,4h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Priority Check-in, Lounge Access"
+AL-581,Alliance Air,Srinagar,Bhubaneswar,10253,02:00,2h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Free Meal"
+ST-983,Star Air,Bhubaneswar,Goa,13278,10:30,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AL-324,Alliance Air,Surat,Guwahati,6586,10:15,1h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Lounge Access, Priority Check-in"
+ST-163,Star Air,Port Blair,Hampi,8780,22:15,4h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Priority Check-in, Lounge Access"
+AI-932,Air India,Gangtok,Jaisalmer,11133,16:45,2h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Priority Check-in, Lounge Access"
+AI-649,Air India,Srinagar,Jodhpur,5861,06:45,4h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+ST-725,Star Air,Manali,Coimbatore,10399,08:45,1h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+ST-800,Star Air,Ahmedabad,Raipur,10861,11:30,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AI-414,Air India,Hampi,Kolkata,15487,17:45,3h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AL-902,Alliance Air,Pune,Darjeeling,14629,17:00,4h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+ST-108,Star Air,Jaisalmer,Mumbai,4218,10:45,1h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+SP-822,SpiceJet,Surat,Rishikesh,5194,09:45,2h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+IN-831,IndiGo,Varanasi,Jodhpur,10241,17:45,2h 20m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Free Meal, Lounge Access"
+AK-935,Akasa Air,Guwahati,Kochi,6676,10:00,4h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Free Meal, Extra Legroom"
+AL-412,Alliance Air,Kozhikode,Varanasi,13576,08:45,2h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Lounge Access"
+ST-705,Star Air,Mysore,Rishikesh,4919,00:45,4h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Free Meal, Priority Check-in"
+ST-316,Star Air,Pune,Udaipur,4205,13:00,3h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Extra Legroom, Lounge Access"
+AI-250,AirAsia India,Gangtok,Pune,10259,05:15,2h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Free Meal"
+AI-852,Air India,Nagpur,Surat,15492,04:45,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Priority Check-in, Free Meal"
+VI-126,Vistara,Gwalior,Nagpur,3988,03:30,4h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+ST-418,Star Air,Visakhapatnam,Udaipur,8448,08:00,4h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AI-243,AirAsia India,Bangalore,Hampi,8147,08:30,1h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AI-797,AirAsia India,Bhubaneswar,Pune,6056,13:00,1h 55m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Extra Legroom, Priority Check-in"
+AL-765,Alliance Air,Lucknow,Jodhpur,12658,21:00,4h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Free Meal"
+ST-156,Star Air,Jaisalmer,Rishikesh,7411,14:00,1h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Lounge Access, Free Meal"
+AL-832,Alliance Air,Srinagar,Ahmedabad,12676,13:45,4h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AI-744,AirAsia India,Vadodara,Jaipur,10403,03:00,4h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Free Meal, Extra Legroom"
+AI-121,Air India,Manali,Gangtok,12619,04:15,3h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AL-216,Alliance Air,Shimla,Madurai,8080,14:15,2h 20m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Extra Legroom"
+AK-994,Akasa Air,Port Blair,Coimbatore,4117,06:15,1h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+IN-495,IndiGo,Nagpur,Kochi,5806,09:45,3h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Extra Legroom, Priority Check-in"
+SP-462,SpiceJet,Bhubaneswar,Visakhapatnam,4788,09:30,2h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AL-978,Alliance Air,Mumbai,Guwahati,9474,16:45,1h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+SP-914,SpiceJet,Indore,Nashik,9925,19:00,1h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Priority Check-in, Lounge Access"
+AK-514,Akasa Air,Visakhapatnam,Rishikesh,7412,18:15,3h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Free Meal, Lounge Access"
+AL-375,Alliance Air,Port Blair,Amritsar,4163,21:00,2h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AK-857,Akasa Air,Thiruvananthapuram,Tirupati,7817,03:30,4h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Lounge Access, Extra Legroom"
+SP-982,SpiceJet,Tirupati,Darjeeling,13271,19:15,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+IN-251,IndiGo,Bhopal,Nashik,8575,22:15,2h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Lounge Access"
+VI-790,Vistara,Chennai,Ahmedabad,3653,20:30,2h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+VI-373,Vistara,Kolkata,Patna,9813,04:00,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+SP-691,SpiceJet,Delhi,Darjeeling,9852,07:45,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+VI-371,Vistara,Ludhiana,Kolkata,10631,19:15,1h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Free Meal, Lounge Access"
+AK-909,Akasa Air,Shimla,Chandigarh,12939,00:15,2h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+VI-934,Vistara,Nagpur,Lucknow,7980,17:30,4h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Free Meal, Lounge Access"
+VI-959,Vistara,Lucknow,Madurai,7637,11:15,2h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AI-439,AirAsia India,Manali,Kochi,5084,07:30,1h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Free Meal"
+AI-777,Air India,Patna,Pune,10764,16:00,1h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AK-226,Akasa Air,Bhubaneswar,Mysore,12242,02:45,2h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Lounge Access, Free Meal"
+AI-928,AirAsia India,Ludhiana,Agra,11916,07:45,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+SP-141,SpiceJet,Mysore,Srinagar,14046,14:15,1h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AK-264,Akasa Air,Bhopal,Ranchi,7890,21:00,3h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Priority Check-in, Lounge Access"
+ST-593,Star Air,Kolkata,Tirupati,8242,23:30,3h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Extra Legroom, Free Meal"
+SP-761,SpiceJet,Hampi,Ahmedabad,4462,04:00,1h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Lounge Access, Priority Check-in"
+ST-588,Star Air,Jaipur,Kochi,3506,12:30,3h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Free Meal, Lounge Access"
+SP-733,SpiceJet,Rishikesh,Visakhapatnam,13230,02:00,2h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AK-982,Akasa Air,Vadodara,Jaipur,11107,09:30,3h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+AI-781,AirAsia India,Guwahati,Bhubaneswar,9600,04:30,2h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+VI-939,Vistara,Mysore,Goa,15561,11:15,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Free Meal"
+AL-923,Alliance Air,Darjeeling,Bhubaneswar,11336,22:30,2h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Priority Check-in"
+SP-485,SpiceJet,Thiruvananthapuram,Vadodara,14502,01:30,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Free Meal, Lounge Access"
+AK-141,Akasa Air,Kozhikode,Indore,14903,23:30,1h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Lounge Access, Priority Check-in"
+AI-328,AirAsia India,Rishikesh,Mangalore,12525,15:00,2h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Extra Legroom, Lounge Access"
+AI-207,Air India,Aurangabad,Goa,8159,07:45,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+SP-878,SpiceJet,Raipur,Madurai,2843,08:30,2h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Priority Check-in, Extra Legroom"
+IN-639,IndiGo,Chennai,Delhi,3520,05:00,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+SP-936,SpiceJet,Gwalior,Rishikesh,12191,03:15,4h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AK-935,Akasa Air,Raipur,Coimbatore,11122,18:00,2h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Free Meal, Priority Check-in"
+ST-398,Star Air,Jodhpur,Kochi,11524,09:30,2h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+ST-636,Star Air,Varanasi,Port Blair,4881,00:45,3h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+SP-322,SpiceJet,Udaipur,Manali,10186,19:00,4h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+IN-410,IndiGo,Kolkata,Jaipur,13735,05:00,3h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Extra Legroom, Lounge Access"
+VI-777,Vistara,Thiruvananthapuram,Jaipur,4512,17:30,1h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Priority Check-in"
+IN-124,IndiGo,Indore,Nagpur,10717,11:00,1h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+SP-358,SpiceJet,Bhubaneswar,Vijayawada,10226,18:15,3h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Free Meal, Extra Legroom"
+AI-601,AirAsia India,Dehradun,Shimla,9672,23:30,4h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Free Meal"
+IN-456,IndiGo,Patna,Lucknow,13444,23:15,3h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+SP-351,SpiceJet,Goa,Port Blair,8473,17:00,3h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AK-398,Akasa Air,Jaisalmer,Bhubaneswar,7333,17:00,3h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AI-121,AirAsia India,Agra,Ahmedabad,6392,13:15,3h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Lounge Access, Free Meal"
+AI-749,AirAsia India,Nashik,Nagpur,3813,12:00,2h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Extra Legroom, Lounge Access"
+SP-625,SpiceJet,Jaisalmer,Visakhapatnam,12081,11:30,4h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+IN-582,IndiGo,Vijayawada,Raipur,11784,02:30,1h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+ST-352,Star Air,Chandigarh,Ludhiana,5869,09:00,3h 15m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Extra Legroom, Lounge Access"
+AI-238,Air India,Amritsar,Nashik,10346,12:00,2h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AK-808,Akasa Air,Guwahati,Udaipur,5534,04:30,1h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+ST-191,Star Air,Jaisalmer,Varanasi,5149,17:45,3h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+SP-150,SpiceJet,Delhi,Chennai,5601,04:15,2h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AI-670,Air India,Goa,Port Blair,7282,15:15,1h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+AK-325,Akasa Air,Mumbai,Madurai,9489,19:30,2h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AL-588,Alliance Air,Lucknow,Kolkata,2547,10:45,2h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AL-646,Alliance Air,Rishikesh,Nagpur,7513,22:45,2h 55m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+IN-574,IndiGo,Goa,Trichy,14148,17:00,3h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AL-435,Alliance Air,Madurai,Mumbai,10904,05:30,1h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Free Meal"
+ST-451,Star Air,Mysore,Udaipur,10193,05:15,2h 40m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+SP-123,SpiceJet,Madurai,Hyderabad,5335,12:00,1h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+ST-117,Star Air,Goa,Kochi,13567,08:00,3h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AL-907,Alliance Air,Varanasi,Gwalior,3902,14:15,3h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Lounge Access, Extra Legroom"
+VI-758,Vistara,Surat,Ludhiana,15922,13:15,1h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Priority Check-in, Lounge Access"
+IN-359,IndiGo,Madurai,Chandigarh,9382,06:30,4h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AI-118,Air India,Mysore,Nagpur,9175,13:30,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Free Meal, Lounge Access"
+VI-917,Vistara,Port Blair,Agra,9366,22:15,4h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Lounge Access, Free Meal"
+SP-600,SpiceJet,Thiruvananthapuram,Shimla,2569,19:45,3h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Priority Check-in, Lounge Access"
+IN-459,IndiGo,Mysore,Rishikesh,9404,03:45,4h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Lounge Access, Priority Check-in"
+AL-936,Alliance Air,Darjeeling,Bangalore,9202,22:00,4h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AI-338,AirAsia India,Indore,Bangalore,6042,07:15,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+SP-576,SpiceJet,Chandigarh,Chennai,12593,00:15,3h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Extra Legroom, Lounge Access"
+AK-897,Akasa Air,Bangalore,Indore,12482,02:45,4h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Extra Legroom, Free Meal"
+AI-271,AirAsia India,Nagpur,Hyderabad,3030,20:00,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AK-394,Akasa Air,Visakhapatnam,Kolkata,8966,04:15,2h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Free Meal, Extra Legroom"
+ST-288,Star Air,Guwahati,Ahmedabad,7994,17:30,2h 35m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Lounge Access, Extra Legroom"
+IN-100,IndiGo,Kozhikode,Kolkata,9637,14:30,2h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Extra Legroom, Priority Check-in"
+AI-830,Air India,Jodhpur,Surat,12909,13:30,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+AL-162,Alliance Air,Kozhikode,Vijayawada,6421,22:30,2h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Extra Legroom"
+AK-420,Akasa Air,Guwahati,Surat,6281,00:15,4h 55m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Lounge Access, Free Meal"
+VI-709,Vistara,Surat,Varanasi,5849,01:00,2h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Lounge Access, Free Meal"
+AI-650,AirAsia India,Jodhpur,Gangtok,13185,23:00,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AI-434,AirAsia India,Madurai,Amritsar,10341,14:45,2h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Priority Check-in, Extra Legroom"
+VI-555,Vistara,Vijayawada,Bhopal,10360,00:15,4h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,Standard
+IN-860,IndiGo,Trichy,Thiruvananthapuram,10188,21:15,1h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,Standard
+AI-499,Air India,Aurangabad,Jaipur,12335,04:00,2h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+ST-689,Star Air,Port Blair,Aurangabad,6367,18:45,4h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Priority Check-in, Lounge Access"
+AI-470,Air India,Kolkata,Amritsar,4501,09:30,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+SP-815,SpiceJet,Nagpur,Mangalore,2952,12:00,1h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Free Meal, Priority Check-in"
+AI-229,Air India,Port Blair,Nagpur,12184,00:15,4h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+SP-317,SpiceJet,Patna,Gangtok,9483,03:45,4h 30m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AI-528,Air India,Mumbai,Surat,11030,17:15,3h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+AL-688,Alliance Air,Agra,Varanasi,4758,05:15,2h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+ST-573,Star Air,Jodhpur,Jaisalmer,6069,10:45,2h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Priority Check-in, Extra Legroom"
+AI-859,Air India,Jaisalmer,Bhubaneswar,9626,00:45,1h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T2,"Extra Legroom, Lounge Access"
+AI-926,AirAsia India,Jaisalmer,Darjeeling,2547,02:00,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AL-978,Alliance Air,Ranchi,Varanasi,10652,04:45,2h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AI-756,Air India,Varanasi,Dehradun,11406,13:45,4h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+AL-942,Alliance Air,Dehradun,Hyderabad,2653,19:15,3h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Priority Check-in, Free Meal"
+AI-608,Air India,Indore,Rishikesh,7355,17:15,4h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Free Meal, Priority Check-in"
+SP-467,SpiceJet,Hyderabad,Jaipur,11482,00:30,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Free Meal, Priority Check-in"
+IN-364,IndiGo,Chandigarh,Haridwar,11483,17:00,2h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Lounge Access, Free Meal"
+AK-671,Akasa Air,Vadodara,Ludhiana,10241,19:45,2h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Extra Legroom, Priority Check-in"
+ST-618,Star Air,Dehradun,Coimbatore,4220,04:30,1h 55m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Extra Legroom, Free Meal"
+AK-716,Akasa Air,Ranchi,Kochi,2753,15:00,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Priority Check-in, Lounge Access"
+ST-757,Star Air,Mangalore,Goa,8850,20:00,3h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+SP-834,SpiceJet,Ludhiana,Darjeeling,8591,04:45,2h 55m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T2,"Free Meal, Lounge Access"
+IN-582,IndiGo,Chandigarh,Aurangabad,4653,09:30,2h 25m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Free Meal, Extra Legroom"
+AL-717,Alliance Air,Delhi,Dehradun,2621,00:45,4h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+VI-942,Vistara,Vadodara,Tirupati,9878,09:00,3h 40m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Priority Check-in, Free Meal"
+IN-726,IndiGo,Aurangabad,Pune,11173,23:00,2h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Lounge Access, Free Meal"
+AK-485,Akasa Air,Jaisalmer,Bhopal,8363,02:00,1h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Free Meal, Priority Check-in"
+ST-451,Star Air,Gwalior,Indore,10341,16:15,1h 5m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Free Meal, Extra Legroom"
+AI-433,AirAsia India,Thiruvananthapuram,Mangalore,6695,03:00,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,Standard
+ST-845,Star Air,Ahmedabad,Jodhpur,7261,13:45,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+ST-989,Star Air,Ludhiana,Bhubaneswar,4048,05:30,1h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+AI-655,Air India,Trichy,Rishikesh,12850,06:30,2h 15m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,"Extra Legroom, Free Meal"
+AK-979,Akasa Air,Rishikesh,Agra,6862,11:00,3h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AL-878,Alliance Air,Madurai,Chennai,8906,03:30,1h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Extra Legroom, Lounge Access"
+AL-355,Alliance Air,Ranchi,Manali,8756,03:15,4h 55m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,Standard
+IN-378,IndiGo,Vadodara,Mumbai,14381,07:45,4h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+AI-355,Air India,Indore,Coimbatore,4582,13:45,3h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+ST-384,Star Air,Udaipur,Jodhpur,9210,04:00,2h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+AI-858,Air India,Dehradun,Mysore,13666,15:15,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,Standard
+ST-494,Star Air,Dehradun,Coimbatore,11466,21:30,4h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,"Priority Check-in, Extra Legroom"
+IN-608,IndiGo,Kolkata,Gangtok,13514,18:30,4h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+VI-333,Vistara,Kolkata,Gangtok,6833,12:15,3h 50m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Extra Legroom, Lounge Access"
+SP-997,SpiceJet,Bhopal,Gangtok,3112,13:15,4h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T3,"Lounge Access, Free Meal"
+SP-545,SpiceJet,Vijayawada,Agra,9605,08:45,1h 5m,1 Stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T3,"Priority Check-in, Lounge Access"
+AI-150,AirAsia India,Kochi,Coimbatore,11059,03:30,1h 10m,Non-stop,"15kg Check-in, 7kg Cabin",Partially Refundable,T1,Standard
+SP-483,SpiceJet,Jaisalmer,Darjeeling,3776,23:15,1h 10m,1 Stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+AL-373,Alliance Air,Bangalore,Varanasi,4859,03:45,2h 50m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Free Meal, Extra Legroom"
+IN-382,IndiGo,Tirupati,Bhubaneswar,12175,13:00,1h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T2,"Lounge Access, Extra Legroom"
+AK-825,Akasa Air,Trichy,Gangtok,8461,05:45,4h 25m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T3,Standard
+VI-999,Vistara,Coimbatore,Mumbai,5998,08:00,3h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard
+IN-927,IndiGo,Jaisalmer,Lucknow,10735,07:30,4h 35m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Free Meal, Priority Check-in"
+IN-570,IndiGo,Haridwar,Rishikesh,6788,10:45,1h 20m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,"Priority Check-in, Free Meal"
+VI-811,Vistara,Goa,Jaipur,13093,07:45,3h 45m,Non-stop,"15kg Check-in, 7kg Cabin",Refundable,T1,Standard
+IN-669,IndiGo,Aurangabad,Agra,5134,04:00,3h 30m,Non-stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,"Free Meal, Lounge Access"
+IN-634,IndiGo,Haridwar,Chennai,13240,22:00,1h 45m,1 Stop,"15kg Check-in, 7kg Cabin",Non-Refundable,T1,Standard

@@ -1,0 +1,601 @@
+id,name,location,price_per_night,rating,image_url,amenities,reviews_count,cancellation_policy
+H1,Ginger Regency,"Jaipur, India",2019,4.1,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Free Wifi, Bar, Breakfast Included, Gym, Spa",1659,Free Cancellation until 24h before check-in
+H2,Oyo Townhouse Grand,"Srinagar, India",1482,4.1,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Gym, Bar, Restaurant, Breakfast Included",1891,Free Cancellation until 24h before check-in
+H3,Taj Regency,"Varanasi, India",29812,4.2,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Bar, Swimming Pool, Free Wifi, Restaurant",855,Free Cancellation until 24h before check-in
+H4,Oyo Townhouse Palace,"Guwahati, India",1430,4.6,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Gym, Bar, Free Wifi",576,Free Cancellation until 24h before check-in
+H5,Westin Palace,"Gangtok, India",11234,4.4,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Spa, Parking, Free Wifi, Swimming Pool",1735,Free Cancellation until 24h before check-in
+H6,Marriott Towers,"Pune, India",17648,4.8,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Bar, Restaurant, Spa, Breakfast Included",817,Free Cancellation until 24h before check-in
+H7,Le Meridien Grand,"Amritsar, India",8468,4.1,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Bar, Restaurant",152,Free Cancellation until 24h before check-in
+H8,Taj Palace,"Udaipur, India",33699,4.5,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Spa, Parking, Bar, Swimming Pool",348,Free Cancellation until 24h before check-in
+H9,Ginger Suites,"Bangalore, India",20180,4.2,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Bar, Parking",258,Non-Refundable
+H10,The Park Suites,"Gangtok, India",14396,4.5,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Swimming Pool, Parking, Restaurant",1012,Free Cancellation until 24h before check-in
+H11,Lalit Inn,"Srinagar, India",5357,3.7,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Spa, Parking, Gym",1070,Non-Refundable
+H12,Westin Towers,"Kochi, India",5003,4.9,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Swimming Pool, Restaurant",1886,Free Cancellation until 24h before check-in
+H13,Oyo Townhouse Suites,"Kozhikode, India",2902,4.7,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Breakfast Included, Gym, Free Wifi, Swimming Pool, Bar",1420,Non-Refundable
+H14,Marriott Palace,"Hyderabad, India",8617,4.3,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Free Wifi, Parking, Restaurant",1044,Free Cancellation until 24h before check-in
+H15,Sarovar Portico Regency,"Darjeeling, India",7307,3.8,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Gym, Restaurant, Bar",1940,Non-Refundable
+H16,Oyo Townhouse Grand,"Guwahati, India",1832,5.0,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Breakfast Included, Gym",1753,Free Cancellation until 24h before check-in
+H17,Westin Grand,"Shimla, India",2180,4.7,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Free Wifi, Gym, Spa, Breakfast Included",1908,Free Cancellation until 24h before check-in
+H18,ITC Suites,"Agra, India",22552,3.8,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Bar, Spa",1927,Free Cancellation until 24h before check-in
+H19,Marriott Palace,"Dehradun, India",17255,4.9,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Gym, Parking",487,Free Cancellation until 24h before check-in
+H20,Ginger Palace,"Raipur, India",15219,3.5,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Parking, Restaurant, Spa, Swimming Pool, Free Wifi",1337,Free Cancellation until 24h before check-in
+H21,The Park Towers,"Hampi, India",4433,4.3,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Bar, Spa, Gym, Parking",1661,Free Cancellation until 24h before check-in
+H22,Fortune Grand,"Amritsar, India",12915,4.6,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Parking, Swimming Pool",1303,Non-Refundable
+H23,The Park Palace,"Srinagar, India",14762,4.9,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Restaurant, Spa, Parking",86,Free Cancellation until 24h before check-in
+H24,Sarovar Portico Towers,"Surat, India",22018,4.8,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Parking, Spa",926,Non-Refundable
+H25,Hyatt Grand,"Agra, India",22954,5.0,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Swimming Pool, Bar, Free Wifi, Restaurant",1571,Free Cancellation until 24h before check-in
+H26,FabHotels Inn,"Jaisalmer, India",8998,3.9,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Gym, Swimming Pool, Restaurant, Free Wifi, Bar",746,Free Cancellation until 24h before check-in
+H27,Westin Palace,"Raipur, India",16079,4.1,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Gym, Swimming Pool",1907,Free Cancellation until 24h before check-in
+H28,Taj Plaza,"Jaisalmer, India",15395,4.3,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Free Wifi, Swimming Pool, Breakfast Included",1939,Free Cancellation until 24h before check-in
+H29,The Park Towers,"Darjeeling, India",13747,4.3,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Bar, Restaurant, Gym",1025,Free Cancellation until 24h before check-in
+H30,Oyo Townhouse Towers,"Ahmedabad, India",1085,4.2,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Restaurant, Gym, Bar, Breakfast Included",332,Free Cancellation until 24h before check-in
+H31,Fortune Regency,"Udaipur, India",12126,3.6,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Restaurant, Bar, Swimming Pool, Free Wifi",178,Free Cancellation until 24h before check-in
+H32,ITC Plaza,"Port Blair, India",18254,4.2,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Free Wifi, Breakfast Included",586,Non-Refundable
+H33,Lalit Suites,"Darjeeling, India",8492,4.8,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Free Wifi, Spa",212,Non-Refundable
+H34,Lemon Tree Plaza,"Trichy, India",20171,4.3,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Restaurant, Parking",1292,Free Cancellation until 24h before check-in
+H35,Le Meridien Grand,"Rishikesh, India",3489,3.9,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Spa, Gym, Breakfast Included",1975,Non-Refundable
+H36,Fortune Palace,"Dehradun, India",14860,4.7,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Free Wifi, Swimming Pool",1666,Free Cancellation until 24h before check-in
+H37,Taj Plaza,"Bangalore, India",32564,4.5,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Free Wifi, Swimming Pool, Bar, Breakfast Included",1996,Free Cancellation until 24h before check-in
+H38,Oberoi Plaza,"Nashik, India",26399,4.5,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Gym, Swimming Pool, Breakfast Included, Parking",1453,Free Cancellation until 24h before check-in
+H39,Lalit Grand,"Mumbai, India",6687,4.6,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Restaurant, Free Wifi, Bar, Spa, Swimming Pool",455,Non-Refundable
+H40,Westin Plaza,"Indore, India",7619,4.3,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Breakfast Included, Spa, Gym",648,Free Cancellation until 24h before check-in
+H41,Novotel Suites,"Ludhiana, India",10232,4.0,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Gym, Breakfast Included, Restaurant, Spa",789,Non-Refundable
+H42,Oyo Townhouse Residency,"Vijayawada, India",1681,4.1,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Spa, Restaurant, Breakfast Included, Gym, Parking",1132,Free Cancellation until 24h before check-in
+H43,Oberoi Plaza,"Jaisalmer, India",36872,3.6,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Parking, Free Wifi, Gym, Restaurant",1116,Free Cancellation until 24h before check-in
+H44,Oberoi Towers,"Gangtok, India",26504,4.3,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Bar, Spa, Breakfast Included",1738,Free Cancellation until 24h before check-in
+H45,The Park Suites,"Gangtok, India",14767,5.0,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Spa, Breakfast Included, Parking",758,Free Cancellation until 24h before check-in
+H46,Sarovar Portico Plaza,"Mangalore, India",4155,4.7,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Breakfast Included, Gym, Spa, Bar, Parking",899,Non-Refundable
+H47,Oyo Townhouse Residency,"Udaipur, India",2476,3.9,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Free Wifi, Restaurant, Parking",863,Non-Refundable
+H48,Hyatt Palace,"Shimla, India",18192,4.6,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Breakfast Included, Spa",253,Free Cancellation until 24h before check-in
+H49,Ginger Plaza,"Udaipur, India",23503,4.6,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Spa, Parking, Bar, Breakfast Included",345,Free Cancellation until 24h before check-in
+H50,Treebo Palace,"Nashik, India",2274,4.6,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Swimming Pool, Free Wifi",997,Free Cancellation until 24h before check-in
+H51,The Park Residency,"Amritsar, India",21688,4.4,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Swimming Pool, Breakfast Included, Bar, Parking, Spa",1333,Free Cancellation until 24h before check-in
+H52,Taj Palace,"Surat, India",19941,4.6,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Spa, Restaurant",1657,Free Cancellation until 24h before check-in
+H53,Oberoi Residency,"Dehradun, India",37206,3.6,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Swimming Pool, Free Wifi, Spa, Parking",1842,Free Cancellation until 24h before check-in
+H54,Marriott Palace,"Gwalior, India",1769,3.6,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Spa, Gym, Swimming Pool, Free Wifi, Parking",927,Free Cancellation until 24h before check-in
+H55,Marriott Inn,"Bhopal, India",22194,4.2,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Swimming Pool, Free Wifi, Restaurant",1196,Free Cancellation until 24h before check-in
+H56,Oberoi Grand,"Surat, India",21076,4.1,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Breakfast Included, Free Wifi",360,Free Cancellation until 24h before check-in
+H57,Radisson Blu Residency,"Trichy, India",8107,4.9,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Bar, Free Wifi, Swimming Pool",802,Free Cancellation until 24h before check-in
+H58,Marriott Palace,"Aurangabad, India",3408,4.7,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Swimming Pool, Spa, Gym, Bar, Parking",718,Free Cancellation until 24h before check-in
+H59,Fortune Inn,"Surat, India",19583,4.1,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Free Wifi, Gym, Bar, Restaurant, Parking",1523,Free Cancellation until 24h before check-in
+H60,Taj Suites,"Jaisalmer, India",20858,3.8,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Spa, Bar, Free Wifi, Breakfast Included, Swimming Pool",1559,Free Cancellation until 24h before check-in
+H61,The Park Palace,"Rishikesh, India",12877,3.9,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Spa, Gym, Parking, Swimming Pool",218,Free Cancellation until 24h before check-in
+H62,Oberoi Suites,"Visakhapatnam, India",36021,4.1,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Spa, Gym, Breakfast Included",237,Free Cancellation until 24h before check-in
+H63,Fortune Residency,"Nagpur, India",6481,3.7,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Bar, Parking, Restaurant",932,Free Cancellation until 24h before check-in
+H64,Marriott Grand,"Hyderabad, India",8847,4.9,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Gym, Restaurant, Bar, Spa, Swimming Pool",1573,Free Cancellation until 24h before check-in
+H65,Oyo Townhouse Regency,"Shimla, India",1579,5.0,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Gym, Breakfast Included, Bar, Restaurant, Free Wifi",333,Non-Refundable
+H66,The Park Residency,"Delhi, India",15479,3.7,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Free Wifi, Parking",1060,Free Cancellation until 24h before check-in
+H67,Taj Suites,"Raipur, India",34824,3.6,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Gym, Spa, Bar, Restaurant, Breakfast Included",551,Free Cancellation until 24h before check-in
+H68,Novotel Palace,"Kochi, India",23198,3.8,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Spa",129,Free Cancellation until 24h before check-in
+H69,Oberoi Residency,"Dehradun, India",35627,3.8,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Bar, Parking, Spa, Restaurant, Breakfast Included",1482,Free Cancellation until 24h before check-in
+H70,Westin Towers,"Bhopal, India",24535,4.5,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Parking, Spa",1316,Free Cancellation until 24h before check-in
+H71,Le Meridien Palace,"Chandigarh, India",13166,4.8,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Parking, Spa",827,Free Cancellation until 24h before check-in
+H72,Lalit Palace,"Pune, India",9132,4.3,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Breakfast Included, Parking, Restaurant",676,Free Cancellation until 24h before check-in
+H73,Le Meridien Towers,"Gwalior, India",6908,4.5,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Restaurant, Parking, Free Wifi",1427,Free Cancellation until 24h before check-in
+H74,FabHotels Towers,"Amritsar, India",11078,4.8,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Restaurant, Spa",174,Free Cancellation until 24h before check-in
+H75,Oyo Townhouse Residency,"Agra, India",2810,3.7,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Breakfast Included, Free Wifi, Gym, Parking, Spa",1173,Non-Refundable
+H76,Hyatt Towers,"Jaipur, India",22017,4.1,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Breakfast Included, Parking, Restaurant, Bar, Swimming Pool",1010,Free Cancellation until 24h before check-in
+H77,The Park Inn,"Coimbatore, India",18420,3.9,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Bar, Parking, Restaurant, Breakfast Included",723,Free Cancellation until 24h before check-in
+H78,Taj Regency,"Coimbatore, India",35937,3.8,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Free Wifi, Breakfast Included, Swimming Pool",483,Free Cancellation until 24h before check-in
+H79,Treebo Inn,"Darjeeling, India",2315,3.7,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Breakfast Included, Spa, Bar, Swimming Pool, Parking",1523,Free Cancellation until 24h before check-in
+H80,FabHotels Grand,"Goa, India",15083,3.5,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Free Wifi, Gym, Spa, Restaurant, Parking",350,Free Cancellation until 24h before check-in
+H81,Treebo Plaza,"Shimla, India",1547,3.6,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Spa, Swimming Pool, Restaurant",94,Free Cancellation until 24h before check-in
+H82,Fortune Towers,"Coimbatore, India",8823,3.7,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Free Wifi, Restaurant",1294,Non-Refundable
+H83,ITC Suites,"Hampi, India",6097,4.3,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Swimming Pool, Spa, Bar, Gym",389,Free Cancellation until 24h before check-in
+H84,Oyo Townhouse Grand,"Hampi, India",2094,3.8,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Free Wifi, Bar, Spa, Parking, Breakfast Included",565,Non-Refundable
+H85,Oberoi Suites,"Shimla, India",38473,4.7,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Restaurant, Breakfast Included, Swimming Pool, Spa, Parking",650,Non-Refundable
+H86,Lemon Tree Inn,"Ranchi, India",2048,4.9,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Breakfast Included, Free Wifi, Parking",1485,Free Cancellation until 24h before check-in
+H87,Lemon Tree Towers,"Ahmedabad, India",11709,4.6,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Restaurant, Bar, Spa, Gym, Parking",1663,Free Cancellation until 24h before check-in
+H88,Oberoi Palace,"Hyderabad, India",24445,4.4,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Breakfast Included, Gym",296,Non-Refundable
+H89,Ginger Regency,"Rishikesh, India",12397,3.8,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Swimming Pool, Spa",476,Free Cancellation until 24h before check-in
+H90,Ginger Palace,"Madurai, India",11641,4.6,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Free Wifi, Bar, Gym, Breakfast Included, Restaurant",262,Free Cancellation until 24h before check-in
+H91,Ginger Suites,"Jaisalmer, India",4933,4.0,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Free Wifi, Bar, Spa, Parking, Restaurant",1630,Free Cancellation until 24h before check-in
+H92,Lemon Tree Suites,"Agra, India",13220,4.3,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Breakfast Included, Gym, Restaurant, Parking, Free Wifi",215,Free Cancellation until 24h before check-in
+H93,FabHotels Palace,"Jodhpur, India",11372,3.9,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Parking, Bar, Swimming Pool",1280,Free Cancellation until 24h before check-in
+H94,ITC Towers,"Indore, India",6522,4.5,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Parking, Spa, Restaurant, Breakfast Included",708,Non-Refundable
+H95,Taj Plaza,"Agra, India",35350,4.7,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Restaurant, Breakfast Included, Parking, Free Wifi, Spa",165,Free Cancellation until 24h before check-in
+H96,Radisson Blu Towers,"Vijayawada, India",2424,4.4,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Swimming Pool, Breakfast Included, Free Wifi",1473,Non-Refundable
+H97,Sarovar Portico Inn,"Bangalore, India",13353,3.8,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Swimming Pool, Parking, Free Wifi, Spa, Bar",1207,Free Cancellation until 24h before check-in
+H98,Fortune Regency,"Raipur, India",9709,4.8,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Restaurant, Bar",1370,Free Cancellation until 24h before check-in
+H99,Treebo Grand,"Bhubaneswar, India",1631,4.2,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Parking, Swimming Pool, Free Wifi",1221,Free Cancellation until 24h before check-in
+H100,Treebo Regency,"Pune, India",1889,4.1,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Breakfast Included, Free Wifi, Gym, Parking, Bar",1266,Free Cancellation until 24h before check-in
+H101,Lalit Plaza,"Coimbatore, India",7288,3.5,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Breakfast Included, Spa",854,Free Cancellation until 24h before check-in
+H102,Hyatt Towers,"Mumbai, India",14755,4.9,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Spa, Bar, Breakfast Included, Swimming Pool, Parking",1410,Free Cancellation until 24h before check-in
+H103,Treebo Towers,"Indore, India",2315,3.9,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Breakfast Included, Gym, Bar",446,Non-Refundable
+H104,Novotel Grand,"Visakhapatnam, India",13622,4.7,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Bar, Swimming Pool",1851,Non-Refundable
+H105,Westin Grand,"Jodhpur, India",11581,5.0,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Gym, Spa, Breakfast Included",928,Free Cancellation until 24h before check-in
+H106,Le Meridien Residency,"Mysore, India",13924,3.9,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Parking, Free Wifi, Restaurant, Breakfast Included, Swimming Pool",590,Free Cancellation until 24h before check-in
+H107,Hyatt Inn,"Varanasi, India",5323,4.6,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Bar, Spa, Parking, Restaurant, Swimming Pool",1499,Non-Refundable
+H108,ITC Regency,"Mysore, India",2210,5.0,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Spa, Swimming Pool, Breakfast Included",808,Free Cancellation until 24h before check-in
+H109,Ginger Inn,"Chennai, India",4221,3.9,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Restaurant, Gym, Parking, Free Wifi",603,Free Cancellation until 24h before check-in
+H110,Ginger Plaza,"Ludhiana, India",21772,4.8,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Breakfast Included",1835,Non-Refundable
+H111,Hyatt Grand,"Ahmedabad, India",24242,3.6,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Parking, Restaurant, Swimming Pool",1643,Free Cancellation until 24h before check-in
+H112,Sarovar Portico Plaza,"Mangalore, India",13814,3.8,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Free Wifi, Breakfast Included, Gym",1570,Free Cancellation until 24h before check-in
+H113,Lalit Regency,"Gangtok, India",8207,4.4,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Spa, Free Wifi",1277,Free Cancellation until 24h before check-in
+H114,Oyo Townhouse Grand,"Tirupati, India",1485,4.7,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Spa, Swimming Pool, Free Wifi, Breakfast Included, Gym",1929,Free Cancellation until 24h before check-in
+H115,ITC Inn,"Surat, India",2465,3.7,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Free Wifi, Bar, Swimming Pool",1856,Non-Refundable
+H116,Le Meridien Grand,"Agra, India",15649,3.8,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Gym, Bar, Parking, Free Wifi, Swimming Pool",918,Free Cancellation until 24h before check-in
+H117,Taj Grand,"Coimbatore, India",29474,4.0,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Parking, Bar",1757,Free Cancellation until 24h before check-in
+H118,Radisson Blu Palace,"Visakhapatnam, India",19746,4.9,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Spa, Gym",1345,Free Cancellation until 24h before check-in
+H119,Lalit Towers,"Ludhiana, India",7557,3.7,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Restaurant, Breakfast Included, Swimming Pool, Gym",894,Free Cancellation until 24h before check-in
+H120,Treebo Suites,"Guwahati, India",1123,4.4,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Free Wifi, Bar",759,Non-Refundable
+H121,Treebo Grand,"Kochi, India",1011,4.0,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Breakfast Included, Gym, Bar",958,Free Cancellation until 24h before check-in
+H122,Oberoi Suites,"Manali, India",16286,3.6,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Spa, Bar, Free Wifi, Swimming Pool, Gym",375,Non-Refundable
+H123,ITC Palace,"Coimbatore, India",23234,4.9,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Swimming Pool, Breakfast Included",254,Free Cancellation until 24h before check-in
+H124,The Park Residency,"Nagpur, India",1700,4.6,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Swimming Pool, Spa, Bar",1894,Non-Refundable
+H125,Oyo Townhouse Plaza,"Jodhpur, India",2194,4.1,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Gym, Breakfast Included, Restaurant, Spa, Bar",1499,Free Cancellation until 24h before check-in
+H126,Marriott Regency,"Indore, India",20846,4.2,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Swimming Pool, Bar, Spa, Gym, Parking",53,Free Cancellation until 24h before check-in
+H127,Radisson Blu Palace,"Patna, India",17175,4.8,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Breakfast Included, Gym",109,Free Cancellation until 24h before check-in
+H128,Fortune Suites,"Hampi, India",13867,4.4,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Spa, Bar, Restaurant, Breakfast Included, Gym",1395,Free Cancellation until 24h before check-in
+H129,Hyatt Regency,"Mysore, India",23612,4.6,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Swimming Pool, Gym, Restaurant",309,Free Cancellation until 24h before check-in
+H130,Lemon Tree Regency,"Gwalior, India",1693,3.9,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Restaurant, Parking, Free Wifi, Spa",828,Free Cancellation until 24h before check-in
+H131,Oyo Townhouse Regency,"Ahmedabad, India",2126,4.5,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Spa, Gym, Restaurant, Free Wifi",1281,Free Cancellation until 24h before check-in
+H132,Oberoi Inn,"Manali, India",12705,4.4,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Swimming Pool, Gym, Spa",669,Free Cancellation until 24h before check-in
+H133,Hyatt Palace,"Ahmedabad, India",1806,3.8,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Parking, Swimming Pool, Bar",699,Non-Refundable
+H134,Lalit Inn,"Ludhiana, India",5831,4.3,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Spa, Gym, Free Wifi, Bar, Restaurant",1963,Non-Refundable
+H135,Ginger Regency,"Aurangabad, India",12551,3.8,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Free Wifi, Spa, Swimming Pool, Gym",169,Free Cancellation until 24h before check-in
+H136,Hyatt Palace,"Guwahati, India",14385,4.4,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Bar, Gym, Breakfast Included, Swimming Pool",912,Free Cancellation until 24h before check-in
+H137,The Park Suites,"Guwahati, India",9200,3.8,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Breakfast Included, Free Wifi, Restaurant",1397,Free Cancellation until 24h before check-in
+H138,Westin Suites,"Guwahati, India",23269,4.7,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Swimming Pool, Bar, Gym, Restaurant",594,Free Cancellation until 24h before check-in
+H139,Marriott Grand,"Ludhiana, India",15449,4.8,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Free Wifi, Parking, Restaurant, Swimming Pool",1439,Free Cancellation until 24h before check-in
+H140,Lemon Tree Regency,"Nashik, India",4969,3.8,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Breakfast Included, Free Wifi, Bar",185,Free Cancellation until 24h before check-in
+H141,Lemon Tree Grand,"Madurai, India",15554,4.4,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Breakfast Included, Spa, Gym, Free Wifi",1402,Free Cancellation until 24h before check-in
+H142,Oyo Townhouse Residency,"Aurangabad, India",2680,4.2,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Spa, Free Wifi",623,Free Cancellation until 24h before check-in
+H143,Taj Towers,"Rishikesh, India",39913,3.5,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Swimming Pool, Free Wifi",1809,Non-Refundable
+H144,Taj Plaza,"Port Blair, India",32150,4.5,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Free Wifi, Bar, Spa, Parking, Swimming Pool",569,Non-Refundable
+H145,FabHotels Residency,"Vijayawada, India",23605,3.8,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Free Wifi, Breakfast Included, Parking, Spa",1626,Non-Refundable
+H146,The Park Grand,"Gwalior, India",9417,3.8,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Restaurant, Free Wifi, Gym, Breakfast Included",662,Free Cancellation until 24h before check-in
+H147,Novotel Inn,"Ahmedabad, India",9328,4.4,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Free Wifi, Bar, Breakfast Included, Gym",1649,Free Cancellation until 24h before check-in
+H148,FabHotels Suites,"Srinagar, India",4735,4.3,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Gym, Free Wifi, Breakfast Included, Parking",1706,Free Cancellation until 24h before check-in
+H149,Le Meridien Grand,"Nashik, India",17816,3.7,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Breakfast Included, Gym",346,Non-Refundable
+H150,Novotel Inn,"Chennai, India",23786,4.2,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Free Wifi, Breakfast Included, Restaurant, Parking",1628,Non-Refundable
+H151,Lalit Plaza,"Raipur, India",10503,4.1,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Breakfast Included, Parking, Swimming Pool",921,Non-Refundable
+H152,Radisson Blu Suites,"Agra, India",2980,4.6,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Free Wifi, Spa, Swimming Pool, Gym, Bar",1848,Non-Refundable
+H153,Hyatt Plaza,"Haridwar, India",19709,4.7,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Parking, Spa",1335,Non-Refundable
+H154,Lemon Tree Grand,"Jodhpur, India",12298,4.9,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Gym, Restaurant, Parking, Bar, Swimming Pool",1886,Free Cancellation until 24h before check-in
+H155,Treebo Residency,"Raipur, India",2194,3.6,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Gym, Swimming Pool",728,Non-Refundable
+H156,Lalit Palace,"Darjeeling, India",8127,4.9,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Gym, Parking, Free Wifi",232,Free Cancellation until 24h before check-in
+H157,Oyo Townhouse Inn,"Indore, India",2412,4.8,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Breakfast Included, Bar, Spa, Swimming Pool",75,Free Cancellation until 24h before check-in
+H158,ITC Suites,"Thiruvananthapuram, India",12139,4.9,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Spa, Free Wifi, Restaurant",977,Free Cancellation until 24h before check-in
+H159,Ginger Suites,"Ludhiana, India",23090,4.2,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Breakfast Included, Free Wifi, Spa, Bar, Restaurant",1865,Free Cancellation until 24h before check-in
+H160,Ginger Inn,"Dehradun, India",10377,4.0,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Free Wifi, Bar, Breakfast Included, Restaurant, Parking",512,Non-Refundable
+H161,Ginger Residency,"Shimla, India",10452,4.0,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Swimming Pool, Gym, Bar, Breakfast Included",1275,Free Cancellation until 24h before check-in
+H162,Ginger Regency,"Gangtok, India",5079,3.7,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Restaurant, Gym, Spa",1713,Free Cancellation until 24h before check-in
+H163,Sarovar Portico Plaza,"Ranchi, India",18712,5.0,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Spa, Gym",336,Free Cancellation until 24h before check-in
+H164,Taj Residency,"Bangalore, India",32511,4.0,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Breakfast Included, Free Wifi, Spa",136,Free Cancellation until 24h before check-in
+H165,Radisson Blu Plaza,"Kolkata, India",19078,4.0,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Parking, Breakfast Included",324,Free Cancellation until 24h before check-in
+H166,Radisson Blu Palace,"Rishikesh, India",17436,3.7,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Spa, Parking, Breakfast Included, Swimming Pool",1454,Free Cancellation until 24h before check-in
+H167,Lemon Tree Inn,"Nagpur, India",19880,5.0,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Free Wifi, Restaurant, Gym, Breakfast Included",760,Free Cancellation until 24h before check-in
+H168,Treebo Towers,"Visakhapatnam, India",2932,4.3,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Restaurant, Parking, Gym, Spa, Breakfast Included",1840,Free Cancellation until 24h before check-in
+H169,The Park Suites,"Bhubaneswar, India",12068,4.9,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Gym, Bar, Breakfast Included, Free Wifi",1501,Non-Refundable
+H170,Fortune Suites,"Vijayawada, India",10635,4.8,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Restaurant, Gym, Spa, Parking, Bar",562,Non-Refundable
+H171,Hyatt Residency,"Tirupati, India",15132,4.2,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Bar, Swimming Pool, Spa, Restaurant",505,Non-Refundable
+H172,The Park Inn,"Goa, India",7027,4.6,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Swimming Pool, Parking",767,Free Cancellation until 24h before check-in
+H173,Westin Plaza,"Chandigarh, India",21070,3.9,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Free Wifi, Parking",199,Free Cancellation until 24h before check-in
+H174,Novotel Suites,"Port Blair, India",12387,4.9,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Restaurant, Breakfast Included, Free Wifi",1756,Non-Refundable
+H175,Taj Suites,"Raipur, India",17582,4.6,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Swimming Pool, Bar, Restaurant, Free Wifi, Parking",1704,Free Cancellation until 24h before check-in
+H176,Marriott Palace,"Bhubaneswar, India",14481,4.1,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Gym, Breakfast Included, Free Wifi, Restaurant",342,Free Cancellation until 24h before check-in
+H177,Westin Residency,"Tirupati, India",13993,4.0,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Gym, Restaurant",1455,Free Cancellation until 24h before check-in
+H178,Oberoi Residency,"Goa, India",38738,4.4,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Gym, Swimming Pool",363,Non-Refundable
+H179,Westin Towers,"Indore, India",8622,3.9,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Gym, Swimming Pool, Free Wifi",1830,Free Cancellation until 24h before check-in
+H180,Novotel Plaza,"Gangtok, India",21788,3.7,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Bar, Free Wifi, Parking, Swimming Pool",1335,Free Cancellation until 24h before check-in
+H181,Sarovar Portico Residency,"Darjeeling, India",5015,3.9,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Swimming Pool, Bar",94,Non-Refundable
+H182,Marriott Plaza,"Rishikesh, India",14878,4.3,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Breakfast Included, Gym, Restaurant",1199,Free Cancellation until 24h before check-in
+H183,Westin Inn,"Nagpur, India",11897,3.8,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Spa, Parking, Restaurant, Gym, Swimming Pool",1892,Free Cancellation until 24h before check-in
+H184,Ginger Plaza,"Delhi, India",16408,3.8,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Spa, Bar",406,Free Cancellation until 24h before check-in
+H185,ITC Regency,"Vadodara, India",12820,4.4,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Parking, Free Wifi, Spa, Restaurant",201,Non-Refundable
+H186,The Park Inn,"Madurai, India",17780,3.9,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Spa, Swimming Pool, Bar, Gym, Breakfast Included",1222,Free Cancellation until 24h before check-in
+H187,Hyatt Inn,"Jodhpur, India",23079,4.7,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Breakfast Included, Swimming Pool",812,Free Cancellation until 24h before check-in
+H188,FabHotels Palace,"Kochi, India",6867,3.6,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Breakfast Included, Parking, Bar",996,Free Cancellation until 24h before check-in
+H189,Le Meridien Residency,"Manali, India",8626,4.1,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Bar, Parking",1113,Free Cancellation until 24h before check-in
+H190,Taj Suites,"Ahmedabad, India",15103,4.7,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Restaurant, Spa",478,Free Cancellation until 24h before check-in
+H191,Fortune Inn,"Lucknow, India",5846,4.8,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Restaurant, Bar, Swimming Pool, Gym",1077,Free Cancellation until 24h before check-in
+H192,FabHotels Regency,"Indore, India",9236,3.9,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Restaurant, Swimming Pool",326,Free Cancellation until 24h before check-in
+H193,Sarovar Portico Regency,"Rishikesh, India",23387,4.5,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Swimming Pool, Spa, Free Wifi",1854,Free Cancellation until 24h before check-in
+H194,Hyatt Towers,"Surat, India",18027,4.1,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Free Wifi, Spa",759,Non-Refundable
+H195,The Park Residency,"Agra, India",18070,4.0,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Breakfast Included, Spa",55,Non-Refundable
+H196,Treebo Towers,"Trichy, India",1046,3.7,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Free Wifi, Breakfast Included",1822,Non-Refundable
+H197,Lemon Tree Palace,"Chandigarh, India",9463,4.2,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Parking, Swimming Pool, Gym, Breakfast Included",1089,Non-Refundable
+H198,Hyatt Towers,"Delhi, India",14819,3.8,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Breakfast Included, Swimming Pool, Free Wifi",1985,Non-Refundable
+H199,FabHotels Plaza,"Tirupati, India",12379,4.3,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Restaurant, Swimming Pool, Free Wifi, Breakfast Included",83,Non-Refundable
+H200,Le Meridien Towers,"Kolkata, India",3102,4.1,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Restaurant",856,Free Cancellation until 24h before check-in
+H201,Treebo Towers,"Haridwar, India",1110,3.7,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Spa, Gym, Bar, Swimming Pool",1661,Free Cancellation until 24h before check-in
+H202,Le Meridien Towers,"Patna, India",21055,4.3,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Gym, Parking",212,Free Cancellation until 24h before check-in
+H203,Oberoi Towers,"Srinagar, India",39598,4.4,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Bar, Parking, Free Wifi",1598,Non-Refundable
+H204,Taj Palace,"Jodhpur, India",19513,4.9,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Gym, Free Wifi",1470,Free Cancellation until 24h before check-in
+H205,Oberoi Inn,"Vijayawada, India",38085,4.8,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Spa, Parking, Bar, Breakfast Included, Restaurant",1420,Free Cancellation until 24h before check-in
+H206,Treebo Palace,"Manali, India",2533,3.5,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Bar, Free Wifi",135,Free Cancellation until 24h before check-in
+H207,The Park Palace,"Lucknow, India",16091,4.5,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Gym, Swimming Pool",655,Non-Refundable
+H208,The Park Palace,"Trichy, India",24229,4.4,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Gym, Breakfast Included, Parking",857,Free Cancellation until 24h before check-in
+H209,Novotel Towers,"Udaipur, India",10232,4.6,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Bar, Free Wifi, Swimming Pool, Parking, Spa",1425,Non-Refundable
+H210,Westin Plaza,"Jaisalmer, India",21304,4.2,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Parking, Swimming Pool, Gym, Restaurant, Spa",571,Free Cancellation until 24h before check-in
+H211,FabHotels Towers,"Aurangabad, India",14693,4.5,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Restaurant, Gym, Bar, Free Wifi",517,Non-Refundable
+H212,Novotel Residency,"Aurangabad, India",20934,3.9,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Bar, Spa, Swimming Pool",1601,Non-Refundable
+H213,Lalit Suites,"Bhopal, India",5974,3.7,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Parking, Swimming Pool, Restaurant, Gym",1469,Free Cancellation until 24h before check-in
+H214,Taj Regency,"Goa, India",18482,3.8,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Restaurant, Bar, Parking",432,Free Cancellation until 24h before check-in
+H215,Radisson Blu Residency,"Raipur, India",21807,4.9,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Swimming Pool, Restaurant, Bar",83,Free Cancellation until 24h before check-in
+H216,Westin Grand,"Varanasi, India",12691,4.8,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Restaurant, Free Wifi, Breakfast Included, Swimming Pool, Bar",1298,Free Cancellation until 24h before check-in
+H217,Novotel Regency,"Jaisalmer, India",3574,3.5,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Breakfast Included, Gym, Swimming Pool, Free Wifi",1595,Free Cancellation until 24h before check-in
+H218,FabHotels Grand,"Nashik, India",19595,4.2,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Bar, Gym, Restaurant",1668,Free Cancellation until 24h before check-in
+H219,Oberoi Inn,"Ranchi, India",10563,4.9,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Swimming Pool, Parking, Free Wifi, Spa",1882,Free Cancellation until 24h before check-in
+H220,Fortune Regency,"Mangalore, India",11410,4.2,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Free Wifi, Parking, Swimming Pool, Breakfast Included, Restaurant",886,Free Cancellation until 24h before check-in
+H221,Oyo Townhouse Plaza,"Trichy, India",2145,4.6,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Restaurant, Parking, Free Wifi, Bar",1214,Free Cancellation until 24h before check-in
+H222,Le Meridien Palace,"Amritsar, India",2937,4.5,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Bar, Restaurant",925,Free Cancellation until 24h before check-in
+H223,Fortune Suites,"Gangtok, India",20061,3.7,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Parking, Breakfast Included, Restaurant, Spa, Gym",439,Free Cancellation until 24h before check-in
+H224,Radisson Blu Regency,"Rishikesh, India",2235,4.3,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Swimming Pool, Restaurant, Spa",345,Free Cancellation until 24h before check-in
+H225,Radisson Blu Grand,"Ranchi, India",23545,4.4,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Swimming Pool, Free Wifi, Bar, Parking",1986,Non-Refundable
+H226,Sarovar Portico Suites,"Chennai, India",12043,4.6,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Spa, Breakfast Included, Parking, Free Wifi",1885,Free Cancellation until 24h before check-in
+H227,Lalit Inn,"Darjeeling, India",10458,4.4,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Gym, Free Wifi, Breakfast Included, Restaurant",222,Non-Refundable
+H228,FabHotels Palace,"Dehradun, India",3036,4.0,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Spa, Free Wifi",1347,Free Cancellation until 24h before check-in
+H229,Sarovar Portico Suites,"Ludhiana, India",16623,4.9,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Breakfast Included, Free Wifi",1815,Free Cancellation until 24h before check-in
+H230,Taj Suites,"Gangtok, India",23366,4.2,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Bar, Spa, Parking, Gym, Swimming Pool",707,Free Cancellation until 24h before check-in
+H231,Hyatt Palace,"Nashik, India",21287,4.5,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Parking, Gym",586,Non-Refundable
+H232,Le Meridien Residency,"Kozhikode, India",7734,3.5,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Free Wifi, Parking, Breakfast Included, Restaurant, Bar",534,Non-Refundable
+H233,Novotel Residency,"Vijayawada, India",7628,4.2,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Spa, Breakfast Included",314,Non-Refundable
+H234,Westin Inn,"Madurai, India",17042,3.8,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Breakfast Included, Parking",798,Non-Refundable
+H235,Oberoi Suites,"Mumbai, India",31567,4.6,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Spa, Parking, Bar, Gym",1543,Free Cancellation until 24h before check-in
+H236,Taj Regency,"Pune, India",22894,3.7,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Swimming Pool, Spa, Gym",1461,Non-Refundable
+H237,Marriott Suites,"Delhi, India",12661,5.0,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Swimming Pool, Gym, Bar",1751,Non-Refundable
+H238,Treebo Grand,"Varanasi, India",1145,4.9,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Spa, Gym, Free Wifi, Bar, Parking",1564,Free Cancellation until 24h before check-in
+H239,Lalit Suites,"Ranchi, India",3903,4.5,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Parking, Bar, Free Wifi, Breakfast Included, Gym",172,Free Cancellation until 24h before check-in
+H240,Le Meridien Plaza,"Mysore, India",24936,4.2,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Gym, Bar, Spa, Free Wifi",1401,Free Cancellation until 24h before check-in
+H241,Taj Residency,"Thiruvananthapuram, India",26501,4.8,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Spa, Parking, Bar, Breakfast Included, Restaurant",1258,Free Cancellation until 24h before check-in
+H242,ITC Grand,"Indore, India",4070,4.4,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Free Wifi, Breakfast Included",546,Free Cancellation until 24h before check-in
+H243,FabHotels Grand,"Rishikesh, India",22154,4.6,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Gym, Restaurant, Swimming Pool, Parking, Free Wifi",286,Non-Refundable
+H244,Le Meridien Inn,"Nagpur, India",5857,4.5,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Restaurant, Free Wifi, Gym",1169,Free Cancellation until 24h before check-in
+H245,Novotel Suites,"Bhubaneswar, India",7809,4.2,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Free Wifi, Swimming Pool, Restaurant, Spa",637,Free Cancellation until 24h before check-in
+H246,Treebo Residency,"Port Blair, India",2093,3.6,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Gym, Parking",818,Free Cancellation until 24h before check-in
+H247,Marriott Regency,"Hampi, India",16360,4.7,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Free Wifi, Gym, Spa",1322,Free Cancellation until 24h before check-in
+H248,Fortune Grand,"Udaipur, India",24735,4.0,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Gym, Spa, Restaurant, Breakfast Included, Free Wifi",1527,Free Cancellation until 24h before check-in
+H249,Le Meridien Regency,"Surat, India",13165,4.8,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Spa, Parking, Free Wifi",1504,Non-Refundable
+H250,Le Meridien Towers,"Port Blair, India",3848,4.0,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Bar, Swimming Pool, Parking, Breakfast Included, Spa",1137,Free Cancellation until 24h before check-in
+H251,Lalit Suites,"Goa, India",10375,4.1,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Breakfast Included, Restaurant, Parking, Free Wifi",1678,Free Cancellation until 24h before check-in
+H252,Lemon Tree Regency,"Amritsar, India",6856,3.9,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Swimming Pool, Gym",409,Non-Refundable
+H253,Westin Grand,"Bangalore, India",16015,5.0,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Free Wifi, Parking, Bar",145,Free Cancellation until 24h before check-in
+H254,Oyo Townhouse Inn,"Bangalore, India",2575,3.6,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Free Wifi, Gym",1086,Free Cancellation until 24h before check-in
+H255,Hyatt Residency,"Bhopal, India",6257,4.9,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Gym, Restaurant, Free Wifi, Spa, Swimming Pool",854,Free Cancellation until 24h before check-in
+H256,Oberoi Suites,"Pune, India",36604,4.6,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Gym, Parking, Bar, Spa",1087,Free Cancellation until 24h before check-in
+H257,Lemon Tree Grand,"Darjeeling, India",13512,4.9,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Bar, Spa, Breakfast Included",1527,Non-Refundable
+H258,Oberoi Suites,"Rishikesh, India",33177,5.0,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Swimming Pool, Bar, Restaurant, Free Wifi, Breakfast Included",458,Free Cancellation until 24h before check-in
+H259,Sarovar Portico Palace,"Jaisalmer, India",20741,3.9,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Restaurant, Gym, Bar, Spa",1648,Free Cancellation until 24h before check-in
+H260,Radisson Blu Palace,"Nagpur, India",5637,4.4,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Swimming Pool, Bar, Gym",1888,Free Cancellation until 24h before check-in
+H261,Radisson Blu Suites,"Varanasi, India",7520,4.9,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Restaurant, Parking, Spa, Breakfast Included",629,Free Cancellation until 24h before check-in
+H262,Sarovar Portico Inn,"Vadodara, India",21793,4.1,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Free Wifi, Bar, Breakfast Included, Swimming Pool, Parking",1710,Free Cancellation until 24h before check-in
+H263,Treebo Palace,"Haridwar, India",1927,4.0,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Free Wifi, Gym, Breakfast Included, Parking, Restaurant",1671,Free Cancellation until 24h before check-in
+H264,Oberoi Grand,"Ludhiana, India",23849,4.4,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Gym, Free Wifi, Swimming Pool",752,Free Cancellation until 24h before check-in
+H265,Taj Suites,"Coimbatore, India",15170,3.6,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Restaurant, Breakfast Included",525,Non-Refundable
+H266,Le Meridien Suites,"Madurai, India",2925,4.2,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Breakfast Included, Parking, Free Wifi, Spa, Restaurant",1843,Free Cancellation until 24h before check-in
+H267,Oberoi Plaza,"Tirupati, India",30283,3.5,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Gym, Breakfast Included",804,Free Cancellation until 24h before check-in
+H268,FabHotels Palace,"Visakhapatnam, India",23091,4.3,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Spa, Gym, Parking, Restaurant",1778,Non-Refundable
+H269,Lalit Residency,"Thiruvananthapuram, India",4977,4.2,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Spa, Breakfast Included",357,Non-Refundable
+H270,The Park Grand,"Jaipur, India",18056,4.9,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Bar, Spa, Parking, Free Wifi, Swimming Pool",366,Free Cancellation until 24h before check-in
+H271,Westin Suites,"Guwahati, India",24568,4.8,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Spa, Restaurant, Breakfast Included, Parking",1017,Non-Refundable
+H272,FabHotels Regency,"Raipur, India",9547,3.8,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Bar, Free Wifi, Restaurant, Spa, Breakfast Included",1805,Non-Refundable
+H273,Taj Towers,"Mangalore, India",32521,4.3,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Free Wifi, Restaurant",669,Non-Refundable
+H274,Radisson Blu Grand,"Mysore, India",16352,3.6,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Breakfast Included, Free Wifi, Restaurant",716,Non-Refundable
+H275,Marriott Regency,"Mumbai, India",12239,3.5,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Bar, Swimming Pool, Free Wifi",1242,Free Cancellation until 24h before check-in
+H276,ITC Towers,"Vadodara, India",6222,4.8,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Bar, Restaurant, Gym, Parking, Spa",643,Non-Refundable
+H277,ITC Residency,"Tirupati, India",2976,4.3,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Spa, Bar, Swimming Pool, Breakfast Included, Free Wifi",1171,Free Cancellation until 24h before check-in
+H278,The Park Inn,"Madurai, India",5195,3.6,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Gym, Parking",1888,Free Cancellation until 24h before check-in
+H279,Le Meridien Towers,"Amritsar, India",6541,4.4,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Free Wifi, Breakfast Included, Gym, Parking",591,Free Cancellation until 24h before check-in
+H280,Hyatt Towers,"Pune, India",9707,4.4,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Spa, Bar, Breakfast Included, Parking",190,Free Cancellation until 24h before check-in
+H281,ITC Plaza,"Pune, India",23448,4.1,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Gym, Breakfast Included, Bar, Restaurant",1635,Non-Refundable
+H282,Fortune Regency,"Gwalior, India",10191,4.2,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Gym, Breakfast Included, Free Wifi, Swimming Pool",569,Free Cancellation until 24h before check-in
+H283,The Park Suites,"Udaipur, India",20143,4.5,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Spa, Parking",1565,Free Cancellation until 24h before check-in
+H284,Lalit Residency,"Mangalore, India",19244,4.6,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Spa, Breakfast Included",608,Free Cancellation until 24h before check-in
+H285,Novotel Plaza,"Goa, India",16924,3.6,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Breakfast Included, Swimming Pool, Bar, Gym, Spa",471,Free Cancellation until 24h before check-in
+H286,Hyatt Regency,"Haridwar, India",7028,4.4,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Gym, Swimming Pool",278,Non-Refundable
+H287,Le Meridien Towers,"Bhubaneswar, India",13197,4.8,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Bar, Spa, Restaurant",191,Non-Refundable
+H288,Ginger Residency,"Kozhikode, India",1891,4.0,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Spa, Parking",1992,Free Cancellation until 24h before check-in
+H289,The Park Inn,"Chandigarh, India",19923,4.1,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Spa, Parking, Restaurant, Swimming Pool, Gym",1138,Non-Refundable
+H290,Hyatt Residency,"Hyderabad, India",8966,4.5,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Gym, Swimming Pool, Spa, Restaurant, Bar",1167,Free Cancellation until 24h before check-in
+H291,Westin Plaza,"Surat, India",15745,3.7,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Spa, Gym, Restaurant, Bar, Swimming Pool",1298,Free Cancellation until 24h before check-in
+H292,ITC Inn,"Shimla, India",7583,4.2,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Swimming Pool, Parking, Gym, Spa",1520,Free Cancellation until 24h before check-in
+H293,Treebo Residency,"Ranchi, India",2671,3.9,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Swimming Pool, Restaurant, Breakfast Included",748,Non-Refundable
+H294,Taj Residency,"Gwalior, India",39695,4.6,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Breakfast Included, Free Wifi, Swimming Pool, Spa",250,Non-Refundable
+H295,Westin Regency,"Gwalior, India",10131,4.5,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Swimming Pool, Restaurant, Free Wifi, Gym",1182,Free Cancellation until 24h before check-in
+H296,Fortune Towers,"Trichy, India",21446,4.3,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Free Wifi, Parking, Spa, Swimming Pool, Bar",1412,Non-Refundable
+H297,FabHotels Palace,"Varanasi, India",5384,4.9,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Swimming Pool, Parking, Free Wifi",299,Free Cancellation until 24h before check-in
+H298,Westin Inn,"Chennai, India",13403,4.1,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Swimming Pool, Breakfast Included",1855,Non-Refundable
+H299,Lalit Palace,"Raipur, India",8644,4.3,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Swimming Pool, Spa, Parking, Breakfast Included",973,Non-Refundable
+H300,Lemon Tree Suites,"Visakhapatnam, India",18034,4.2,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Bar, Swimming Pool",1479,Free Cancellation until 24h before check-in
+H301,Taj Inn,"Jodhpur, India",36441,3.9,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Restaurant, Breakfast Included",219,Free Cancellation until 24h before check-in
+H302,Novotel Grand,"Mumbai, India",5331,4.5,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Bar, Swimming Pool, Free Wifi",1172,Non-Refundable
+H303,Hyatt Palace,"Nashik, India",12384,4.1,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Restaurant, Swimming Pool, Free Wifi, Bar, Parking",287,Free Cancellation until 24h before check-in
+H304,Hyatt Inn,"Jaisalmer, India",23366,4.8,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Breakfast Included, Spa, Parking",1313,Free Cancellation until 24h before check-in
+H305,Hyatt Inn,"Aurangabad, India",18380,3.5,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Swimming Pool, Free Wifi, Spa, Gym",681,Free Cancellation until 24h before check-in
+H306,FabHotels Palace,"Hyderabad, India",4945,4.0,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Gym, Spa, Parking, Bar",1698,Free Cancellation until 24h before check-in
+H307,Hyatt Regency,"Surat, India",8506,4.0,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Gym, Bar, Spa, Swimming Pool, Parking",351,Free Cancellation until 24h before check-in
+H308,Fortune Regency,"Nashik, India",18988,4.7,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Swimming Pool, Breakfast Included, Gym",778,Non-Refundable
+H309,Hyatt Regency,"Chennai, India",8778,4.0,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Spa, Gym, Breakfast Included, Parking, Swimming Pool",671,Non-Refundable
+H310,ITC Palace,"Nashik, India",13477,4.5,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Gym, Spa, Breakfast Included, Parking, Restaurant",1239,Non-Refundable
+H311,Novotel Towers,"Pune, India",1821,4.5,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Gym, Breakfast Included, Bar, Parking, Swimming Pool",1991,Non-Refundable
+H312,Treebo Grand,"Varanasi, India",1852,4.6,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Parking, Restaurant, Free Wifi, Bar, Gym",1531,Free Cancellation until 24h before check-in
+H313,Ginger Plaza,"Mysore, India",6451,3.8,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Bar, Restaurant, Free Wifi, Parking",702,Free Cancellation until 24h before check-in
+H314,Hyatt Suites,"Nashik, India",15723,3.6,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Parking, Swimming Pool, Bar, Restaurant",171,Non-Refundable
+H315,Novotel Grand,"Jodhpur, India",20591,4.9,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Breakfast Included, Free Wifi",55,Free Cancellation until 24h before check-in
+H316,ITC Palace,"Amritsar, India",24972,3.7,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Swimming Pool, Restaurant",333,Non-Refundable
+H317,Marriott Plaza,"Jaipur, India",3049,3.7,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Bar, Swimming Pool, Free Wifi",1401,Non-Refundable
+H318,Novotel Palace,"Chandigarh, India",22755,3.9,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Free Wifi, Parking, Spa, Swimming Pool",183,Free Cancellation until 24h before check-in
+H319,Lemon Tree Grand,"Trichy, India",3313,4.4,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Parking, Swimming Pool, Gym, Restaurant",1681,Non-Refundable
+H320,Le Meridien Suites,"Jaipur, India",22522,4.1,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Restaurant, Bar",731,Free Cancellation until 24h before check-in
+H321,Ginger Regency,"Chandigarh, India",5053,4.3,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Restaurant, Free Wifi",877,Non-Refundable
+H322,Ginger Regency,"Jodhpur, India",22717,4.5,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Restaurant, Spa, Gym, Swimming Pool, Parking",1749,Free Cancellation until 24h before check-in
+H323,Oyo Townhouse Towers,"Amritsar, India",1001,4.6,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Bar, Swimming Pool, Free Wifi",1669,Non-Refundable
+H324,Radisson Blu Regency,"Nagpur, India",21018,4.5,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Restaurant, Bar, Spa",879,Free Cancellation until 24h before check-in
+H325,Ginger Palace,"Raipur, India",14489,4.2,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Swimming Pool, Breakfast Included",1192,Free Cancellation until 24h before check-in
+H326,Marriott Plaza,"Guwahati, India",19278,4.0,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Gym, Spa, Bar, Parking",1150,Free Cancellation until 24h before check-in
+H327,Ginger Plaza,"Manali, India",2575,4.3,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Breakfast Included, Restaurant, Spa, Free Wifi, Swimming Pool",1789,Non-Refundable
+H328,Sarovar Portico Regency,"Kolkata, India",9645,4.9,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Gym, Breakfast Included, Spa, Free Wifi",591,Free Cancellation until 24h before check-in
+H329,Taj Palace,"Haridwar, India",13355,3.7,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Breakfast Included, Bar, Swimming Pool, Gym, Restaurant",754,Free Cancellation until 24h before check-in
+H330,Sarovar Portico Residency,"Tirupati, India",11121,3.8,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Swimming Pool, Breakfast Included",1007,Free Cancellation until 24h before check-in
+H331,Marriott Palace,"Ludhiana, India",3517,4.3,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Swimming Pool, Restaurant, Spa, Breakfast Included, Free Wifi",1680,Free Cancellation until 24h before check-in
+H332,Hyatt Towers,"Ranchi, India",10722,4.8,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Parking, Free Wifi, Breakfast Included, Spa, Gym",1001,Free Cancellation until 24h before check-in
+H333,Marriott Residency,"Mangalore, India",16019,3.9,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Breakfast Included, Gym, Spa",1074,Free Cancellation until 24h before check-in
+H334,Le Meridien Towers,"Chennai, India",9052,4.8,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Restaurant, Spa, Gym, Breakfast Included",770,Free Cancellation until 24h before check-in
+H335,Sarovar Portico Plaza,"Udaipur, India",4483,3.6,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Gym, Spa, Free Wifi, Swimming Pool",123,Non-Refundable
+H336,Novotel Suites,"Lucknow, India",17713,4.0,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Restaurant, Free Wifi, Spa, Gym",133,Non-Refundable
+H337,Radisson Blu Suites,"Gangtok, India",6878,4.8,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Breakfast Included, Restaurant, Gym, Spa",1622,Free Cancellation until 24h before check-in
+H338,Lemon Tree Inn,"Haridwar, India",4976,4.9,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Restaurant, Bar, Breakfast Included, Gym",653,Free Cancellation until 24h before check-in
+H339,Le Meridien Plaza,"Gwalior, India",19472,3.6,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Bar, Breakfast Included, Free Wifi, Parking",185,Free Cancellation until 24h before check-in
+H340,Novotel Suites,"Lucknow, India",7119,3.8,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Restaurant, Parking, Breakfast Included",203,Free Cancellation until 24h before check-in
+H341,Lemon Tree Palace,"Bhopal, India",17202,5.0,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Breakfast Included, Restaurant, Swimming Pool",897,Free Cancellation until 24h before check-in
+H342,Ginger Grand,"Guwahati, India",10900,3.8,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Parking, Restaurant, Breakfast Included",870,Free Cancellation until 24h before check-in
+H343,Oberoi Inn,"Tirupati, India",24331,4.3,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Parking, Swimming Pool, Gym, Spa",1298,Non-Refundable
+H344,Oberoi Towers,"Jodhpur, India",34105,3.6,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Free Wifi, Spa, Gym, Parking",1814,Free Cancellation until 24h before check-in
+H345,Treebo Residency,"Visakhapatnam, India",2802,4.6,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Breakfast Included, Spa",1951,Non-Refundable
+H346,Oyo Townhouse Plaza,"Kozhikode, India",2260,4.0,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Gym, Restaurant",1419,Non-Refundable
+H347,Sarovar Portico Grand,"Delhi, India",19318,4.0,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Gym, Spa",1935,Free Cancellation until 24h before check-in
+H348,Fortune Towers,"Bangalore, India",21386,4.3,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Gym, Breakfast Included, Bar, Restaurant",1666,Free Cancellation until 24h before check-in
+H349,Sarovar Portico Regency,"Jaipur, India",8531,4.0,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Breakfast Included, Parking, Restaurant",1803,Free Cancellation until 24h before check-in
+H350,Treebo Palace,"Rishikesh, India",2914,4.1,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Bar, Parking, Breakfast Included, Swimming Pool, Free Wifi",1547,Non-Refundable
+H351,Hyatt Palace,"Delhi, India",18525,4.4,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Swimming Pool, Restaurant",1030,Free Cancellation until 24h before check-in
+H352,The Park Regency,"Gangtok, India",18740,3.6,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Free Wifi, Gym",473,Free Cancellation until 24h before check-in
+H353,Novotel Palace,"Hampi, India",3992,3.6,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Bar, Free Wifi, Gym",1080,Free Cancellation until 24h before check-in
+H354,Treebo Plaza,"Haridwar, India",1938,4.9,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Gym, Parking",1604,Free Cancellation until 24h before check-in
+H355,Hyatt Suites,"Udaipur, India",23862,4.4,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Free Wifi, Restaurant, Bar, Breakfast Included",1564,Free Cancellation until 24h before check-in
+H356,Marriott Regency,"Dehradun, India",10120,3.7,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Bar, Restaurant, Parking",1841,Free Cancellation until 24h before check-in
+H357,Fortune Towers,"Mysore, India",7674,4.1,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Bar, Restaurant, Breakfast Included, Spa, Parking",1945,Non-Refundable
+H358,Fortune Inn,"Udaipur, India",9826,5.0,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Free Wifi, Bar, Restaurant, Parking, Swimming Pool",785,Free Cancellation until 24h before check-in
+H359,Le Meridien Suites,"Bhubaneswar, India",18132,3.7,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Spa, Bar, Free Wifi",1360,Free Cancellation until 24h before check-in
+H360,Oberoi Grand,"Hyderabad, India",16600,3.5,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Free Wifi, Bar, Restaurant, Swimming Pool",273,Non-Refundable
+H361,Taj Residency,"Goa, India",38507,4.4,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Breakfast Included, Restaurant",1790,Free Cancellation until 24h before check-in
+H362,Lalit Inn,"Udaipur, India",19575,4.4,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Breakfast Included, Gym, Swimming Pool, Bar",583,Non-Refundable
+H363,Novotel Towers,"Jaisalmer, India",5164,4.7,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Parking, Spa",668,Free Cancellation until 24h before check-in
+H364,Lemon Tree Palace,"Hampi, India",21393,4.5,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Gym, Swimming Pool, Breakfast Included, Bar",1473,Free Cancellation until 24h before check-in
+H365,Radisson Blu Towers,"Lucknow, India",20439,4.6,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Gym, Parking, Breakfast Included",1843,Free Cancellation until 24h before check-in
+H366,Marriott Grand,"Varanasi, India",11871,3.6,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Swimming Pool",530,Non-Refundable
+H367,Ginger Palace,"Dehradun, India",20636,4.4,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Spa, Bar, Breakfast Included",1770,Non-Refundable
+H368,Lalit Residency,"Gwalior, India",19419,4.0,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Free Wifi, Parking, Bar",1092,Non-Refundable
+H369,Radisson Blu Grand,"Kolkata, India",14297,4.4,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Spa, Gym, Restaurant",1849,Free Cancellation until 24h before check-in
+H370,Oyo Townhouse Towers,"Amritsar, India",1604,4.0,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Swimming Pool, Breakfast Included, Free Wifi",1319,Free Cancellation until 24h before check-in
+H371,The Park Suites,"Port Blair, India",2311,4.2,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Restaurant, Free Wifi, Gym, Breakfast Included",1913,Free Cancellation until 24h before check-in
+H372,Westin Suites,"Patna, India",4493,3.6,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Free Wifi, Parking",367,Non-Refundable
+H373,Oberoi Grand,"Udaipur, India",20033,4.6,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Gym, Spa, Breakfast Included, Parking",1723,Non-Refundable
+H374,The Park Palace,"Dehradun, India",8445,4.8,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Swimming Pool, Breakfast Included, Gym, Parking, Free Wifi",1804,Free Cancellation until 24h before check-in
+H375,Westin Palace,"Trichy, India",4288,3.7,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Parking, Bar",1106,Free Cancellation until 24h before check-in
+H376,Le Meridien Plaza,"Darjeeling, India",3870,4.4,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Spa, Free Wifi, Swimming Pool, Gym, Breakfast Included",243,Free Cancellation until 24h before check-in
+H377,Novotel Towers,"Surat, India",18500,4.9,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Gym, Spa, Restaurant, Parking",1636,Non-Refundable
+H378,Le Meridien Palace,"Darjeeling, India",6632,4.2,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Gym, Breakfast Included, Swimming Pool",449,Free Cancellation until 24h before check-in
+H379,Le Meridien Grand,"Lucknow, India",18275,3.7,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Gym, Swimming Pool, Bar, Restaurant, Breakfast Included",1641,Free Cancellation until 24h before check-in
+H380,ITC Towers,"Udaipur, India",19355,4.3,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Breakfast Included, Restaurant",635,Free Cancellation until 24h before check-in
+H381,Hyatt Residency,"Udaipur, India",7807,4.9,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Bar, Gym",497,Non-Refundable
+H382,Oyo Townhouse Residency,"Darjeeling, India",2521,4.9,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Breakfast Included, Restaurant",193,Free Cancellation until 24h before check-in
+H383,Taj Residency,"Kozhikode, India",11109,4.6,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Breakfast Included, Free Wifi, Bar, Spa, Restaurant",1607,Free Cancellation until 24h before check-in
+H384,Novotel Residency,"Kochi, India",12435,3.8,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Breakfast Included, Swimming Pool, Parking, Free Wifi, Gym",894,Non-Refundable
+H385,Oyo Townhouse Plaza,"Hyderabad, India",2622,4.1,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Restaurant, Parking",1348,Free Cancellation until 24h before check-in
+H386,Ginger Inn,"Srinagar, India",6623,3.9,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Gym, Restaurant, Bar",88,Free Cancellation until 24h before check-in
+H387,Sarovar Portico Residency,"Bhopal, India",22467,4.6,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Swimming Pool, Free Wifi, Parking, Gym",1461,Free Cancellation until 24h before check-in
+H388,Treebo Residency,"Hampi, India",1023,4.0,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Gym, Restaurant, Breakfast Included, Spa, Parking",1009,Free Cancellation until 24h before check-in
+H389,Lemon Tree Regency,"Dehradun, India",22598,4.0,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Parking, Free Wifi, Swimming Pool, Gym",1016,Free Cancellation until 24h before check-in
+H390,The Park Plaza,"Agra, India",8195,4.6,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Spa, Gym, Swimming Pool, Restaurant",1911,Free Cancellation until 24h before check-in
+H391,Fortune Residency,"Bangalore, India",24414,3.6,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Restaurant, Free Wifi, Bar",56,Free Cancellation until 24h before check-in
+H392,Westin Palace,"Goa, India",23787,4.8,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Free Wifi, Bar, Spa",122,Non-Refundable
+H393,Oyo Townhouse Plaza,"Aurangabad, India",2900,3.5,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Parking, Restaurant",242,Free Cancellation until 24h before check-in
+H394,Ginger Regency,"Chennai, India",19227,4.7,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Bar, Breakfast Included",65,Free Cancellation until 24h before check-in
+H395,Oyo Townhouse Suites,"Ahmedabad, India",1433,5.0,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Gym, Free Wifi, Swimming Pool, Parking, Breakfast Included",1979,Free Cancellation until 24h before check-in
+H396,Sarovar Portico Regency,"Jodhpur, India",19714,4.0,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Swimming Pool, Gym, Bar, Parking",1213,Non-Refundable
+H397,Treebo Towers,"Bhubaneswar, India",2083,3.9,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Free Wifi, Breakfast Included, Gym, Bar",1834,Non-Refundable
+H398,Hyatt Towers,"Udaipur, India",20710,4.4,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Gym, Spa",1949,Free Cancellation until 24h before check-in
+H399,Le Meridien Plaza,"Shimla, India",22073,4.4,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Bar, Swimming Pool, Free Wifi, Parking",1948,Free Cancellation until 24h before check-in
+H400,Ginger Grand,"Mumbai, India",19844,4.1,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Parking, Breakfast Included, Spa, Swimming Pool, Free Wifi",1941,Free Cancellation until 24h before check-in
+H401,Lemon Tree Plaza,"Mangalore, India",8612,4.3,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Spa, Bar, Swimming Pool, Free Wifi",1327,Free Cancellation until 24h before check-in
+H402,Lalit Residency,"Mangalore, India",19786,4.1,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Gym, Free Wifi, Breakfast Included",602,Free Cancellation until 24h before check-in
+H403,Ginger Palace,"Kochi, India",21745,4.4,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Breakfast Included, Parking, Free Wifi, Swimming Pool",1893,Non-Refundable
+H404,Sarovar Portico Grand,"Hyderabad, India",6151,4.3,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Free Wifi, Swimming Pool, Restaurant",656,Free Cancellation until 24h before check-in
+H405,Hyatt Plaza,"Kozhikode, India",17054,4.0,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Spa, Swimming Pool, Gym, Parking",1815,Non-Refundable
+H406,Ginger Grand,"Surat, India",17460,4.7,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Breakfast Included, Free Wifi, Swimming Pool, Spa",1002,Free Cancellation until 24h before check-in
+H407,Ginger Towers,"Srinagar, India",10892,3.6,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Bar, Parking, Gym, Breakfast Included, Restaurant",743,Non-Refundable
+H408,Lalit Residency,"Vadodara, India",16328,3.7,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Breakfast Included, Swimming Pool, Gym, Restaurant",903,Non-Refundable
+H409,Westin Suites,"Chennai, India",20797,4.3,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Bar, Restaurant, Swimming Pool, Breakfast Included",922,Free Cancellation until 24h before check-in
+H410,Lalit Suites,"Indore, India",3327,4.1,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Bar, Breakfast Included",510,Free Cancellation until 24h before check-in
+H411,Treebo Regency,"Srinagar, India",1577,4.4,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Swimming Pool, Breakfast Included, Spa",1623,Free Cancellation until 24h before check-in
+H412,The Park Regency,"Amritsar, India",15494,4.7,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Free Wifi, Spa, Gym",1796,Free Cancellation until 24h before check-in
+H413,Radisson Blu Regency,"Vijayawada, India",13001,4.2,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Free Wifi, Restaurant, Swimming Pool",1294,Free Cancellation until 24h before check-in
+H414,The Park Regency,"Jaisalmer, India",11540,3.7,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Restaurant, Swimming Pool, Free Wifi",1610,Non-Refundable
+H415,Westin Grand,"Srinagar, India",21858,4.2,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Free Wifi, Parking, Spa, Swimming Pool, Breakfast Included",1528,Free Cancellation until 24h before check-in
+H416,Ginger Plaza,"Manali, India",13642,4.9,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Free Wifi, Parking, Swimming Pool",1367,Free Cancellation until 24h before check-in
+H417,ITC Inn,"Nagpur, India",22241,4.2,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Spa, Swimming Pool, Free Wifi",1471,Free Cancellation until 24h before check-in
+H418,ITC Regency,"Visakhapatnam, India",7934,3.6,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Breakfast Included, Parking, Bar, Spa",1101,Free Cancellation until 24h before check-in
+H419,Fortune Residency,"Varanasi, India",2455,3.9,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Free Wifi, Bar, Breakfast Included, Restaurant",799,Free Cancellation until 24h before check-in
+H420,Treebo Residency,"Mysore, India",1856,4.9,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Free Wifi, Bar, Spa",204,Non-Refundable
+H421,Lalit Grand,"Vadodara, India",6224,4.6,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Free Wifi, Gym",915,Free Cancellation until 24h before check-in
+H422,Novotel Towers,"Ranchi, India",20036,4.8,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Bar, Free Wifi, Breakfast Included",883,Free Cancellation until 24h before check-in
+H423,Westin Regency,"Guwahati, India",8778,4.1,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Breakfast Included",1420,Free Cancellation until 24h before check-in
+H424,Ginger Grand,"Mumbai, India",12101,4.9,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Restaurant, Gym",572,Free Cancellation until 24h before check-in
+H425,Oberoi Regency,"Agra, India",38987,4.0,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Free Wifi, Breakfast Included, Swimming Pool",542,Non-Refundable
+H426,Oyo Townhouse Plaza,"Hampi, India",2665,3.8,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Restaurant, Free Wifi, Parking, Bar, Swimming Pool",783,Free Cancellation until 24h before check-in
+H427,Novotel Suites,"Bangalore, India",12803,4.3,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Parking, Breakfast Included, Swimming Pool, Bar, Gym",1026,Free Cancellation until 24h before check-in
+H428,Treebo Regency,"Kolkata, India",1827,4.8,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Swimming Pool, Breakfast Included, Restaurant",602,Non-Refundable
+H429,Fortune Inn,"Jodhpur, India",16789,4.6,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Spa, Free Wifi, Restaurant",762,Non-Refundable
+H430,Lemon Tree Inn,"Madurai, India",12425,4.2,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Spa, Bar, Breakfast Included",1767,Non-Refundable
+H431,Treebo Plaza,"Chennai, India",2219,4.1,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Spa, Breakfast Included, Parking",894,Free Cancellation until 24h before check-in
+H432,Marriott Towers,"Jodhpur, India",19807,4.6,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Free Wifi, Parking, Restaurant",334,Free Cancellation until 24h before check-in
+H433,Marriott Residency,"Mumbai, India",3685,4.9,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Swimming Pool, Bar, Spa, Free Wifi",1580,Free Cancellation until 24h before check-in
+H434,FabHotels Plaza,"Ranchi, India",14962,3.9,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Swimming Pool, Free Wifi",1968,Non-Refundable
+H435,Hyatt Inn,"Raipur, India",11451,4.7,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Spa, Parking, Restaurant",175,Free Cancellation until 24h before check-in
+H436,FabHotels Palace,"Chennai, India",24705,4.0,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Parking, Swimming Pool",1380,Free Cancellation until 24h before check-in
+H437,Oyo Townhouse Regency,"Madurai, India",2569,4.7,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Swimming Pool, Parking, Free Wifi",1057,Non-Refundable
+H438,Treebo Regency,"Udaipur, India",2782,3.5,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Restaurant, Gym, Spa",1241,Free Cancellation until 24h before check-in
+H439,Marriott Plaza,"Guwahati, India",3033,4.8,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Spa, Breakfast Included, Restaurant, Free Wifi, Parking",1237,Free Cancellation until 24h before check-in
+H440,Taj Inn,"Aurangabad, India",24235,4.3,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Free Wifi, Parking, Swimming Pool, Restaurant, Spa",195,Non-Refundable
+H441,Taj Grand,"Srinagar, India",28771,4.4,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Gym, Parking, Free Wifi, Swimming Pool, Breakfast Included",1222,Non-Refundable
+H442,Marriott Towers,"Pune, India",8580,3.6,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Restaurant, Parking, Gym",635,Free Cancellation until 24h before check-in
+H443,Hyatt Residency,"Mumbai, India",23417,4.9,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Swimming Pool, Restaurant, Free Wifi, Bar",970,Free Cancellation until 24h before check-in
+H444,Marriott Plaza,"Agra, India",18269,3.8,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Breakfast Included, Gym, Swimming Pool",1499,Free Cancellation until 24h before check-in
+H445,Marriott Regency,"Lucknow, India",14126,4.1,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Free Wifi, Bar, Spa, Swimming Pool",1895,Non-Refundable
+H446,Treebo Plaza,"Chandigarh, India",1202,4.2,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Free Wifi, Parking, Spa",2000,Free Cancellation until 24h before check-in
+H447,Taj Towers,"Shimla, India",33399,4.3,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Free Wifi, Gym",1648,Free Cancellation until 24h before check-in
+H448,Ginger Towers,"Darjeeling, India",15693,4.1,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Gym, Spa, Restaurant",602,Free Cancellation until 24h before check-in
+H449,Oyo Townhouse Residency,"Coimbatore, India",2398,4.1,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Free Wifi, Bar, Breakfast Included, Parking",1902,Non-Refundable
+H450,Treebo Palace,"Ludhiana, India",1087,4.8,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Spa, Bar, Free Wifi, Gym, Swimming Pool",811,Non-Refundable
+H451,Taj Plaza,"Ludhiana, India",10643,4.1,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Free Wifi, Gym, Bar, Breakfast Included, Restaurant",1412,Free Cancellation until 24h before check-in
+H452,FabHotels Palace,"Goa, India",9818,3.7,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Bar, Breakfast Included, Restaurant, Spa",1127,Non-Refundable
+H453,Novotel Palace,"Port Blair, India",10341,3.9,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Gym, Free Wifi, Spa, Parking",1048,Non-Refundable
+H454,Lalit Residency,"Gangtok, India",5293,4.3,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Bar, Restaurant, Spa, Swimming Pool",1347,Free Cancellation until 24h before check-in
+H455,Lemon Tree Inn,"Mumbai, India",15218,4.3,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Spa, Restaurant, Gym, Breakfast Included",647,Free Cancellation until 24h before check-in
+H456,Lemon Tree Regency,"Surat, India",4876,4.8,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Free Wifi, Swimming Pool, Restaurant, Parking, Bar",701,Free Cancellation until 24h before check-in
+H457,Radisson Blu Palace,"Varanasi, India",13297,4.3,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Free Wifi, Bar, Spa, Swimming Pool, Parking",374,Non-Refundable
+H458,Lalit Grand,"Nashik, India",8687,4.1,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Parking, Breakfast Included, Free Wifi, Spa, Gym",414,Free Cancellation until 24h before check-in
+H459,ITC Grand,"Hyderabad, India",11093,4.8,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Restaurant, Parking, Gym, Spa, Breakfast Included",596,Free Cancellation until 24h before check-in
+H460,The Park Regency,"Darjeeling, India",14226,4.5,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Restaurant, Breakfast Included",918,Free Cancellation until 24h before check-in
+H461,ITC Inn,"Haridwar, India",6865,3.7,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Free Wifi, Gym, Parking",1294,Free Cancellation until 24h before check-in
+H462,FabHotels Inn,"Hampi, India",10969,5.0,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Restaurant, Breakfast Included, Parking",1337,Free Cancellation until 24h before check-in
+H463,Hyatt Suites,"Jodhpur, India",19225,4.7,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Swimming Pool, Breakfast Included, Free Wifi, Restaurant, Bar",1873,Free Cancellation until 24h before check-in
+H464,Lemon Tree Grand,"Kochi, India",9972,4.0,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Restaurant, Spa, Gym, Free Wifi, Bar",291,Free Cancellation until 24h before check-in
+H465,Treebo Plaza,"Kozhikode, India",1881,4.5,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Breakfast Included, Free Wifi, Gym, Swimming Pool, Restaurant",1425,Non-Refundable
+H466,Marriott Inn,"Kolkata, India",5511,4.6,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Parking, Swimming Pool, Spa, Breakfast Included, Free Wifi",259,Free Cancellation until 24h before check-in
+H467,Hyatt Towers,"Gwalior, India",15931,3.6,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Restaurant, Bar, Spa, Gym",449,Free Cancellation until 24h before check-in
+H468,Fortune Suites,"Tirupati, India",2503,4.3,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Free Wifi, Swimming Pool, Bar, Spa",1947,Free Cancellation until 24h before check-in
+H469,Ginger Suites,"Hampi, India",9727,4.2,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Restaurant, Swimming Pool, Gym, Free Wifi, Breakfast Included",457,Free Cancellation until 24h before check-in
+H470,ITC Plaza,"Nagpur, India",10692,4.5,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Restaurant, Breakfast Included, Gym",1611,Non-Refundable
+H471,Oberoi Inn,"Amritsar, India",17941,4.3,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Free Wifi, Bar, Breakfast Included, Restaurant",1658,Non-Refundable
+H472,Treebo Plaza,"Nagpur, India",2551,3.9,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Bar, Spa, Parking, Restaurant",246,Free Cancellation until 24h before check-in
+H473,Taj Palace,"Hyderabad, India",19758,4.6,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Swimming Pool, Restaurant, Parking, Spa",1642,Free Cancellation until 24h before check-in
+H474,Treebo Regency,"Tirupati, India",2954,3.6,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Bar, Spa, Parking, Restaurant",1516,Free Cancellation until 24h before check-in
+H475,Hyatt Regency,"Tirupati, India",15256,3.6,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Swimming Pool, Restaurant, Bar, Gym, Spa",1907,Free Cancellation until 24h before check-in
+H476,Lemon Tree Plaza,"Indore, India",22933,4.5,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Spa, Swimming Pool",592,Free Cancellation until 24h before check-in
+H477,Le Meridien Towers,"Visakhapatnam, India",1581,4.1,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Parking, Bar, Spa",1866,Free Cancellation until 24h before check-in
+H478,Fortune Palace,"Raipur, India",3955,4.2,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Breakfast Included, Spa, Restaurant, Parking",938,Non-Refundable
+H479,Le Meridien Suites,"Hampi, India",21234,4.9,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Breakfast Included, Gym",610,Free Cancellation until 24h before check-in
+H480,Treebo Palace,"Kochi, India",2334,3.7,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Gym, Free Wifi, Restaurant, Breakfast Included",283,Free Cancellation until 24h before check-in
+H481,Radisson Blu Inn,"Pune, India",23408,3.6,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Swimming Pool, Parking",369,Free Cancellation until 24h before check-in
+H482,Novotel Inn,"Mangalore, India",16390,4.7,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Gym, Bar",977,Free Cancellation until 24h before check-in
+H483,Ginger Suites,"Ranchi, India",5911,4.7,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Breakfast Included, Parking, Bar, Gym, Swimming Pool",1811,Free Cancellation until 24h before check-in
+H484,Taj Plaza,"Agra, India",34470,4.0,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Swimming Pool, Gym",638,Non-Refundable
+H485,Fortune Residency,"Dehradun, India",17286,4.8,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Free Wifi, Gym",1169,Non-Refundable
+H486,Treebo Residency,"Udaipur, India",2351,4.1,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Free Wifi, Gym, Restaurant, Parking, Spa",637,Free Cancellation until 24h before check-in
+H487,ITC Grand,"Pune, India",7918,5.0,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Gym, Breakfast Included",290,Non-Refundable
+H488,Hyatt Residency,"Surat, India",21400,3.9,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Parking, Spa, Swimming Pool",1011,Free Cancellation until 24h before check-in
+H489,Novotel Suites,"Thiruvananthapuram, India",23149,4.9,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Breakfast Included, Bar, Gym",278,Non-Refundable
+H490,Lalit Inn,"Udaipur, India",14914,4.3,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Swimming Pool, Free Wifi, Restaurant, Spa, Bar",1658,Free Cancellation until 24h before check-in
+H491,Lalit Regency,"Manali, India",4136,4.7,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Parking, Restaurant, Free Wifi, Breakfast Included",157,Free Cancellation until 24h before check-in
+H492,Sarovar Portico Palace,"Bhubaneswar, India",19966,4.5,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Swimming Pool, Breakfast Included",1011,Free Cancellation until 24h before check-in
+H493,Hyatt Residency,"Surat, India",10010,4.2,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Parking, Bar, Swimming Pool, Gym",861,Free Cancellation until 24h before check-in
+H494,Le Meridien Residency,"Haridwar, India",21928,3.6,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Free Wifi, Spa",1464,Non-Refundable
+H495,Ginger Towers,"Ranchi, India",7867,4.1,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Breakfast Included, Free Wifi, Swimming Pool, Gym, Restaurant",1273,Free Cancellation until 24h before check-in
+H496,Oberoi Residency,"Lucknow, India",19471,4.6,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Swimming Pool, Breakfast Included, Bar, Spa",379,Free Cancellation until 24h before check-in
+H497,Taj Palace,"Trichy, India",35648,4.8,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Restaurant, Breakfast Included, Parking",740,Free Cancellation until 24h before check-in
+H498,Fortune Suites,"Vadodara, India",22986,3.6,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Gym, Bar, Parking, Free Wifi",1995,Free Cancellation until 24h before check-in
+H499,Lalit Suites,"Ranchi, India",22253,3.9,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Swimming Pool, Free Wifi, Restaurant, Bar",1728,Free Cancellation until 24h before check-in
+H500,Le Meridien Suites,"Ahmedabad, India",13603,4.1,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Bar, Swimming Pool",853,Free Cancellation until 24h before check-in
+H501,Taj Inn,"Lucknow, India",31791,3.6,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Bar, Parking, Spa",1238,Non-Refundable
+H502,Oberoi Palace,"Indore, India",26278,4.0,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Breakfast Included, Parking, Free Wifi, Restaurant",1480,Free Cancellation until 24h before check-in
+H503,FabHotels Regency,"Udaipur, India",14767,5.0,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Spa, Parking",1779,Free Cancellation until 24h before check-in
+H504,Treebo Grand,"Indore, India",2229,4.7,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Gym, Bar, Spa, Restaurant",616,Free Cancellation until 24h before check-in
+H505,Hyatt Towers,"Varanasi, India",13337,4.8,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Breakfast Included, Swimming Pool, Spa",1200,Non-Refundable
+H506,The Park Regency,"Goa, India",11302,4.4,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Swimming Pool, Free Wifi, Bar, Gym",464,Free Cancellation until 24h before check-in
+H507,Taj Inn,"Coimbatore, India",18609,4.1,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Restaurant, Free Wifi, Bar",1604,Free Cancellation until 24h before check-in
+H508,Oberoi Regency,"Rishikesh, India",14080,4.2,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Restaurant, Spa",1451,Free Cancellation until 24h before check-in
+H509,Hyatt Palace,"Srinagar, India",22412,4.6,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Spa, Breakfast Included, Swimming Pool, Parking, Free Wifi",399,Non-Refundable
+H510,Westin Towers,"Vadodara, India",23197,3.8,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Spa, Restaurant, Swimming Pool, Gym, Breakfast Included",1402,Free Cancellation until 24h before check-in
+H511,Sarovar Portico Suites,"Kochi, India",16486,3.6,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Restaurant, Spa, Bar, Breakfast Included",1296,Non-Refundable
+H512,Lemon Tree Regency,"Jaipur, India",18221,4.1,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Bar, Gym, Parking, Swimming Pool, Breakfast Included",695,Free Cancellation until 24h before check-in
+H513,Oyo Townhouse Palace,"Thiruvananthapuram, India",1642,4.4,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Gym, Free Wifi, Breakfast Included",114,Free Cancellation until 24h before check-in
+H514,Novotel Plaza,"Manali, India",17414,4.0,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Free Wifi, Parking, Spa",689,Free Cancellation until 24h before check-in
+H515,Oyo Townhouse Regency,"Trichy, India",1205,4.0,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Spa, Restaurant, Breakfast Included, Parking, Swimming Pool",1732,Free Cancellation until 24h before check-in
+H516,Oyo Townhouse Residency,"Indore, India",2660,4.7,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Swimming Pool, Bar, Free Wifi",381,Free Cancellation until 24h before check-in
+H517,Hyatt Towers,"Jaisalmer, India",18068,3.9,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Restaurant, Spa, Breakfast Included",1131,Free Cancellation until 24h before check-in
+H518,Le Meridien Towers,"Kozhikode, India",21862,4.7,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Swimming Pool, Spa, Gym, Breakfast Included, Free Wifi",456,Free Cancellation until 24h before check-in
+H519,Le Meridien Residency,"Hyderabad, India",18084,4.1,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Free Wifi, Breakfast Included",458,Free Cancellation until 24h before check-in
+H520,ITC Towers,"Darjeeling, India",20366,4.6,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Gym, Swimming Pool, Breakfast Included, Bar",757,Free Cancellation until 24h before check-in
+H521,Le Meridien Residency,"Kozhikode, India",8035,4.7,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Parking, Breakfast Included",1848,Non-Refundable
+H522,Le Meridien Suites,"Varanasi, India",6165,4.6,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Bar, Spa, Free Wifi, Restaurant",908,Free Cancellation until 24h before check-in
+H523,Hyatt Palace,"Gwalior, India",8267,4.4,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Breakfast Included, Bar",1478,Non-Refundable
+H524,Lemon Tree Suites,"Ranchi, India",13177,3.7,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Gym, Bar, Spa, Parking, Swimming Pool",1287,Non-Refundable
+H525,ITC Plaza,"Trichy, India",16594,3.9,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Bar, Free Wifi, Restaurant",211,Free Cancellation until 24h before check-in
+H526,Ginger Plaza,"Visakhapatnam, India",7625,4.2,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Spa, Restaurant, Parking, Free Wifi",685,Non-Refundable
+H527,Oyo Townhouse Towers,"Delhi, India",1140,4.3,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Gym, Swimming Pool",241,Free Cancellation until 24h before check-in
+H528,Sarovar Portico Inn,"Haridwar, India",5684,4.1,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Breakfast Included, Gym, Parking",1355,Non-Refundable
+H529,The Park Grand,"Ahmedabad, India",13053,5.0,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Breakfast Included, Free Wifi",1175,Free Cancellation until 24h before check-in
+H530,Taj Suites,"Nagpur, India",10640,3.9,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Restaurant, Free Wifi",533,Non-Refundable
+H531,Sarovar Portico Suites,"Goa, India",14523,3.6,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Breakfast Included, Parking",1768,Free Cancellation until 24h before check-in
+H532,Fortune Inn,"Indore, India",24746,4.6,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Bar, Spa",1917,Non-Refundable
+H533,Novotel Palace,"Visakhapatnam, India",19059,4.7,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Parking, Swimming Pool, Restaurant",287,Free Cancellation until 24h before check-in
+H534,Oberoi Palace,"Darjeeling, India",21361,4.3,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Gym, Parking",565,Non-Refundable
+H535,Oberoi Towers,"Indore, India",26606,3.6,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Free Wifi, Gym, Breakfast Included",1997,Free Cancellation until 24h before check-in
+H536,ITC Grand,"Dehradun, India",18234,4.0,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Spa, Restaurant, Free Wifi, Parking, Breakfast Included",1690,Non-Refundable
+H537,Marriott Regency,"Bangalore, India",19543,3.6,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Spa, Bar, Swimming Pool, Breakfast Included, Restaurant",1571,Non-Refundable
+H538,FabHotels Towers,"Hyderabad, India",4338,4.1,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Free Wifi, Gym, Parking, Restaurant, Spa",1419,Free Cancellation until 24h before check-in
+H539,FabHotels Regency,"Kochi, India",13130,4.5,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Free Wifi, Breakfast Included, Swimming Pool, Parking",384,Free Cancellation until 24h before check-in
+H540,Lemon Tree Grand,"Bhopal, India",12496,4.5,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Restaurant, Swimming Pool",1320,Non-Refundable
+H541,Novotel Suites,"Kochi, India",21999,4.8,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Bar, Gym, Spa, Free Wifi",673,Non-Refundable
+H542,Sarovar Portico Palace,"Ludhiana, India",3361,4.4,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Breakfast Included, Free Wifi",1899,Free Cancellation until 24h before check-in
+H543,Novotel Grand,"Delhi, India",8276,4.8,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Spa, Parking, Breakfast Included",1798,Free Cancellation until 24h before check-in
+H544,ITC Inn,"Port Blair, India",2724,4.2,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Restaurant, Breakfast Included, Gym, Parking, Free Wifi",1741,Free Cancellation until 24h before check-in
+H545,Oberoi Towers,"Raipur, India",11479,4.3,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Bar, Gym, Swimming Pool, Parking",1157,Free Cancellation until 24h before check-in
+H546,Le Meridien Grand,"Guwahati, India",2740,4.0,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Gym, Spa, Breakfast Included, Restaurant, Free Wifi",211,Free Cancellation until 24h before check-in
+H547,Ginger Plaza,"Patna, India",10637,3.7,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Spa, Restaurant",760,Free Cancellation until 24h before check-in
+H548,Marriott Grand,"Haridwar, India",19761,4.1,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Free Wifi, Gym, Breakfast Included",1157,Free Cancellation until 24h before check-in
+H549,Lalit Grand,"Ludhiana, India",22074,4.0,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Spa, Breakfast Included, Gym, Swimming Pool",1844,Free Cancellation until 24h before check-in
+H550,Oyo Townhouse Plaza,"Hampi, India",1640,4.3,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Swimming Pool, Restaurant, Spa, Gym",1404,Free Cancellation until 24h before check-in
+H551,Fortune Regency,"Chandigarh, India",5261,4.8,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Swimming Pool, Parking, Spa, Gym, Breakfast Included",1613,Free Cancellation until 24h before check-in
+H552,Novotel Residency,"Aurangabad, India",20635,3.7,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Free Wifi, Gym",1034,Free Cancellation until 24h before check-in
+H553,Hyatt Palace,"Nashik, India",10771,3.5,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Free Wifi, Restaurant, Breakfast Included",1640,Free Cancellation until 24h before check-in
+H554,Marriott Towers,"Agra, India",4258,3.9,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Bar, Spa, Restaurant",1163,Free Cancellation until 24h before check-in
+H555,Treebo Towers,"Jaisalmer, India",2617,4.9,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Bar, Parking, Restaurant, Free Wifi",1453,Free Cancellation until 24h before check-in
+H556,Novotel Suites,"Delhi, India",15303,3.7,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Free Wifi, Swimming Pool",1689,Free Cancellation until 24h before check-in
+H557,Treebo Towers,"Bhubaneswar, India",1556,4.4,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Spa, Free Wifi, Restaurant, Bar, Gym",70,Free Cancellation until 24h before check-in
+H558,Lalit Regency,"Srinagar, India",18841,4.0,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Gym, Spa, Bar, Free Wifi, Breakfast Included",147,Non-Refundable
+H559,Taj Grand,"Mangalore, India",11990,4.5,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Free Wifi, Swimming Pool, Breakfast Included, Restaurant",495,Free Cancellation until 24h before check-in
+H560,Treebo Inn,"Mumbai, India",2714,4.9,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Free Wifi, Swimming Pool, Restaurant",950,Free Cancellation until 24h before check-in
+H561,Oberoi Residency,"Rishikesh, India",15677,4.9,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Spa, Breakfast Included, Restaurant, Free Wifi, Gym",731,Non-Refundable
+H562,Treebo Residency,"Gangtok, India",1253,4.8,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Swimming Pool, Bar, Spa",987,Free Cancellation until 24h before check-in
+H563,Hyatt Regency,"Srinagar, India",24454,3.5,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Free Wifi, Parking, Spa",1554,Non-Refundable
+H564,Fortune Suites,"Darjeeling, India",20057,4.7,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Restaurant, Parking, Free Wifi",797,Non-Refundable
+H565,Radisson Blu Grand,"Mysore, India",20730,3.9,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Breakfast Included, Bar, Free Wifi, Parking",1265,Non-Refundable
+H566,Lalit Plaza,"Lucknow, India",24636,4.1,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Breakfast Included, Gym",240,Free Cancellation until 24h before check-in
+H567,Fortune Palace,"Hampi, India",3556,3.9,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Free Wifi, Parking, Swimming Pool",1953,Free Cancellation until 24h before check-in
+H568,FabHotels Palace,"Thiruvananthapuram, India",22514,4.3,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Free Wifi, Swimming Pool, Bar",1797,Free Cancellation until 24h before check-in
+H569,Lalit Inn,"Gangtok, India",19565,4.7,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Bar, Gym, Free Wifi",820,Non-Refundable
+H570,Sarovar Portico Palace,"Manali, India",20562,4.4,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Bar, Free Wifi, Swimming Pool, Parking",329,Free Cancellation until 24h before check-in
+H571,Sarovar Portico Regency,"Mysore, India",1822,3.6,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Spa, Parking, Breakfast Included, Bar",240,Free Cancellation until 24h before check-in
+H572,FabHotels Inn,"Surat, India",15260,4.1,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Gym, Breakfast Included, Parking, Free Wifi",462,Free Cancellation until 24h before check-in
+H573,Oyo Townhouse Inn,"Port Blair, India",1122,3.7,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Parking, Breakfast Included, Spa",1172,Free Cancellation until 24h before check-in
+H574,Treebo Palace,"Raipur, India",1263,4.7,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Bar, Breakfast Included, Spa, Restaurant, Gym",1204,Free Cancellation until 24h before check-in
+H575,Taj Regency,"Jodhpur, India",31481,3.7,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Gym, Restaurant, Parking, Spa",775,Free Cancellation until 24h before check-in
+H576,Le Meridien Residency,"Kolkata, India",18077,3.7,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Swimming Pool, Free Wifi, Parking, Breakfast Included, Bar",1959,Free Cancellation until 24h before check-in
+H577,Westin Plaza,"Raipur, India",14142,3.8,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Parking, Swimming Pool, Bar, Free Wifi, Breakfast Included",1613,Non-Refundable
+H578,Taj Suites,"Patna, India",32302,4.9,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Parking, Breakfast Included, Gym",1402,Free Cancellation until 24h before check-in
+H579,Taj Regency,"Surat, India",30580,3.7,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Restaurant, Swimming Pool, Spa",1168,Non-Refundable
+H580,Lalit Suites,"Hyderabad, India",11329,4.3,https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&q=80,"Spa, Parking, Gym, Swimming Pool, Restaurant",1509,Free Cancellation until 24h before check-in
+H581,Le Meridien Grand,"Bhubaneswar, India",1508,3.9,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Free Wifi, Parking, Gym, Bar",1865,Free Cancellation until 24h before check-in
+H582,Marriott Grand,"Goa, India",9572,4.5,https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80,"Gym, Bar",1671,Free Cancellation until 24h before check-in
+H583,Taj Inn,"Hyderabad, India",31622,3.7,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Swimming Pool, Spa, Parking",1980,Non-Refundable
+H584,Oyo Townhouse Residency,"Kochi, India",2407,4.8,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Spa, Bar, Breakfast Included, Parking, Swimming Pool",633,Free Cancellation until 24h before check-in
+H585,Novotel Plaza,"Kolkata, India",10105,4.3,https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80,"Parking, Bar, Swimming Pool",1670,Non-Refundable
+H586,Oyo Townhouse Residency,"Shimla, India",1529,4.1,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Gym, Parking",1555,Free Cancellation until 24h before check-in
+H587,Novotel Palace,"Bhopal, India",12685,4.6,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Spa, Bar, Swimming Pool, Breakfast Included, Restaurant",915,Free Cancellation until 24h before check-in
+H588,ITC Residency,"Darjeeling, India",2296,4.3,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Parking, Spa, Breakfast Included",943,Non-Refundable
+H589,Westin Inn,"Madurai, India",8819,3.6,https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&q=80,"Breakfast Included, Parking, Free Wifi, Restaurant, Swimming Pool",425,Free Cancellation until 24h before check-in
+H590,Oyo Townhouse Plaza,"Jodhpur, India",2146,4.8,https://images.unsplash.com/photo-1560662105-57f8ad6ae2d1?w=500&q=80,"Bar, Breakfast Included",326,Free Cancellation until 24h before check-in
+H591,Radisson Blu Palace,"Dehradun, India",17287,3.7,https://images.unsplash.com/photo-1496417263034-38ec4f0d6b21?w=500&q=80,"Restaurant, Spa",1353,Free Cancellation until 24h before check-in
+H592,Fortune Regency,"Pune, India",2626,5.0,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Gym, Free Wifi",790,Free Cancellation until 24h before check-in
+H593,Treebo Palace,"Ahmedabad, India",1070,4.4,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Swimming Pool, Bar, Parking",1187,Non-Refundable
+H594,Oyo Townhouse Palace,"Ranchi, India",2298,4.6,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Spa, Parking, Gym, Bar, Swimming Pool",1634,Free Cancellation until 24h before check-in
+H595,Lalit Regency,"Darjeeling, India",22200,3.8,https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80,"Swimming Pool, Gym, Free Wifi",1829,Free Cancellation until 24h before check-in
+H596,Taj Residency,"Thiruvananthapuram, India",27879,3.8,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Spa, Swimming Pool, Free Wifi",1192,Non-Refundable
+H597,Westin Palace,"Nagpur, India",8303,4.7,https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=500&q=80,"Swimming Pool, Breakfast Included, Restaurant",1673,Free Cancellation until 24h before check-in
+H598,Oberoi Towers,"Goa, India",13121,3.5,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Breakfast Included, Swimming Pool, Spa, Bar",1500,Free Cancellation until 24h before check-in
+H599,Lemon Tree Regency,"Ranchi, India",14361,4.6,https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&q=80,"Gym, Bar, Swimming Pool, Breakfast Included, Spa",810,Free Cancellation until 24h before check-in
+H600,Oyo Townhouse Inn,"Gwalior, India",1394,4.1,https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500&q=80,"Parking, Gym",1120,Free Cancellation until 24h before check-in

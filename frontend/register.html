@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - RedBusPro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body style="display: flex; justify-content: center; align-items: center; background: url('https://images.unsplash.com/photo-1542314831-c6a4d14d8628?w=1920&q=80') center/cover fixed; min-height: 100vh; padding: 20px; font-family: 'Poppins', sans-serif; margin:0;">
+    <div class="glass-panel" style="width: 400px; text-align: center;">
+        <h2 style="color: var(--primary-color);">Create Account</h2>
+        <form id="register-form">
+            <div class="input-wrapper">
+                <input type="text" id="username" placeholder="Full Name" required style="width: 100%; margin-bottom: 15px;">
+            </div>
+            <div class="input-wrapper">
+                <input type="tel" id="mobile" placeholder="Mobile Number" required pattern="[0-9]{10}" style="width: 100%; margin-bottom: 20px;">
+            </div>
+            <button type="submit" class="primary-btn full-width">Get OTP</button>
+        </form>
+        <p style="margin-top: 20px;">Already have an account? <a href="login.html" style="color: var(--primary-color);">Login</a></p>
+        <p><a href="index.html" style="color: #666;">Back to Home</a></p>
+    </div>
+
+    <!-- OTP Modal -->
+    <div id="otp-modal" class="otp-modal hidden">
+        <div class="otp-content">
+            <h3>Verify Mobile</h3>
+            <p>Enter the 4-digit OTP sent to <b id="display-mobile"></b></p>
+            <p style="color: #636e72; font-size: 0.9rem;">Your OTP is: <b id="generated-otp" style="color: #d35400;"></b></p>
+            
+            <div class="otp-input-group">
+                <input type="text" class="otp-digit" maxlength="1" oninput="this.value=this.value.replace(/[^0-9]/g,''); if(this.value) this.nextElementSibling?.focus()">
+                <input type="text" class="otp-digit" maxlength="1" oninput="this.value=this.value.replace(/[^0-9]/g,''); if(this.value) this.nextElementSibling?.focus(); else this.previousElementSibling?.focus()">
+                <input type="text" class="otp-digit" maxlength="1" oninput="this.value=this.value.replace(/[^0-9]/g,''); if(this.value) this.nextElementSibling?.focus(); else this.previousElementSibling?.focus()">
+                <input type="text" class="otp-digit" maxlength="1" oninput="this.value=this.value.replace(/[^0-9]/g,''); if(!this.value) this.previousElementSibling?.focus()">
+            </div>
+            
+            <button id="verify-btn" class="primary-btn full-width">Verify & Register</button>
+            <button onclick="document.getElementById('otp-modal').classList.add('hidden')" class="text-btn" style="margin-top:10px">Cancel</button>
+        </div>
+    </div>
+
+    <script>
+        let currentOTP = null;
+        const modal = document.getElementById('otp-modal');
+
+        document.getElementById('register-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const mobile = document.getElementById('mobile').value;
+            const name = document.getElementById('username').value;
+            
+            if(mobile.length !== 10) return alert('Please enter valid 10-digit number');
+            
+            // Generate OTP
+            currentOTP = Math.floor(1000 + Math.random() * 9000);
+            
+            document.getElementById('display-mobile').textContent = mobile;
+            document.getElementById('generated-otp').textContent = currentOTP; // Simulated SMS
+            modal.classList.remove('hidden');
+            
+            // Focus first input
+            setTimeout(() => document.querySelector('.otp-digit').focus(), 100);
+        });
+
+        document.getElementById('verify-btn').onclick = () => {
+            const inputs = document.querySelectorAll('.otp-digit');
+            const enteredOTP = Array.from(inputs).map(i => i.value).join('');
+            const name = document.getElementById('username').value;
+            
+            if(enteredOTP === String(currentOTP)) {
+                alert(`Welcome to Travel Buddy, ${name}! Registration Successful.`);
+                localStorage.setItem('user', JSON.stringify({ username: name, mobile: document.getElementById('mobile').value }));
+                window.location.href = 'index.html';
+            } else {
+                alert('❌ Invalid OTP! Please try again.');
+                inputs.forEach(i => i.value = '');
+                inputs[0].focus();
+            }
+        };
+    </script>
+</body>
+</html>

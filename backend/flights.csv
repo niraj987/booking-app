@@ -1,0 +1,1451 @@
+id,airline,source,destination,date,time,duration,price,stops,cancellation_policy,baggage,terminal
+FL1206,Air India,Kolkata,Varanasi,2026-02-25,15:45,1h 35m,7243,Non-stop,Partial Refund,15kg,T3
+FL5354,IndiGo,Gangtok,Nagpur,2026-02-25,06:45,3h 47m,3091,1 Stop,Free Cancel,15kg,T1
+FL4534,SpiceJet,Srinagar,Pune,2026-02-25,05:00,3h 31m,10057,Non-stop,Free Cancel,15kg,T3
+FL6372,Go First,Jodhpur,Bangalore,2026-02-25,13:45,3h 21m,11028,1 Stop,Partial Refund,15kg,T3
+FL9397,Akasa Air,Madurai,Trichy,2026-02-25,18:30,1h 28m,12818,1 Stop,Partial Refund,15kg,T1
+FL1259,Akasa Air,Dehradun,Raipur,2026-02-25,00:15,1h 26m,5558,1 Stop,Free Cancel,15kg,T1
+FL8370,Go First,Mangalore,Mumbai,2026-02-25,00:00,2h 45m,6038,Non-stop,Partial Refund,15kg,T1
+FL7959,Vistara,Ludhiana,Ahmedabad,2026-02-25,02:30,1h 9m,8802,Non-stop,Partial Refund,15kg,T3
+FL4755,Go First,Delhi,Shimla,2026-02-25,22:15,2h 42m,7097,1 Stop,Partial Refund,15kg,T1
+FL2546,Akasa Air,Varanasi,Manali,2026-02-25,12:30,1h 15m,6616,1 Stop,Free Cancel,15kg,T3
+FL5083,Go First,Shimla,Nashik,2026-02-25,05:45,3h 27m,10366,1 Stop,Free Cancel,15kg,T2
+FL5669,Vistara,Ahmedabad,Jaipur,2026-02-25,09:45,3h 29m,3498,Non-stop,Free Cancel,15kg,T2
+FL3172,Vistara,Jaisalmer,Amritsar,2026-02-25,04:00,2h 47m,9907,1 Stop,Free Cancel,15kg,T2
+FL5870,Go First,Indore,Dehradun,2026-02-25,22:00,3h 37m,14105,1 Stop,Partial Refund,15kg,T1
+FL5845,Air India,Jaipur,Hyderabad,2026-02-25,18:45,3h 59m,9808,Non-stop,Partial Refund,15kg,T2
+FL5095,Akasa Air,Madurai,Hyderabad,2026-02-25,02:45,1h 1m,4880,Non-stop,Partial Refund,15kg,T1
+FL6903,Vistara,Jaisalmer,Gangtok,2026-02-25,21:45,2h 37m,7495,Non-stop,Free Cancel,15kg,T2
+FL3096,SpiceJet,Mangalore,Chennai,2026-02-25,21:45,1h 24m,5401,Non-stop,Partial Refund,15kg,T1
+FL3030,SpiceJet,Mysore,Thiruvananthapuram,2026-02-25,14:00,1h 18m,6928,Non-stop,Free Cancel,15kg,T2
+FL4387,Akasa Air,Thiruvananthapuram,Vadodara,2026-02-25,03:00,1h 3m,10179,Non-stop,Partial Refund,15kg,T2
+FL5943,SpiceJet,Vadodara,Varanasi,2026-02-25,07:15,1h 46m,9334,1 Stop,Partial Refund,15kg,T3
+FL7806,SpiceJet,Coimbatore,Port Blair,2026-02-25,09:45,1h 1m,4536,Non-stop,Partial Refund,15kg,T2
+FL1303,Akasa Air,Thiruvananthapuram,Aurangabad,2026-02-25,12:30,2h 47m,14908,1 Stop,Free Cancel,15kg,T3
+FL6928,Go First,Agra,Lucknow,2026-02-25,12:30,2h 9m,12443,1 Stop,Free Cancel,15kg,T1
+FL9297,Go First,Nashik,Udaipur,2026-02-25,09:30,2h 38m,7416,1 Stop,Free Cancel,15kg,T3
+FL5650,Air India,Jaipur,Trichy,2026-02-25,03:00,2h 47m,3508,1 Stop,Free Cancel,15kg,T3
+FL2814,Vistara,Bhopal,Rishikesh,2026-02-25,23:00,2h 36m,12430,Non-stop,Free Cancel,15kg,T3
+FL6997,Air India,Bangalore,Kolkata,2026-02-25,01:45,3h 23m,9936,1 Stop,Partial Refund,15kg,T3
+FL5193,Go First,Lucknow,Thiruvananthapuram,2026-02-25,19:15,2h 13m,12638,1 Stop,Free Cancel,15kg,T1
+FL2443,Akasa Air,Guwahati,Bhubaneswar,2026-02-25,01:00,1h 0m,7625,Non-stop,Partial Refund,15kg,T3
+FL8831,Go First,Kochi,Rishikesh,2026-02-25,07:15,3h 56m,3005,Non-stop,Free Cancel,15kg,T3
+FL1320,Go First,Bhopal,Aurangabad,2026-02-25,00:00,1h 14m,14263,Non-stop,Partial Refund,15kg,T1
+FL3811,Akasa Air,Ludhiana,Gwalior,2026-02-25,06:30,2h 58m,6930,Non-stop,Partial Refund,15kg,T3
+FL4235,IndiGo,Darjeeling,Haridwar,2026-02-25,09:00,3h 36m,7307,1 Stop,Partial Refund,15kg,T2
+FL1648,Go First,Jodhpur,Nashik,2026-02-25,13:00,3h 26m,3783,Non-stop,Free Cancel,15kg,T3
+FL6530,Vistara,Raipur,Vadodara,2026-02-25,17:45,1h 53m,8657,Non-stop,Free Cancel,15kg,T1
+FL3891,Akasa Air,Rishikesh,Nagpur,2026-02-25,02:30,3h 14m,12646,Non-stop,Free Cancel,15kg,T2
+FL4385,IndiGo,Manali,Trichy,2026-02-25,20:45,2h 20m,11355,Non-stop,Free Cancel,15kg,T1
+FL7108,Akasa Air,Mangalore,Nashik,2026-02-25,18:15,2h 40m,7267,Non-stop,Partial Refund,15kg,T2
+FL7800,IndiGo,Surat,Jaisalmer,2026-02-25,17:15,2h 9m,6073,Non-stop,Partial Refund,15kg,T3
+FL5859,Air India,Delhi,Vijayawada,2026-02-25,03:45,3h 51m,3165,1 Stop,Free Cancel,15kg,T2
+FL2717,Akasa Air,Udaipur,Agra,2026-02-25,06:30,1h 35m,3149,Non-stop,Partial Refund,15kg,T2
+FL1867,Go First,Port Blair,Hampi,2026-02-25,13:45,1h 21m,13253,1 Stop,Free Cancel,15kg,T3
+FL7812,IndiGo,Kochi,Udaipur,2026-02-25,11:15,2h 27m,8999,Non-stop,Free Cancel,15kg,T3
+FL7148,Vistara,Haridwar,Ranchi,2026-02-25,04:15,1h 3m,13355,Non-stop,Partial Refund,15kg,T2
+FL9152,SpiceJet,Guwahati,Srinagar,2026-02-25,04:30,1h 1m,6449,Non-stop,Free Cancel,15kg,T2
+FL7385,Akasa Air,Trichy,Guwahati,2026-02-25,18:00,2h 18m,8035,1 Stop,Free Cancel,15kg,T1
+FL7412,Vistara,Vadodara,Rishikesh,2026-02-25,10:45,3h 48m,13833,1 Stop,Free Cancel,15kg,T1
+FL8559,Go First,Port Blair,Surat,2026-02-25,19:45,3h 50m,10914,Non-stop,Partial Refund,15kg,T3
+FL9126,Go First,Bhopal,Dehradun,2026-02-25,21:30,2h 8m,6209,Non-stop,Free Cancel,15kg,T1
+FL9294,Akasa Air,Madurai,Gwalior,2026-02-26,13:15,2h 43m,7619,1 Stop,Free Cancel,15kg,T1
+FL9089,Go First,Agra,Indore,2026-02-26,11:15,2h 41m,14865,Non-stop,Free Cancel,15kg,T3
+FL9412,Air India,Vadodara,Srinagar,2026-02-26,03:15,3h 15m,8704,1 Stop,Free Cancel,15kg,T2
+FL5733,IndiGo,Surat,Delhi,2026-02-26,06:30,2h 14m,10743,1 Stop,Free Cancel,15kg,T1
+FL7239,IndiGo,Dehradun,Coimbatore,2026-02-26,21:00,1h 14m,3972,1 Stop,Free Cancel,15kg,T1
+FL2154,Akasa Air,Surat,Lucknow,2026-02-26,16:00,1h 9m,3265,Non-stop,Partial Refund,15kg,T3
+FL1096,Air India,Varanasi,Rishikesh,2026-02-26,12:30,3h 41m,4566,1 Stop,Partial Refund,15kg,T1
+FL5604,Vistara,Mysore,Port Blair,2026-02-26,13:45,1h 29m,8653,1 Stop,Free Cancel,15kg,T1
+FL5534,Akasa Air,Vadodara,Ludhiana,2026-02-26,14:00,1h 51m,4667,1 Stop,Partial Refund,15kg,T3
+FL6003,Air India,Bhubaneswar,Madurai,2026-02-26,02:30,2h 13m,5656,Non-stop,Free Cancel,15kg,T2
+FL4582,Go First,Kolkata,Shimla,2026-02-26,10:15,1h 33m,12479,1 Stop,Partial Refund,15kg,T1
+FL9176,Akasa Air,Chennai,Madurai,2026-02-26,12:00,1h 2m,10809,1 Stop,Free Cancel,15kg,T3
+FL1178,Go First,Surat,Ranchi,2026-02-26,22:45,3h 3m,8082,1 Stop,Free Cancel,15kg,T3
+FL3446,IndiGo,Kozhikode,Jodhpur,2026-02-26,17:15,3h 18m,7463,Non-stop,Free Cancel,15kg,T1
+FL6617,Go First,Chennai,Coimbatore,2026-02-26,01:15,3h 43m,3363,Non-stop,Partial Refund,15kg,T1
+FL7759,Go First,Rishikesh,Hyderabad,2026-02-26,08:00,2h 26m,10373,Non-stop,Partial Refund,15kg,T3
+FL7100,Vistara,Port Blair,Mangalore,2026-02-26,08:00,3h 43m,10013,Non-stop,Partial Refund,15kg,T1
+FL2195,Vistara,Amritsar,Mangalore,2026-02-26,06:00,2h 27m,3437,Non-stop,Free Cancel,15kg,T3
+FL5369,Go First,Vadodara,Rishikesh,2026-02-26,17:30,2h 25m,6064,1 Stop,Partial Refund,15kg,T1
+FL7134,Akasa Air,Hyderabad,Pune,2026-02-26,02:45,2h 48m,9550,Non-stop,Partial Refund,15kg,T1
+FL1735,Vistara,Mangalore,Jaipur,2026-02-26,00:45,3h 52m,5884,1 Stop,Partial Refund,15kg,T2
+FL3005,Akasa Air,Jodhpur,Nagpur,2026-02-26,16:00,2h 18m,14799,1 Stop,Partial Refund,15kg,T3
+FL1333,Akasa Air,Coimbatore,Chennai,2026-02-26,15:00,3h 10m,9446,Non-stop,Partial Refund,15kg,T1
+FL8434,SpiceJet,Pune,Ludhiana,2026-02-26,23:30,3h 4m,8782,1 Stop,Partial Refund,15kg,T3
+FL7146,Go First,Chennai,Jaipur,2026-02-26,17:30,1h 42m,11811,1 Stop,Free Cancel,15kg,T3
+FL9879,SpiceJet,Surat,Aurangabad,2026-02-26,23:00,3h 30m,13660,1 Stop,Free Cancel,15kg,T3
+FL4816,IndiGo,Chandigarh,Agra,2026-02-26,17:15,1h 36m,9396,1 Stop,Free Cancel,15kg,T2
+FL7126,Air India,Mumbai,Chennai,2026-02-26,02:15,1h 32m,12457,1 Stop,Partial Refund,15kg,T2
+FL3816,Vistara,Gwalior,Indore,2026-02-26,01:00,3h 47m,3182,1 Stop,Partial Refund,15kg,T3
+FL8835,Vistara,Ahmedabad,Visakhapatnam,2026-02-26,16:00,2h 36m,4187,Non-stop,Partial Refund,15kg,T3
+FL9587,SpiceJet,Delhi,Chandigarh,2026-02-26,10:00,1h 59m,11369,1 Stop,Free Cancel,15kg,T1
+FL2659,SpiceJet,Haridwar,Patna,2026-02-26,13:30,2h 52m,12432,1 Stop,Partial Refund,15kg,T1
+FL8988,Akasa Air,Pune,Visakhapatnam,2026-02-26,16:45,2h 5m,11148,1 Stop,Free Cancel,15kg,T2
+FL6989,Vistara,Shimla,Darjeeling,2026-02-26,18:00,2h 51m,4057,Non-stop,Free Cancel,15kg,T2
+FL5889,Go First,Coimbatore,Jaisalmer,2026-02-26,21:15,1h 50m,7135,Non-stop,Free Cancel,15kg,T3
+FL3442,Air India,Kozhikode,Vadodara,2026-02-26,05:45,2h 5m,9666,1 Stop,Partial Refund,15kg,T2
+FL7292,SpiceJet,Goa,Trichy,2026-02-26,05:15,3h 51m,8673,Non-stop,Partial Refund,15kg,T1
+FL3299,Akasa Air,Manali,Goa,2026-02-26,23:00,1h 50m,12281,1 Stop,Partial Refund,15kg,T2
+FL9415,Akasa Air,Gwalior,Haridwar,2026-02-26,16:00,1h 30m,14818,1 Stop,Free Cancel,15kg,T3
+FL5832,Akasa Air,Rishikesh,Ludhiana,2026-02-26,19:45,2h 22m,8009,Non-stop,Free Cancel,15kg,T3
+FL8963,SpiceJet,Pune,Jaisalmer,2026-02-26,00:15,3h 14m,4509,1 Stop,Partial Refund,15kg,T2
+FL5566,Akasa Air,Delhi,Rishikesh,2026-02-26,08:00,2h 59m,14525,1 Stop,Free Cancel,15kg,T1
+FL6337,SpiceJet,Pune,Gangtok,2026-02-26,19:45,1h 26m,5562,1 Stop,Free Cancel,15kg,T2
+FL1394,IndiGo,Kochi,Hampi,2026-02-26,09:45,2h 10m,8144,1 Stop,Partial Refund,15kg,T3
+FL2585,Vistara,Chandigarh,Ranchi,2026-02-26,14:00,2h 0m,10078,Non-stop,Free Cancel,15kg,T2
+FL6111,Akasa Air,Hampi,Patna,2026-02-26,17:15,2h 38m,7873,Non-stop,Free Cancel,15kg,T2
+FL2022,Vistara,Visakhapatnam,Ahmedabad,2026-02-26,14:30,3h 44m,6140,Non-stop,Partial Refund,15kg,T2
+FL6198,Air India,Hampi,Indore,2026-02-26,10:45,1h 32m,4083,Non-stop,Partial Refund,15kg,T1
+FL2146,IndiGo,Surat,Raipur,2026-02-26,17:00,1h 14m,12918,Non-stop,Free Cancel,15kg,T1
+FL4009,Air India,Agra,Udaipur,2026-02-26,23:45,3h 26m,6117,1 Stop,Partial Refund,15kg,T2
+FL5227,SpiceJet,Coimbatore,Surat,2026-02-27,18:15,2h 42m,14668,Non-stop,Partial Refund,15kg,T2
+FL5512,Go First,Aurangabad,Jodhpur,2026-02-27,11:15,1h 16m,14745,1 Stop,Free Cancel,15kg,T1
+FL8055,Air India,Thiruvananthapuram,Kozhikode,2026-02-27,14:15,3h 47m,3022,Non-stop,Free Cancel,15kg,T2
+FL3009,Air India,Vijayawada,Udaipur,2026-02-27,11:15,3h 50m,4998,Non-stop,Free Cancel,15kg,T3
+FL1746,Vistara,Surat,Manali,2026-02-27,00:30,2h 36m,11440,Non-stop,Partial Refund,15kg,T1
+FL3663,IndiGo,Ahmedabad,Trichy,2026-02-27,06:45,2h 49m,3765,Non-stop,Free Cancel,15kg,T3
+FL8874,IndiGo,Kozhikode,Chandigarh,2026-02-27,21:30,3h 1m,11169,Non-stop,Free Cancel,15kg,T3
+FL8969,SpiceJet,Bangalore,Pune,2026-02-27,03:00,2h 19m,8124,1 Stop,Free Cancel,15kg,T1
+FL5459,SpiceJet,Aurangabad,Visakhapatnam,2026-02-27,22:00,1h 2m,13011,1 Stop,Free Cancel,15kg,T1
+FL4584,Akasa Air,Udaipur,Hampi,2026-02-27,18:00,1h 41m,12780,1 Stop,Partial Refund,15kg,T1
+FL1003,Go First,Aurangabad,Mumbai,2026-02-27,23:00,2h 23m,7156,1 Stop,Partial Refund,15kg,T3
+FL6487,Akasa Air,Jaisalmer,Trichy,2026-02-27,22:00,2h 18m,11808,Non-stop,Partial Refund,15kg,T3
+FL5998,Akasa Air,Manali,Guwahati,2026-02-27,15:45,2h 30m,3303,1 Stop,Free Cancel,15kg,T3
+FL5461,IndiGo,Patna,Gangtok,2026-02-27,00:30,3h 5m,7464,Non-stop,Free Cancel,15kg,T1
+FL5475,Vistara,Nashik,Mumbai,2026-02-27,11:15,2h 36m,12816,1 Stop,Free Cancel,15kg,T3
+FL8815,SpiceJet,Haridwar,Manali,2026-02-27,17:00,3h 0m,8065,Non-stop,Partial Refund,15kg,T3
+FL1902,Air India,Rishikesh,Dehradun,2026-02-27,01:15,3h 10m,8911,Non-stop,Free Cancel,15kg,T1
+FL9240,Go First,Shimla,Nagpur,2026-02-27,02:30,3h 15m,5981,Non-stop,Partial Refund,15kg,T1
+FL6365,SpiceJet,Kochi,Guwahati,2026-02-27,15:15,2h 11m,6320,Non-stop,Partial Refund,15kg,T1
+FL4366,Vistara,Dehradun,Indore,2026-02-27,01:15,2h 59m,3277,Non-stop,Free Cancel,15kg,T2
+FL7223,Vistara,Mumbai,Dehradun,2026-02-27,13:15,2h 42m,12072,1 Stop,Partial Refund,15kg,T3
+FL4993,SpiceJet,Mumbai,Trichy,2026-02-27,06:00,1h 26m,3278,Non-stop,Partial Refund,15kg,T2
+FL1331,IndiGo,Rishikesh,Ludhiana,2026-02-27,01:00,3h 47m,11838,1 Stop,Free Cancel,15kg,T3
+FL8705,Go First,Chandigarh,Nagpur,2026-02-27,01:00,2h 53m,10792,Non-stop,Free Cancel,15kg,T3
+FL6256,IndiGo,Guwahati,Ludhiana,2026-02-27,19:15,1h 0m,9485,1 Stop,Free Cancel,15kg,T3
+FL6338,SpiceJet,Kolkata,Vijayawada,2026-02-27,03:30,1h 18m,5695,1 Stop,Free Cancel,15kg,T2
+FL6956,Vistara,Goa,Kolkata,2026-02-27,22:15,1h 39m,7720,1 Stop,Partial Refund,15kg,T2
+FL6712,Go First,Chandigarh,Trichy,2026-02-27,23:45,3h 48m,4600,1 Stop,Partial Refund,15kg,T3
+FL8467,Vistara,Trichy,Mumbai,2026-02-27,20:15,1h 1m,6369,Non-stop,Free Cancel,15kg,T3
+FL3435,Vistara,Chandigarh,Patna,2026-02-27,15:30,2h 39m,9338,Non-stop,Free Cancel,15kg,T1
+FL4678,SpiceJet,Ranchi,Kochi,2026-02-27,23:15,2h 56m,3495,1 Stop,Free Cancel,15kg,T2
+FL1504,Go First,Guwahati,Mumbai,2026-02-27,12:30,2h 31m,6251,Non-stop,Free Cancel,15kg,T1
+FL7678,SpiceJet,Surat,Haridwar,2026-02-27,23:45,1h 44m,5101,Non-stop,Partial Refund,15kg,T3
+FL3774,IndiGo,Bhubaneswar,Pune,2026-02-27,07:45,1h 6m,3806,1 Stop,Free Cancel,15kg,T3
+FL7762,Akasa Air,Nashik,Tirupati,2026-02-27,22:45,2h 47m,14780,Non-stop,Partial Refund,15kg,T1
+FL5030,Vistara,Jodhpur,Tirupati,2026-02-27,03:00,3h 35m,3879,1 Stop,Partial Refund,15kg,T1
+FL3012,Akasa Air,Jaisalmer,Darjeeling,2026-02-27,13:15,2h 26m,4016,Non-stop,Partial Refund,15kg,T3
+FL9011,SpiceJet,Trichy,Lucknow,2026-02-27,07:00,3h 7m,8628,Non-stop,Free Cancel,15kg,T2
+FL1978,Akasa Air,Chandigarh,Shimla,2026-02-27,08:15,1h 24m,12418,1 Stop,Partial Refund,15kg,T1
+FL6487,Air India,Dehradun,Darjeeling,2026-02-27,20:45,2h 55m,9462,Non-stop,Free Cancel,15kg,T1
+FL5531,Akasa Air,Ranchi,Lucknow,2026-02-27,06:30,2h 29m,11881,Non-stop,Free Cancel,15kg,T2
+FL7219,IndiGo,Ranchi,Manali,2026-02-27,22:45,3h 54m,7344,Non-stop,Free Cancel,15kg,T3
+FL6793,Air India,Srinagar,Raipur,2026-02-27,10:15,3h 2m,6450,Non-stop,Partial Refund,15kg,T1
+FL1779,IndiGo,Darjeeling,Gwalior,2026-02-27,03:45,1h 56m,11605,Non-stop,Partial Refund,15kg,T2
+FL4883,Vistara,Vadodara,Tirupati,2026-02-27,04:15,1h 42m,11285,Non-stop,Free Cancel,15kg,T1
+FL7969,Akasa Air,Visakhapatnam,Lucknow,2026-02-27,05:15,1h 41m,13929,Non-stop,Partial Refund,15kg,T3
+FL5140,Vistara,Darjeeling,Goa,2026-02-27,12:00,3h 19m,10461,Non-stop,Free Cancel,15kg,T1
+FL7588,Vistara,Surat,Haridwar,2026-02-27,21:45,4h 0m,11826,1 Stop,Free Cancel,15kg,T2
+FL1836,SpiceJet,Surat,Jaipur,2026-02-27,20:15,3h 30m,4687,1 Stop,Free Cancel,15kg,T2
+FL9755,Air India,Guwahati,Gwalior,2026-02-27,18:45,1h 55m,12999,1 Stop,Partial Refund,15kg,T3
+FL5459,IndiGo,Mumbai,Trichy,2026-02-28,01:30,1h 20m,9664,1 Stop,Free Cancel,15kg,T2
+FL3637,Vistara,Bhopal,Guwahati,2026-02-28,16:45,2h 30m,11448,Non-stop,Free Cancel,15kg,T2
+FL7641,SpiceJet,Pune,Patna,2026-02-28,09:45,2h 59m,10207,Non-stop,Partial Refund,15kg,T1
+FL8736,Vistara,Jodhpur,Bhopal,2026-02-28,03:15,2h 46m,10921,1 Stop,Partial Refund,15kg,T1
+FL8519,SpiceJet,Bhopal,Port Blair,2026-02-28,18:15,2h 20m,10140,Non-stop,Partial Refund,15kg,T2
+FL9381,Vistara,Dehradun,Visakhapatnam,2026-02-28,11:45,1h 49m,6068,Non-stop,Free Cancel,15kg,T3
+FL5331,Air India,Mysore,Haridwar,2026-02-28,03:30,3h 12m,7371,1 Stop,Free Cancel,15kg,T2
+FL6456,IndiGo,Lucknow,Mysore,2026-02-28,00:30,3h 7m,7251,Non-stop,Partial Refund,15kg,T3
+FL3549,Air India,Jodhpur,Darjeeling,2026-02-28,23:00,1h 24m,7982,Non-stop,Free Cancel,15kg,T2
+FL3751,IndiGo,Ranchi,Shimla,2026-02-28,20:15,2h 28m,10581,Non-stop,Partial Refund,15kg,T2
+FL5103,Air India,Mangalore,Madurai,2026-02-28,12:15,2h 5m,10989,Non-stop,Partial Refund,15kg,T1
+FL8416,Go First,Jaisalmer,Kozhikode,2026-02-28,05:30,2h 47m,11766,Non-stop,Partial Refund,15kg,T1
+FL6233,Go First,Hampi,Haridwar,2026-02-28,12:15,1h 50m,8006,1 Stop,Free Cancel,15kg,T1
+FL2396,Air India,Gangtok,Nashik,2026-02-28,04:00,1h 18m,4931,1 Stop,Free Cancel,15kg,T2
+FL8957,IndiGo,Gwalior,Lucknow,2026-02-28,03:00,2h 15m,8614,1 Stop,Free Cancel,15kg,T1
+FL8193,SpiceJet,Raipur,Haridwar,2026-02-28,13:30,3h 54m,8273,1 Stop,Partial Refund,15kg,T3
+FL8352,Go First,Kolkata,Port Blair,2026-02-28,15:30,2h 12m,4492,1 Stop,Free Cancel,15kg,T3
+FL4734,IndiGo,Jaisalmer,Agra,2026-02-28,22:15,1h 19m,11516,1 Stop,Partial Refund,15kg,T3
+FL8883,Vistara,Bangalore,Jaipur,2026-02-28,14:30,3h 23m,7768,1 Stop,Partial Refund,15kg,T1
+FL6723,IndiGo,Patna,Srinagar,2026-02-28,04:30,1h 58m,9287,1 Stop,Partial Refund,15kg,T1
+FL5373,IndiGo,Aurangabad,Srinagar,2026-02-28,05:15,2h 56m,6285,Non-stop,Partial Refund,15kg,T2
+FL4560,Go First,Hampi,Chennai,2026-02-28,15:15,1h 23m,11392,Non-stop,Partial Refund,15kg,T2
+FL8629,Akasa Air,Bhubaneswar,Port Blair,2026-02-28,03:00,1h 57m,7160,Non-stop,Partial Refund,15kg,T2
+FL6359,IndiGo,Shimla,Jaipur,2026-02-28,08:15,1h 14m,7474,Non-stop,Partial Refund,15kg,T2
+FL4068,Akasa Air,Agra,Thiruvananthapuram,2026-02-28,00:00,2h 52m,5529,1 Stop,Free Cancel,15kg,T2
+FL5907,SpiceJet,Bangalore,Visakhapatnam,2026-02-28,16:00,2h 10m,13199,Non-stop,Partial Refund,15kg,T1
+FL7054,Vistara,Kolkata,Varanasi,2026-02-28,21:30,2h 33m,5477,Non-stop,Partial Refund,15kg,T2
+FL9041,SpiceJet,Shimla,Varanasi,2026-02-28,15:45,2h 46m,5488,Non-stop,Partial Refund,15kg,T1
+FL9188,Akasa Air,Dehradun,Nagpur,2026-02-28,07:30,1h 32m,5337,1 Stop,Partial Refund,15kg,T3
+FL1380,SpiceJet,Manali,Hampi,2026-02-28,17:30,1h 59m,6375,Non-stop,Free Cancel,15kg,T2
+FL6657,IndiGo,Thiruvananthapuram,Dehradun,2026-02-28,20:30,3h 16m,9805,Non-stop,Partial Refund,15kg,T1
+FL4527,Air India,Varanasi,Jaipur,2026-02-28,08:45,2h 25m,4575,Non-stop,Partial Refund,15kg,T3
+FL2770,Vistara,Nagpur,Bhopal,2026-02-28,13:15,3h 16m,11583,Non-stop,Partial Refund,15kg,T2
+FL7604,SpiceJet,Chandigarh,Thiruvananthapuram,2026-02-28,03:00,1h 19m,15440,Non-stop,Partial Refund,15kg,T1
+FL8178,SpiceJet,Guwahati,Udaipur,2026-02-28,17:15,2h 6m,6141,1 Stop,Partial Refund,15kg,T1
+FL4356,Go First,Pune,Gangtok,2026-02-28,20:15,2h 8m,14600,Non-stop,Free Cancel,15kg,T1
+FL6527,Air India,Nashik,Raipur,2026-02-28,11:00,2h 1m,14457,Non-stop,Free Cancel,15kg,T2
+FL7946,Akasa Air,Trichy,Bangalore,2026-02-28,10:15,3h 6m,12951,1 Stop,Free Cancel,15kg,T1
+FL5154,SpiceJet,Bhubaneswar,Nashik,2026-02-28,01:15,1h 58m,6813,Non-stop,Free Cancel,15kg,T2
+FL1976,SpiceJet,Varanasi,Vijayawada,2026-02-28,07:45,4h 0m,5709,1 Stop,Free Cancel,15kg,T3
+FL9332,Air India,Mysore,Aurangabad,2026-02-28,09:15,3h 55m,7362,Non-stop,Free Cancel,15kg,T1
+FL2974,Vistara,Indore,Surat,2026-02-28,20:30,2h 27m,12688,Non-stop,Free Cancel,15kg,T2
+FL9833,Akasa Air,Agra,Nagpur,2026-02-28,03:15,1h 25m,4055,1 Stop,Free Cancel,15kg,T2
+FL6426,Akasa Air,Dehradun,Gangtok,2026-02-28,06:45,1h 18m,15055,1 Stop,Free Cancel,15kg,T2
+FL3819,IndiGo,Aurangabad,Chandigarh,2026-02-28,11:45,3h 1m,6778,Non-stop,Free Cancel,15kg,T3
+FL9903,Vistara,Kochi,Dehradun,2026-02-28,03:15,3h 50m,13743,1 Stop,Partial Refund,15kg,T3
+FL2444,Akasa Air,Dehradun,Chandigarh,2026-02-28,05:30,4h 0m,4462,1 Stop,Partial Refund,15kg,T3
+FL7801,Akasa Air,Thiruvananthapuram,Gangtok,2026-02-28,09:30,1h 8m,4704,Non-stop,Partial Refund,15kg,T3
+FL4803,IndiGo,Varanasi,Ranchi,2026-02-28,14:45,1h 59m,14306,Non-stop,Free Cancel,15kg,T2
+FL1948,IndiGo,Agra,Rishikesh,2026-02-28,10:15,1h 20m,7821,1 Stop,Free Cancel,15kg,T1
+FL1929,IndiGo,Nagpur,Tirupati,2026-03-01,01:00,3h 37m,14646,Non-stop,Partial Refund,15kg,T1
+FL5187,Go First,Kolkata,Coimbatore,2026-03-01,03:00,2h 40m,9442,1 Stop,Partial Refund,15kg,T3
+FL8028,Akasa Air,Port Blair,Darjeeling,2026-03-01,14:45,1h 7m,13681,Non-stop,Partial Refund,15kg,T2
+FL7118,Akasa Air,Vijayawada,Trichy,2026-03-01,16:00,3h 53m,11020,Non-stop,Free Cancel,15kg,T3
+FL6127,SpiceJet,Delhi,Udaipur,2026-03-01,14:00,3h 40m,12408,1 Stop,Free Cancel,15kg,T3
+FL4523,Go First,Port Blair,Ludhiana,2026-03-01,12:00,3h 32m,4305,1 Stop,Partial Refund,15kg,T3
+FL1169,Go First,Chandigarh,Varanasi,2026-03-01,20:15,1h 53m,15109,Non-stop,Partial Refund,15kg,T1
+FL5020,Go First,Mangalore,Ahmedabad,2026-03-01,05:30,3h 49m,5217,1 Stop,Partial Refund,15kg,T1
+FL2656,IndiGo,Mangalore,Kochi,2026-03-01,07:15,1h 22m,12001,Non-stop,Partial Refund,15kg,T2
+FL2552,Akasa Air,Hampi,Aurangabad,2026-03-01,16:15,2h 46m,7258,1 Stop,Partial Refund,15kg,T1
+FL9713,Akasa Air,Mangalore,Dehradun,2026-03-01,04:00,3h 2m,7213,Non-stop,Partial Refund,15kg,T2
+FL4534,Air India,Amritsar,Port Blair,2026-03-01,16:45,3h 55m,15186,Non-stop,Free Cancel,15kg,T3
+FL3231,Vistara,Lucknow,Coimbatore,2026-03-01,21:30,1h 45m,12411,1 Stop,Free Cancel,15kg,T2
+FL7401,Akasa Air,Bangalore,Delhi,2026-03-01,23:15,2h 4m,14102,1 Stop,Free Cancel,15kg,T3
+FL3738,Air India,Amritsar,Bhubaneswar,2026-03-01,10:30,2h 37m,11524,1 Stop,Free Cancel,15kg,T1
+FL6535,Air India,Gwalior,Visakhapatnam,2026-03-01,02:30,1h 10m,8044,Non-stop,Free Cancel,15kg,T1
+FL4148,Air India,Jaisalmer,Hyderabad,2026-03-01,20:30,2h 35m,4376,Non-stop,Free Cancel,15kg,T1
+FL4971,SpiceJet,Goa,Delhi,2026-03-01,18:15,2h 3m,11153,1 Stop,Partial Refund,15kg,T2
+FL8142,Vistara,Hampi,Lucknow,2026-03-01,09:15,2h 5m,9707,1 Stop,Free Cancel,15kg,T3
+FL7136,Akasa Air,Mumbai,Ludhiana,2026-03-01,02:45,2h 11m,10403,Non-stop,Partial Refund,15kg,T2
+FL7391,SpiceJet,Tirupati,Madurai,2026-03-01,10:15,1h 34m,15443,Non-stop,Free Cancel,15kg,T1
+FL7150,Air India,Ranchi,Vadodara,2026-03-01,00:30,1h 17m,5604,1 Stop,Partial Refund,15kg,T1
+FL2067,Air India,Indore,Visakhapatnam,2026-03-01,00:00,3h 28m,6476,Non-stop,Free Cancel,15kg,T1
+FL2287,Go First,Trichy,Pune,2026-03-01,13:00,1h 23m,14525,Non-stop,Free Cancel,15kg,T1
+FL7869,IndiGo,Port Blair,Jodhpur,2026-03-01,15:45,2h 54m,5660,Non-stop,Free Cancel,15kg,T3
+FL4948,Akasa Air,Manali,Trichy,2026-03-01,03:15,1h 2m,4734,1 Stop,Free Cancel,15kg,T3
+FL8552,Air India,Bangalore,Pune,2026-03-01,13:15,1h 18m,11026,Non-stop,Free Cancel,15kg,T1
+FL8501,Vistara,Hyderabad,Gangtok,2026-03-01,03:45,1h 57m,8572,Non-stop,Partial Refund,15kg,T2
+FL4710,Air India,Indore,Varanasi,2026-03-01,20:15,1h 32m,14390,1 Stop,Partial Refund,15kg,T3
+FL6936,Vistara,Thiruvananthapuram,Aurangabad,2026-03-01,16:45,1h 11m,5223,1 Stop,Partial Refund,15kg,T2
+FL8904,IndiGo,Hampi,Chennai,2026-03-01,09:00,2h 13m,6400,Non-stop,Free Cancel,15kg,T2
+FL5085,Vistara,Madurai,Kochi,2026-03-01,10:45,2h 16m,13648,1 Stop,Partial Refund,15kg,T2
+FL4883,Vistara,Nashik,Ahmedabad,2026-03-01,18:15,1h 16m,10643,Non-stop,Partial Refund,15kg,T1
+FL2005,IndiGo,Jodhpur,Bhopal,2026-03-01,17:15,2h 54m,8990,1 Stop,Free Cancel,15kg,T1
+FL9489,Go First,Tirupati,Coimbatore,2026-03-01,17:15,3h 46m,11030,Non-stop,Free Cancel,15kg,T2
+FL5648,SpiceJet,Chennai,Ahmedabad,2026-03-01,05:15,1h 6m,6577,1 Stop,Free Cancel,15kg,T1
+FL5300,Akasa Air,Chennai,Guwahati,2026-03-01,10:45,3h 10m,11447,1 Stop,Free Cancel,15kg,T3
+FL9929,Akasa Air,Chennai,Chandigarh,2026-03-01,15:15,2h 5m,12939,1 Stop,Free Cancel,15kg,T3
+FL7781,Akasa Air,Rishikesh,Varanasi,2026-03-01,14:45,2h 41m,5112,1 Stop,Partial Refund,15kg,T3
+FL6090,Vistara,Darjeeling,Ludhiana,2026-03-01,13:45,2h 45m,13460,Non-stop,Partial Refund,15kg,T2
+FL2183,SpiceJet,Chandigarh,Vadodara,2026-03-01,04:00,1h 48m,13866,Non-stop,Free Cancel,15kg,T3
+FL6093,IndiGo,Bhopal,Varanasi,2026-03-01,14:15,3h 41m,15155,Non-stop,Free Cancel,15kg,T2
+FL7292,Go First,Shimla,Chennai,2026-03-01,22:30,1h 48m,5567,1 Stop,Partial Refund,15kg,T2
+FL6181,Go First,Ahmedabad,Kolkata,2026-03-01,02:15,1h 46m,6587,1 Stop,Free Cancel,15kg,T1
+FL2351,Akasa Air,Thiruvananthapuram,Mumbai,2026-03-01,10:30,1h 41m,4197,Non-stop,Free Cancel,15kg,T1
+FL5629,IndiGo,Guwahati,Udaipur,2026-03-01,13:45,2h 0m,9783,Non-stop,Partial Refund,15kg,T1
+FL3552,SpiceJet,Mysore,Delhi,2026-03-01,16:00,1h 4m,5511,1 Stop,Free Cancel,15kg,T1
+FL7627,Vistara,Gangtok,Haridwar,2026-03-01,12:00,2h 16m,11507,1 Stop,Partial Refund,15kg,T2
+FL7771,Go First,Mysore,Rishikesh,2026-03-01,04:45,2h 6m,13840,Non-stop,Partial Refund,15kg,T3
+FL3862,Go First,Manali,Mysore,2026-03-01,06:00,1h 15m,13558,Non-stop,Free Cancel,15kg,T2
+FL8415,IndiGo,Udaipur,Surat,2026-03-02,14:30,2h 58m,4175,1 Stop,Free Cancel,15kg,T3
+FL7764,Air India,Rishikesh,Tirupati,2026-03-02,08:45,3h 26m,14211,Non-stop,Partial Refund,15kg,T1
+FL1100,SpiceJet,Surat,Ahmedabad,2026-03-02,09:30,3h 55m,7089,Non-stop,Free Cancel,15kg,T1
+FL1933,Akasa Air,Kolkata,Gwalior,2026-03-02,12:15,2h 55m,8740,1 Stop,Free Cancel,15kg,T2
+FL4502,IndiGo,Trichy,Jaisalmer,2026-03-02,23:45,3h 19m,13575,Non-stop,Partial Refund,15kg,T3
+FL9702,Akasa Air,Trichy,Manali,2026-03-02,06:45,2h 20m,3002,1 Stop,Partial Refund,15kg,T3
+FL5982,Air India,Vadodara,Kochi,2026-03-02,16:00,3h 24m,10866,Non-stop,Partial Refund,15kg,T1
+FL3927,Air India,Jaisalmer,Guwahati,2026-03-02,01:00,2h 9m,3162,1 Stop,Free Cancel,15kg,T1
+FL4162,IndiGo,Gangtok,Kochi,2026-03-02,11:15,2h 39m,14318,Non-stop,Partial Refund,15kg,T3
+FL3855,IndiGo,Raipur,Srinagar,2026-03-02,13:00,2h 15m,11120,Non-stop,Partial Refund,15kg,T2
+FL4950,SpiceJet,Mangalore,Pune,2026-03-02,20:00,2h 18m,14757,Non-stop,Partial Refund,15kg,T2
+FL9498,IndiGo,Aurangabad,Jaipur,2026-03-02,06:15,3h 12m,4347,1 Stop,Free Cancel,15kg,T1
+FL4063,IndiGo,Pune,Indore,2026-03-02,16:15,2h 5m,5970,Non-stop,Partial Refund,15kg,T2
+FL3083,Vistara,Visakhapatnam,Guwahati,2026-03-02,00:00,3h 49m,11031,1 Stop,Partial Refund,15kg,T3
+FL6457,Air India,Madurai,Mysore,2026-03-02,16:45,2h 40m,5361,Non-stop,Free Cancel,15kg,T3
+FL1031,Akasa Air,Mangalore,Kozhikode,2026-03-02,03:45,3h 27m,12372,Non-stop,Partial Refund,15kg,T3
+FL7666,IndiGo,Surat,Manali,2026-03-02,08:15,3h 29m,5202,Non-stop,Partial Refund,15kg,T3
+FL2076,IndiGo,Jaisalmer,Vijayawada,2026-03-02,08:45,2h 59m,8148,Non-stop,Partial Refund,15kg,T2
+FL9526,IndiGo,Patna,Varanasi,2026-03-02,16:30,1h 40m,4090,1 Stop,Free Cancel,15kg,T1
+FL5969,Vistara,Chennai,Thiruvananthapuram,2026-03-02,12:00,1h 34m,10841,1 Stop,Partial Refund,15kg,T1
+FL9061,Akasa Air,Hyderabad,Chennai,2026-03-02,10:30,3h 57m,7835,1 Stop,Free Cancel,15kg,T3
+FL2422,IndiGo,Bangalore,Thiruvananthapuram,2026-03-02,16:00,2h 31m,10068,Non-stop,Free Cancel,15kg,T3
+FL8286,Vistara,Vadodara,Raipur,2026-03-02,12:45,2h 9m,3065,Non-stop,Free Cancel,15kg,T2
+FL3608,SpiceJet,Vadodara,Bhopal,2026-03-02,10:15,3h 30m,9740,1 Stop,Free Cancel,15kg,T3
+FL5060,Vistara,Mumbai,Tirupati,2026-03-02,00:00,2h 25m,12549,Non-stop,Partial Refund,15kg,T3
+FL8217,Vistara,Raipur,Manali,2026-03-02,23:30,3h 44m,9320,Non-stop,Free Cancel,15kg,T1
+FL5610,Vistara,Delhi,Gwalior,2026-03-02,09:00,2h 8m,10728,1 Stop,Free Cancel,15kg,T2
+FL2069,SpiceJet,Bhopal,Port Blair,2026-03-02,19:30,3h 12m,4821,Non-stop,Partial Refund,15kg,T1
+FL2273,SpiceJet,Visakhapatnam,Vadodara,2026-03-02,15:45,2h 59m,12676,Non-stop,Free Cancel,15kg,T3
+FL8833,IndiGo,Gangtok,Manali,2026-03-02,12:00,2h 17m,12796,1 Stop,Partial Refund,15kg,T2
+FL1186,Vistara,Goa,Hyderabad,2026-03-02,12:30,3h 36m,5865,Non-stop,Partial Refund,15kg,T2
+FL5330,SpiceJet,Surat,Jaipur,2026-03-02,14:00,2h 0m,5344,1 Stop,Partial Refund,15kg,T1
+FL9698,SpiceJet,Amritsar,Gwalior,2026-03-02,17:30,1h 15m,4658,Non-stop,Partial Refund,15kg,T2
+FL6030,Go First,Jaipur,Ahmedabad,2026-03-02,15:00,3h 14m,14511,Non-stop,Partial Refund,15kg,T2
+FL3501,Vistara,Amritsar,Surat,2026-03-02,15:15,1h 29m,9904,Non-stop,Free Cancel,15kg,T1
+FL5506,Air India,Nagpur,Patna,2026-03-02,01:00,1h 19m,3038,Non-stop,Partial Refund,15kg,T3
+FL5791,Vistara,Ahmedabad,Kochi,2026-03-02,03:00,2h 37m,10299,Non-stop,Partial Refund,15kg,T3
+FL4628,SpiceJet,Thiruvananthapuram,Udaipur,2026-03-02,17:00,3h 26m,12259,1 Stop,Partial Refund,15kg,T2
+FL4367,Air India,Bhubaneswar,Madurai,2026-03-02,08:45,3h 31m,7598,1 Stop,Free Cancel,15kg,T3
+FL9786,SpiceJet,Ludhiana,Port Blair,2026-03-02,16:15,3h 12m,8640,Non-stop,Partial Refund,15kg,T1
+FL8749,Air India,Udaipur,Nagpur,2026-03-02,11:45,3h 18m,14316,Non-stop,Free Cancel,15kg,T3
+FL6021,Go First,Srinagar,Shimla,2026-03-02,22:15,2h 23m,14504,Non-stop,Partial Refund,15kg,T2
+FL1292,SpiceJet,Ludhiana,Agra,2026-03-02,20:15,2h 2m,8744,1 Stop,Free Cancel,15kg,T2
+FL7033,Go First,Vadodara,Surat,2026-03-02,19:00,1h 49m,4788,Non-stop,Partial Refund,15kg,T3
+FL7066,Akasa Air,Chennai,Indore,2026-03-02,12:15,1h 50m,3041,1 Stop,Free Cancel,15kg,T3
+FL5488,Vistara,Goa,Jodhpur,2026-03-02,10:45,2h 58m,13256,1 Stop,Free Cancel,15kg,T1
+FL1618,SpiceJet,Nashik,Raipur,2026-03-02,21:00,2h 4m,7237,Non-stop,Free Cancel,15kg,T1
+FL7187,Akasa Air,Jaisalmer,Mangalore,2026-03-02,08:30,1h 49m,13038,1 Stop,Partial Refund,15kg,T1
+FL6823,Akasa Air,Aurangabad,Hampi,2026-03-02,22:30,3h 55m,4812,1 Stop,Partial Refund,15kg,T3
+FL9762,Air India,Surat,Thiruvananthapuram,2026-03-02,09:45,2h 1m,7235,Non-stop,Free Cancel,15kg,T1
+FL6952,IndiGo,Gwalior,Mumbai,2026-03-03,04:30,2h 21m,9338,1 Stop,Partial Refund,15kg,T1
+FL8559,Akasa Air,Shimla,Aurangabad,2026-03-03,11:15,2h 57m,11823,Non-stop,Partial Refund,15kg,T2
+FL3238,SpiceJet,Vadodara,Chandigarh,2026-03-03,18:30,1h 9m,9737,Non-stop,Partial Refund,15kg,T2
+FL6534,Go First,Bhopal,Chandigarh,2026-03-03,03:15,2h 40m,3027,1 Stop,Partial Refund,15kg,T3
+FL4504,IndiGo,Madurai,Shimla,2026-03-03,15:45,1h 59m,13142,Non-stop,Partial Refund,15kg,T2
+FL9123,Go First,Dehradun,Manali,2026-03-03,07:45,3h 18m,11881,Non-stop,Partial Refund,15kg,T1
+FL4705,Air India,Hyderabad,Surat,2026-03-03,14:30,2h 8m,3263,Non-stop,Free Cancel,15kg,T2
+FL8228,Air India,Thiruvananthapuram,Ranchi,2026-03-03,13:45,2h 29m,4864,1 Stop,Free Cancel,15kg,T1
+FL5240,Akasa Air,Hyderabad,Trichy,2026-03-03,07:00,2h 9m,11459,1 Stop,Partial Refund,15kg,T1
+FL4152,IndiGo,Gwalior,Trichy,2026-03-03,18:30,1h 41m,5116,Non-stop,Free Cancel,15kg,T2
+FL2095,IndiGo,Hyderabad,Gwalior,2026-03-03,19:30,3h 41m,8199,Non-stop,Partial Refund,15kg,T3
+FL6974,Akasa Air,Indore,Jaisalmer,2026-03-03,06:15,2h 58m,6390,1 Stop,Partial Refund,15kg,T1
+FL1746,Akasa Air,Lucknow,Port Blair,2026-03-03,05:30,3h 26m,12289,1 Stop,Partial Refund,15kg,T3
+FL7634,Akasa Air,Udaipur,Guwahati,2026-03-03,06:15,2h 40m,5538,Non-stop,Free Cancel,15kg,T1
+FL1259,Akasa Air,Surat,Hyderabad,2026-03-03,18:30,1h 48m,7455,Non-stop,Free Cancel,15kg,T3
+FL9489,IndiGo,Vadodara,Bhubaneswar,2026-03-03,10:15,3h 41m,6318,1 Stop,Free Cancel,15kg,T1
+FL8119,Go First,Lucknow,Jaisalmer,2026-03-03,01:15,3h 57m,4512,Non-stop,Partial Refund,15kg,T2
+FL1977,IndiGo,Nagpur,Manali,2026-03-03,12:00,1h 40m,5614,Non-stop,Partial Refund,15kg,T3
+FL3474,Air India,Varanasi,Gwalior,2026-03-03,05:00,2h 18m,9930,Non-stop,Free Cancel,15kg,T2
+FL8728,Vistara,Ludhiana,Mysore,2026-03-03,13:30,2h 14m,5602,1 Stop,Partial Refund,15kg,T2
+FL8251,IndiGo,Dehradun,Haridwar,2026-03-03,12:15,3h 12m,13983,1 Stop,Free Cancel,15kg,T3
+FL9736,IndiGo,Vadodara,Raipur,2026-03-03,01:00,2h 26m,7522,Non-stop,Free Cancel,15kg,T3
+FL1526,SpiceJet,Thiruvananthapuram,Raipur,2026-03-03,11:15,2h 51m,10236,Non-stop,Partial Refund,15kg,T3
+FL8812,Akasa Air,Indore,Aurangabad,2026-03-03,21:15,1h 41m,12482,1 Stop,Partial Refund,15kg,T1
+FL5621,Air India,Goa,Visakhapatnam,2026-03-03,23:00,3h 11m,6058,Non-stop,Free Cancel,15kg,T2
+FL9834,Vistara,Ludhiana,Rishikesh,2026-03-03,12:00,2h 7m,3926,1 Stop,Partial Refund,15kg,T1
+FL1922,Go First,Trichy,Tirupati,2026-03-03,01:15,2h 25m,7261,1 Stop,Free Cancel,15kg,T3
+FL4068,IndiGo,Udaipur,Lucknow,2026-03-03,08:15,3h 51m,7016,Non-stop,Partial Refund,15kg,T3
+FL8768,IndiGo,Kolkata,Shimla,2026-03-03,20:15,1h 42m,3416,1 Stop,Free Cancel,15kg,T3
+FL4943,Vistara,Ahmedabad,Goa,2026-03-03,10:00,3h 12m,4373,Non-stop,Partial Refund,15kg,T1
+FL5361,SpiceJet,Ahmedabad,Nashik,2026-03-03,06:15,1h 57m,10661,Non-stop,Free Cancel,15kg,T3
+FL3189,Air India,Indore,Bhopal,2026-03-03,16:15,3h 22m,11592,1 Stop,Partial Refund,15kg,T1
+FL5911,Akasa Air,Haridwar,Agra,2026-03-03,08:45,1h 11m,9782,1 Stop,Partial Refund,15kg,T1
+FL2902,IndiGo,Lucknow,Srinagar,2026-03-03,13:30,2h 36m,14338,Non-stop,Partial Refund,15kg,T1
+FL8616,SpiceJet,Raipur,Guwahati,2026-03-03,00:15,2h 35m,3847,1 Stop,Free Cancel,15kg,T3
+FL7388,Air India,Vadodara,Jaipur,2026-03-03,07:30,1h 58m,7996,1 Stop,Free Cancel,15kg,T1
+FL6184,Air India,Mumbai,Port Blair,2026-03-03,01:00,3h 33m,9922,Non-stop,Free Cancel,15kg,T2
+FL3058,Akasa Air,Agra,Aurangabad,2026-03-03,18:15,3h 13m,6465,1 Stop,Partial Refund,15kg,T1
+FL1715,Air India,Mumbai,Mysore,2026-03-03,19:00,1h 1m,12593,1 Stop,Partial Refund,15kg,T2
+FL5524,Vistara,Vijayawada,Madurai,2026-03-03,03:30,3h 10m,5018,1 Stop,Partial Refund,15kg,T3
+FL2867,Vistara,Agra,Jodhpur,2026-03-03,20:45,1h 20m,5739,1 Stop,Partial Refund,15kg,T2
+FL4936,Go First,Manali,Tirupati,2026-03-03,00:00,1h 46m,5928,1 Stop,Partial Refund,15kg,T3
+FL4937,SpiceJet,Agra,Bangalore,2026-03-03,15:30,3h 8m,13656,Non-stop,Partial Refund,15kg,T3
+FL4734,Go First,Kozhikode,Srinagar,2026-03-03,06:00,3h 23m,11103,Non-stop,Partial Refund,15kg,T3
+FL7357,Akasa Air,Surat,Coimbatore,2026-03-03,03:30,1h 44m,8444,Non-stop,Free Cancel,15kg,T1
+FL5121,IndiGo,Pune,Tirupati,2026-03-03,15:30,3h 8m,4739,1 Stop,Free Cancel,15kg,T2
+FL9005,IndiGo,Coimbatore,Agra,2026-03-03,07:45,3h 46m,8073,Non-stop,Free Cancel,15kg,T3
+FL4262,IndiGo,Hyderabad,Haridwar,2026-03-03,09:45,1h 35m,11939,1 Stop,Free Cancel,15kg,T3
+FL3340,IndiGo,Vadodara,Trichy,2026-03-03,17:30,1h 55m,6960,Non-stop,Partial Refund,15kg,T3
+FL4869,Go First,Darjeeling,Udaipur,2026-03-03,17:45,1h 49m,3246,Non-stop,Free Cancel,15kg,T2
+FL1844,Akasa Air,Jaipur,Mysore,2026-03-04,17:45,2h 14m,4833,1 Stop,Free Cancel,15kg,T3
+FL2897,Go First,Udaipur,Bhopal,2026-03-04,09:30,2h 11m,3024,Non-stop,Free Cancel,15kg,T3
+FL4263,Akasa Air,Bangalore,Gangtok,2026-03-04,05:30,1h 53m,4364,1 Stop,Partial Refund,15kg,T1
+FL4049,SpiceJet,Trichy,Indore,2026-03-04,01:30,2h 11m,7315,Non-stop,Partial Refund,15kg,T2
+FL5549,Air India,Bhopal,Vijayawada,2026-03-04,02:15,3h 40m,12676,1 Stop,Free Cancel,15kg,T3
+FL3429,Akasa Air,Agra,Kozhikode,2026-03-04,12:45,2h 59m,10885,1 Stop,Free Cancel,15kg,T3
+FL4231,Go First,Amritsar,Lucknow,2026-03-04,14:45,1h 53m,11484,1 Stop,Free Cancel,15kg,T1
+FL9824,Vistara,Jaisalmer,Shimla,2026-03-04,15:15,3h 20m,4462,1 Stop,Free Cancel,15kg,T1
+FL6121,Vistara,Coimbatore,Mysore,2026-03-04,00:45,3h 49m,14639,Non-stop,Free Cancel,15kg,T3
+FL7749,Vistara,Srinagar,Jaisalmer,2026-03-04,06:45,3h 24m,3414,1 Stop,Partial Refund,15kg,T1
+FL5102,Go First,Dehradun,Trichy,2026-03-04,23:45,3h 32m,7125,1 Stop,Free Cancel,15kg,T2
+FL5808,IndiGo,Tirupati,Bhopal,2026-03-04,13:00,2h 35m,12658,1 Stop,Partial Refund,15kg,T3
+FL7915,Vistara,Haridwar,Raipur,2026-03-04,17:30,3h 44m,11676,Non-stop,Partial Refund,15kg,T2
+FL8302,Air India,Pune,Hyderabad,2026-03-04,00:45,1h 39m,7897,Non-stop,Free Cancel,15kg,T2
+FL8048,Air India,Haridwar,Ludhiana,2026-03-04,15:15,3h 34m,5288,1 Stop,Partial Refund,15kg,T3
+FL3113,Vistara,Rishikesh,Guwahati,2026-03-04,01:45,2h 31m,9308,1 Stop,Partial Refund,15kg,T2
+FL5485,Vistara,Amritsar,Mysore,2026-03-04,03:00,3h 57m,14414,Non-stop,Partial Refund,15kg,T2
+FL8783,Akasa Air,Dehradun,Kozhikode,2026-03-04,13:15,3h 48m,14914,Non-stop,Free Cancel,15kg,T1
+FL4049,Akasa Air,Mangalore,Gangtok,2026-03-04,13:45,2h 32m,3794,1 Stop,Partial Refund,15kg,T2
+FL8259,SpiceJet,Surat,Ahmedabad,2026-03-04,14:15,1h 3m,9931,1 Stop,Partial Refund,15kg,T3
+FL8113,Akasa Air,Madurai,Vijayawada,2026-03-04,23:15,2h 35m,4088,1 Stop,Partial Refund,15kg,T2
+FL2993,Akasa Air,Mysore,Aurangabad,2026-03-04,14:15,2h 53m,5628,Non-stop,Free Cancel,15kg,T2
+FL1496,IndiGo,Ahmedabad,Chennai,2026-03-04,17:30,3h 37m,14726,Non-stop,Partial Refund,15kg,T3
+FL4615,Air India,Port Blair,Ludhiana,2026-03-04,19:00,1h 49m,7594,1 Stop,Partial Refund,15kg,T2
+FL2208,SpiceJet,Port Blair,Kozhikode,2026-03-04,16:45,2h 3m,6525,1 Stop,Free Cancel,15kg,T1
+FL8426,Akasa Air,Surat,Tirupati,2026-03-04,15:00,2h 14m,6178,Non-stop,Free Cancel,15kg,T2
+FL5399,IndiGo,Kozhikode,Kolkata,2026-03-04,15:00,1h 16m,12150,Non-stop,Partial Refund,15kg,T1
+FL2266,Go First,Mumbai,Bangalore,2026-03-04,05:45,2h 9m,5997,Non-stop,Free Cancel,15kg,T1
+FL6051,IndiGo,Manali,Surat,2026-03-04,09:45,3h 31m,6243,Non-stop,Partial Refund,15kg,T2
+FL6106,Akasa Air,Patna,Agra,2026-03-04,20:00,2h 11m,7658,1 Stop,Partial Refund,15kg,T3
+FL4270,Vistara,Ahmedabad,Surat,2026-03-04,12:15,3h 55m,5315,1 Stop,Partial Refund,15kg,T1
+FL7101,Go First,Trichy,Srinagar,2026-03-04,07:45,3h 1m,11816,Non-stop,Free Cancel,15kg,T2
+FL8716,Go First,Kolkata,Bhopal,2026-03-04,06:45,1h 29m,12505,1 Stop,Partial Refund,15kg,T2
+FL3682,IndiGo,Nagpur,Varanasi,2026-03-04,00:15,3h 32m,11823,Non-stop,Partial Refund,15kg,T3
+FL7013,IndiGo,Patna,Shimla,2026-03-04,02:30,2h 15m,3366,1 Stop,Free Cancel,15kg,T1
+FL7284,SpiceJet,Gangtok,Delhi,2026-03-04,02:45,3h 56m,9616,1 Stop,Partial Refund,15kg,T1
+FL3761,Vistara,Vadodara,Pune,2026-03-04,23:00,2h 17m,7610,Non-stop,Free Cancel,15kg,T2
+FL7286,Akasa Air,Kolkata,Goa,2026-03-04,13:00,2h 16m,12140,Non-stop,Free Cancel,15kg,T3
+FL3115,Akasa Air,Visakhapatnam,Bhubaneswar,2026-03-04,00:30,1h 48m,10569,1 Stop,Partial Refund,15kg,T2
+FL2630,Vistara,Kochi,Mumbai,2026-03-04,20:30,3h 13m,6126,Non-stop,Free Cancel,15kg,T3
+FL4142,Vistara,Nagpur,Delhi,2026-03-04,22:45,3h 35m,11878,Non-stop,Free Cancel,15kg,T3
+FL1441,Vistara,Udaipur,Hyderabad,2026-03-04,15:45,3h 57m,10699,Non-stop,Free Cancel,15kg,T1
+FL4322,Vistara,Goa,Madurai,2026-03-04,23:45,2h 39m,13693,1 Stop,Free Cancel,15kg,T1
+FL3146,Akasa Air,Mangalore,Delhi,2026-03-04,12:30,1h 29m,7677,1 Stop,Free Cancel,15kg,T2
+FL6688,Vistara,Coimbatore,Hyderabad,2026-03-04,15:30,3h 57m,12578,1 Stop,Partial Refund,15kg,T2
+FL1998,SpiceJet,Chandigarh,Nashik,2026-03-04,23:45,1h 18m,3950,Non-stop,Partial Refund,15kg,T1
+FL3371,Akasa Air,Guwahati,Agra,2026-03-04,16:30,2h 29m,13526,1 Stop,Partial Refund,15kg,T3
+FL4816,SpiceJet,Amritsar,Manali,2026-03-04,10:45,3h 59m,5643,Non-stop,Partial Refund,15kg,T1
+FL8530,Akasa Air,Amritsar,Nagpur,2026-03-04,03:00,3h 12m,4913,Non-stop,Free Cancel,15kg,T2
+FL6416,Vistara,Aurangabad,Surat,2026-03-04,20:45,2h 49m,14283,Non-stop,Partial Refund,15kg,T1
+FL2910,Vistara,Chandigarh,Coimbatore,2026-03-05,14:00,2h 33m,11379,Non-stop,Free Cancel,15kg,T1
+FL2823,Air India,Bangalore,Tirupati,2026-03-05,10:45,1h 18m,11633,Non-stop,Free Cancel,15kg,T3
+FL2358,Go First,Kolkata,Dehradun,2026-03-05,21:30,2h 36m,3316,1 Stop,Partial Refund,15kg,T1
+FL5891,IndiGo,Chandigarh,Gangtok,2026-03-05,00:30,3h 43m,8007,1 Stop,Free Cancel,15kg,T3
+FL4178,IndiGo,Hampi,Shimla,2026-03-05,21:15,2h 40m,6125,Non-stop,Partial Refund,15kg,T3
+FL3150,IndiGo,Manali,Hyderabad,2026-03-05,17:00,2h 4m,8867,Non-stop,Partial Refund,15kg,T3
+FL4477,Go First,Agra,Haridwar,2026-03-05,19:30,1h 56m,5587,Non-stop,Partial Refund,15kg,T1
+FL7143,Air India,Varanasi,Mangalore,2026-03-05,21:30,2h 34m,9779,1 Stop,Partial Refund,15kg,T3
+FL7048,Go First,Tirupati,Hampi,2026-03-05,10:45,2h 11m,5149,1 Stop,Free Cancel,15kg,T2
+FL9875,IndiGo,Hyderabad,Mangalore,2026-03-05,23:15,3h 45m,10850,1 Stop,Partial Refund,15kg,T1
+FL9619,Air India,Darjeeling,Gwalior,2026-03-05,06:00,3h 2m,8679,Non-stop,Free Cancel,15kg,T2
+FL6217,Go First,Trichy,Visakhapatnam,2026-03-05,17:00,3h 50m,12066,1 Stop,Partial Refund,15kg,T2
+FL8625,Akasa Air,Raipur,Bhubaneswar,2026-03-05,11:45,2h 13m,8111,Non-stop,Free Cancel,15kg,T1
+FL9771,SpiceJet,Amritsar,Thiruvananthapuram,2026-03-05,22:45,3h 9m,4046,Non-stop,Free Cancel,15kg,T2
+FL7667,Akasa Air,Kolkata,Haridwar,2026-03-05,23:15,2h 49m,7921,Non-stop,Free Cancel,15kg,T3
+FL7327,SpiceJet,Raipur,Visakhapatnam,2026-03-05,11:00,2h 1m,4586,Non-stop,Free Cancel,15kg,T1
+FL2736,SpiceJet,Jaipur,Bhopal,2026-03-05,13:45,3h 47m,4021,1 Stop,Free Cancel,15kg,T3
+FL1692,IndiGo,Aurangabad,Shimla,2026-03-05,13:15,1h 32m,14257,1 Stop,Free Cancel,15kg,T2
+FL1417,Go First,Chennai,Nagpur,2026-03-05,02:15,1h 14m,12129,1 Stop,Free Cancel,15kg,T3
+FL7620,IndiGo,Thiruvananthapuram,Bhubaneswar,2026-03-05,15:45,3h 7m,10341,Non-stop,Free Cancel,15kg,T3
+FL4289,Go First,Lucknow,Pune,2026-03-05,14:15,1h 6m,9146,1 Stop,Free Cancel,15kg,T1
+FL3849,SpiceJet,Chennai,Mumbai,2026-03-05,19:30,3h 36m,3085,Non-stop,Free Cancel,15kg,T2
+FL6037,Akasa Air,Darjeeling,Ludhiana,2026-03-05,16:45,2h 1m,12567,1 Stop,Partial Refund,15kg,T3
+FL3236,Go First,Coimbatore,Nagpur,2026-03-05,16:00,1h 25m,7122,1 Stop,Free Cancel,15kg,T1
+FL1603,Akasa Air,Gangtok,Pune,2026-03-05,15:15,1h 29m,6717,Non-stop,Free Cancel,15kg,T2
+FL2637,SpiceJet,Trichy,Mumbai,2026-03-05,21:00,3h 7m,9295,Non-stop,Free Cancel,15kg,T2
+FL2189,Vistara,Manali,Jaisalmer,2026-03-05,04:30,3h 31m,10812,1 Stop,Partial Refund,15kg,T2
+FL9411,Go First,Mangalore,Dehradun,2026-03-05,00:30,2h 7m,11617,Non-stop,Free Cancel,15kg,T1
+FL2127,Vistara,Dehradun,Aurangabad,2026-03-05,18:15,3h 12m,13801,Non-stop,Partial Refund,15kg,T3
+FL4516,Air India,Port Blair,Jodhpur,2026-03-05,14:45,2h 48m,6546,Non-stop,Free Cancel,15kg,T2
+FL6821,SpiceJet,Lucknow,Aurangabad,2026-03-05,12:45,3h 35m,4012,Non-stop,Partial Refund,15kg,T2
+FL8310,Air India,Mangalore,Agra,2026-03-05,02:45,1h 46m,8895,1 Stop,Free Cancel,15kg,T1
+FL9237,Akasa Air,Guwahati,Varanasi,2026-03-05,01:00,2h 7m,12169,1 Stop,Partial Refund,15kg,T2
+FL7783,Vistara,Madurai,Delhi,2026-03-05,05:15,1h 51m,4537,Non-stop,Free Cancel,15kg,T2
+FL4435,Air India,Kochi,Gwalior,2026-03-05,04:30,1h 35m,10322,Non-stop,Partial Refund,15kg,T1
+FL2449,IndiGo,Indore,Thiruvananthapuram,2026-03-05,00:15,1h 44m,3976,1 Stop,Partial Refund,15kg,T3
+FL5216,IndiGo,Kozhikode,Guwahati,2026-03-05,01:00,3h 12m,9613,1 Stop,Free Cancel,15kg,T1
+FL8770,Akasa Air,Raipur,Hampi,2026-03-05,07:45,1h 42m,11261,Non-stop,Free Cancel,15kg,T1
+FL5659,Akasa Air,Gangtok,Srinagar,2026-03-05,07:30,3h 58m,9496,1 Stop,Partial Refund,15kg,T3
+FL9285,Vistara,Mumbai,Trichy,2026-03-05,09:45,3h 11m,3224,Non-stop,Free Cancel,15kg,T1
+FL9065,SpiceJet,Dehradun,Gangtok,2026-03-05,09:15,2h 9m,11050,1 Stop,Partial Refund,15kg,T2
+FL8272,SpiceJet,Chandigarh,Ahmedabad,2026-03-05,09:45,2h 52m,14355,Non-stop,Partial Refund,15kg,T3
+FL9729,Go First,Agra,Gangtok,2026-03-05,22:45,3h 57m,12991,1 Stop,Partial Refund,15kg,T3
+FL9944,Vistara,Ranchi,Kochi,2026-03-05,14:30,3h 17m,10516,1 Stop,Free Cancel,15kg,T2
+FL4440,IndiGo,Nagpur,Chennai,2026-03-05,21:15,1h 41m,10310,Non-stop,Free Cancel,15kg,T2
+FL2324,Go First,Nashik,Nagpur,2026-03-05,02:00,1h 3m,5235,1 Stop,Partial Refund,15kg,T1
+FL2755,Vistara,Manali,Ranchi,2026-03-05,09:15,1h 23m,6575,Non-stop,Free Cancel,15kg,T1
+FL1593,Vistara,Delhi,Agra,2026-03-05,22:15,2h 16m,9628,Non-stop,Free Cancel,15kg,T2
+FL6774,SpiceJet,Shimla,Tirupati,2026-03-05,01:30,3h 39m,14216,1 Stop,Partial Refund,15kg,T2
+FL8913,SpiceJet,Aurangabad,Jodhpur,2026-03-05,02:30,2h 47m,3563,1 Stop,Partial Refund,15kg,T1
+FL4194,SpiceJet,Chennai,Amritsar,2026-03-06,01:45,3h 49m,14059,Non-stop,Free Cancel,15kg,T1
+FL2969,Go First,Manali,Dehradun,2026-03-06,08:45,3h 56m,3742,1 Stop,Partial Refund,15kg,T2
+FL9104,Vistara,Chennai,Shimla,2026-03-06,03:00,1h 19m,11099,1 Stop,Partial Refund,15kg,T2
+FL9816,Vistara,Patna,Madurai,2026-03-06,03:30,1h 16m,4189,Non-stop,Free Cancel,15kg,T1
+FL7540,SpiceJet,Bangalore,Hyderabad,2026-03-06,13:30,3h 48m,4367,1 Stop,Partial Refund,15kg,T3
+FL5096,Vistara,Dehradun,Port Blair,2026-03-06,10:00,1h 44m,4835,Non-stop,Partial Refund,15kg,T1
+FL2692,Air India,Thiruvananthapuram,Jaisalmer,2026-03-06,19:15,3h 58m,8848,1 Stop,Free Cancel,15kg,T1
+FL5461,SpiceJet,Surat,Vijayawada,2026-03-06,18:30,3h 18m,7506,Non-stop,Partial Refund,15kg,T2
+FL1414,Go First,Bhubaneswar,Kochi,2026-03-06,09:00,2h 59m,14869,Non-stop,Free Cancel,15kg,T1
+FL8492,SpiceJet,Kozhikode,Ludhiana,2026-03-06,08:30,2h 53m,7507,1 Stop,Free Cancel,15kg,T2
+FL7686,IndiGo,Shimla,Tirupati,2026-03-06,19:00,3h 39m,10315,1 Stop,Partial Refund,15kg,T1
+FL2179,IndiGo,Mysore,Haridwar,2026-03-06,23:30,1h 59m,13215,1 Stop,Partial Refund,15kg,T2
+FL6948,SpiceJet,Lucknow,Nagpur,2026-03-06,02:15,2h 17m,10165,1 Stop,Partial Refund,15kg,T3
+FL4821,SpiceJet,Pune,Chandigarh,2026-03-06,19:30,2h 56m,13642,1 Stop,Partial Refund,15kg,T3
+FL8349,Akasa Air,Surat,Dehradun,2026-03-06,01:30,3h 24m,12287,Non-stop,Free Cancel,15kg,T1
+FL1803,IndiGo,Trichy,Vadodara,2026-03-06,17:00,1h 32m,5336,1 Stop,Partial Refund,15kg,T2
+FL3121,SpiceJet,Pune,Rishikesh,2026-03-06,08:30,1h 16m,7636,Non-stop,Free Cancel,15kg,T2
+FL9347,IndiGo,Chandigarh,Gangtok,2026-03-06,09:30,1h 21m,8420,1 Stop,Partial Refund,15kg,T3
+FL7539,Air India,Jaisalmer,Agra,2026-03-06,08:45,1h 24m,12077,Non-stop,Free Cancel,15kg,T2
+FL4938,Akasa Air,Patna,Kochi,2026-03-06,10:30,2h 33m,4768,1 Stop,Free Cancel,15kg,T2
+FL2341,Vistara,Bangalore,Gwalior,2026-03-06,06:45,2h 23m,5732,Non-stop,Free Cancel,15kg,T2
+FL9146,Akasa Air,Mysore,Raipur,2026-03-06,12:30,2h 37m,4099,Non-stop,Partial Refund,15kg,T3
+FL5133,Akasa Air,Agra,Pune,2026-03-06,02:15,1h 20m,3178,1 Stop,Free Cancel,15kg,T2
+FL1297,SpiceJet,Nashik,Udaipur,2026-03-06,06:00,2h 21m,5667,1 Stop,Partial Refund,15kg,T2
+FL8604,Go First,Jaisalmer,Delhi,2026-03-06,15:00,2h 7m,4352,Non-stop,Partial Refund,15kg,T2
+FL1594,Vistara,Udaipur,Madurai,2026-03-06,23:15,3h 14m,7155,Non-stop,Partial Refund,15kg,T1
+FL5820,SpiceJet,Port Blair,Raipur,2026-03-06,21:30,1h 15m,6442,Non-stop,Free Cancel,15kg,T2
+FL8090,Air India,Jaisalmer,Amritsar,2026-03-06,01:30,1h 58m,5897,1 Stop,Partial Refund,15kg,T3
+FL7946,Vistara,Nagpur,Mysore,2026-03-06,01:45,2h 1m,14223,1 Stop,Free Cancel,15kg,T2
+FL1522,Akasa Air,Vadodara,Coimbatore,2026-03-06,00:15,2h 57m,10221,Non-stop,Free Cancel,15kg,T2
+FL7417,Akasa Air,Surat,Dehradun,2026-03-06,08:45,3h 42m,5994,1 Stop,Free Cancel,15kg,T1
+FL1887,SpiceJet,Agra,Vijayawada,2026-03-06,10:15,2h 11m,14078,Non-stop,Free Cancel,15kg,T3
+FL9588,Vistara,Visakhapatnam,Coimbatore,2026-03-06,17:00,2h 36m,13157,Non-stop,Partial Refund,15kg,T1
+FL7181,SpiceJet,Surat,Amritsar,2026-03-06,15:30,3h 41m,11881,Non-stop,Free Cancel,15kg,T2
+FL8041,Vistara,Manali,Jaipur,2026-03-06,15:15,3h 46m,6897,1 Stop,Partial Refund,15kg,T2
+FL2540,Akasa Air,Raipur,Bhopal,2026-03-06,20:00,1h 47m,8596,1 Stop,Free Cancel,15kg,T1
+FL8146,SpiceJet,Darjeeling,Ahmedabad,2026-03-06,04:00,3h 9m,11322,1 Stop,Partial Refund,15kg,T2
+FL8695,SpiceJet,Mangalore,Thiruvananthapuram,2026-03-06,18:45,3h 44m,6294,1 Stop,Free Cancel,15kg,T2
+FL1154,SpiceJet,Surat,Rishikesh,2026-03-06,22:45,2h 58m,4994,Non-stop,Free Cancel,15kg,T2
+FL3474,SpiceJet,Ahmedabad,Guwahati,2026-03-06,02:00,1h 33m,6371,Non-stop,Partial Refund,15kg,T1
+FL7322,Air India,Darjeeling,Visakhapatnam,2026-03-06,02:30,2h 56m,8208,1 Stop,Free Cancel,15kg,T2
+FL6277,Akasa Air,Hyderabad,Chandigarh,2026-03-06,07:00,2h 3m,13660,Non-stop,Free Cancel,15kg,T3
+FL5588,IndiGo,Vijayawada,Tirupati,2026-03-06,15:00,2h 38m,6423,1 Stop,Free Cancel,15kg,T1
+FL6918,Air India,Dehradun,Hyderabad,2026-03-06,04:45,2h 10m,10110,Non-stop,Partial Refund,15kg,T3
+FL3375,SpiceJet,Kozhikode,Goa,2026-03-06,07:45,3h 7m,11487,1 Stop,Free Cancel,15kg,T3
+FL7112,Go First,Kochi,Coimbatore,2026-03-06,13:45,2h 19m,14376,Non-stop,Free Cancel,15kg,T1
+FL7892,Vistara,Vadodara,Rishikesh,2026-03-06,18:00,3h 25m,13268,Non-stop,Partial Refund,15kg,T1
+FL2239,SpiceJet,Pune,Mysore,2026-03-06,01:00,1h 23m,3919,1 Stop,Partial Refund,15kg,T2
+FL3022,SpiceJet,Coimbatore,Surat,2026-03-06,12:00,2h 52m,12491,1 Stop,Partial Refund,15kg,T1
+FL8403,Vistara,Rishikesh,Visakhapatnam,2026-03-06,05:00,1h 43m,3194,Non-stop,Free Cancel,15kg,T3
+FL6437,SpiceJet,Darjeeling,Coimbatore,2026-03-07,03:45,1h 14m,6394,1 Stop,Partial Refund,15kg,T2
+FL2320,Air India,Patna,Aurangabad,2026-03-07,02:00,2h 57m,4340,1 Stop,Partial Refund,15kg,T2
+FL1708,Vistara,Guwahati,Coimbatore,2026-03-07,11:45,1h 47m,5959,Non-stop,Free Cancel,15kg,T2
+FL1949,Vistara,Shimla,Delhi,2026-03-07,04:45,1h 1m,15710,1 Stop,Free Cancel,15kg,T3
+FL1127,Air India,Surat,Amritsar,2026-03-07,01:00,1h 16m,12829,Non-stop,Free Cancel,15kg,T1
+FL4585,Akasa Air,Gwalior,Mysore,2026-03-07,21:15,3h 52m,7440,1 Stop,Partial Refund,15kg,T2
+FL8086,Go First,Lucknow,Raipur,2026-03-07,04:00,1h 55m,8424,Non-stop,Partial Refund,15kg,T3
+FL1400,Vistara,Srinagar,Guwahati,2026-03-07,10:30,3h 44m,6665,Non-stop,Free Cancel,15kg,T3
+FL7441,SpiceJet,Vijayawada,Mumbai,2026-03-07,00:00,1h 41m,6102,Non-stop,Partial Refund,15kg,T1
+FL4629,Akasa Air,Dehradun,Jaisalmer,2026-03-07,16:30,2h 19m,15250,1 Stop,Partial Refund,15kg,T2
+FL3961,SpiceJet,Bhubaneswar,Mangalore,2026-03-07,05:45,3h 58m,11151,1 Stop,Partial Refund,15kg,T2
+FL5087,Air India,Gangtok,Nashik,2026-03-07,12:30,2h 36m,13332,1 Stop,Partial Refund,15kg,T1
+FL3363,Air India,Nagpur,Varanasi,2026-03-07,02:15,1h 47m,11314,Non-stop,Partial Refund,15kg,T2
+FL1669,Akasa Air,Vijayawada,Ahmedabad,2026-03-07,11:45,1h 27m,14623,Non-stop,Free Cancel,15kg,T2
+FL5701,SpiceJet,Kozhikode,Pune,2026-03-07,13:00,1h 28m,4819,Non-stop,Free Cancel,15kg,T2
+FL8524,Akasa Air,Amritsar,Shimla,2026-03-07,17:45,3h 44m,14359,1 Stop,Partial Refund,15kg,T2
+FL5081,SpiceJet,Chennai,Chandigarh,2026-03-07,10:45,1h 43m,12353,Non-stop,Free Cancel,15kg,T2
+FL7270,Air India,Aurangabad,Nashik,2026-03-07,14:15,1h 15m,8884,Non-stop,Partial Refund,15kg,T1
+FL5921,Air India,Delhi,Bhubaneswar,2026-03-07,17:30,1h 18m,7020,1 Stop,Free Cancel,15kg,T2
+FL5600,SpiceJet,Udaipur,Aurangabad,2026-03-07,06:00,3h 27m,15854,Non-stop,Free Cancel,15kg,T1
+FL7139,Akasa Air,Hampi,Vadodara,2026-03-07,19:15,1h 5m,12756,Non-stop,Free Cancel,15kg,T2
+FL7841,Air India,Kolkata,Rishikesh,2026-03-07,16:45,2h 17m,4129,Non-stop,Partial Refund,15kg,T3
+FL2433,Vistara,Nashik,Amritsar,2026-03-07,14:45,1h 51m,6806,Non-stop,Free Cancel,15kg,T3
+FL9741,Go First,Rishikesh,Haridwar,2026-03-07,16:45,1h 3m,14552,1 Stop,Free Cancel,15kg,T1
+FL8672,IndiGo,Port Blair,Guwahati,2026-03-07,20:45,2h 59m,12832,1 Stop,Partial Refund,15kg,T2
+FL9693,Vistara,Amritsar,Surat,2026-03-07,20:30,1h 7m,15032,Non-stop,Partial Refund,15kg,T2
+FL1535,Go First,Hyderabad,Surat,2026-03-07,12:45,2h 9m,13865,Non-stop,Partial Refund,15kg,T2
+FL2828,Go First,Amritsar,Tirupati,2026-03-07,00:15,1h 6m,13588,Non-stop,Partial Refund,15kg,T3
+FL1046,Go First,Madurai,Shimla,2026-03-07,07:15,3h 36m,11884,Non-stop,Free Cancel,15kg,T3
+FL2671,Air India,Ahmedabad,Bhubaneswar,2026-03-07,23:30,3h 19m,11150,Non-stop,Partial Refund,15kg,T2
+FL5055,IndiGo,Kochi,Bhubaneswar,2026-03-07,06:15,3h 0m,8931,1 Stop,Partial Refund,15kg,T3
+FL5449,Akasa Air,Nagpur,Vadodara,2026-03-07,22:45,2h 53m,7349,Non-stop,Free Cancel,15kg,T1
+FL7815,SpiceJet,Lucknow,Pune,2026-03-07,06:00,2h 36m,9098,1 Stop,Free Cancel,15kg,T1
+FL1037,Vistara,Ranchi,Nagpur,2026-03-07,05:00,1h 41m,7102,Non-stop,Free Cancel,15kg,T2
+FL3451,Air India,Darjeeling,Pune,2026-03-07,21:30,1h 0m,8018,1 Stop,Free Cancel,15kg,T3
+FL5414,Go First,Shimla,Bangalore,2026-03-07,04:15,1h 47m,9631,Non-stop,Partial Refund,15kg,T3
+FL4252,Go First,Guwahati,Visakhapatnam,2026-03-07,04:15,3h 30m,4466,1 Stop,Free Cancel,15kg,T2
+FL8196,Go First,Gwalior,Raipur,2026-03-07,15:30,3h 34m,14414,1 Stop,Free Cancel,15kg,T1
+FL6078,SpiceJet,Madurai,Aurangabad,2026-03-07,00:15,4h 0m,10215,Non-stop,Free Cancel,15kg,T3
+FL5459,Air India,Amritsar,Rishikesh,2026-03-07,14:45,3h 34m,7576,1 Stop,Partial Refund,15kg,T2
+FL2582,Vistara,Madurai,Port Blair,2026-03-07,19:15,1h 38m,14754,1 Stop,Free Cancel,15kg,T3
+FL4188,Vistara,Port Blair,Lucknow,2026-03-07,11:00,2h 49m,7074,1 Stop,Partial Refund,15kg,T3
+FL3486,Akasa Air,Visakhapatnam,Manali,2026-03-07,13:15,3h 48m,12614,Non-stop,Free Cancel,15kg,T1
+FL5928,Akasa Air,Amritsar,Coimbatore,2026-03-07,12:15,2h 51m,9726,Non-stop,Partial Refund,15kg,T3
+FL8826,Go First,Udaipur,Port Blair,2026-03-07,13:45,3h 29m,6631,1 Stop,Free Cancel,15kg,T2
+FL8987,IndiGo,Amritsar,Guwahati,2026-03-07,17:30,1h 10m,5616,Non-stop,Free Cancel,15kg,T1
+FL8444,IndiGo,Nagpur,Rishikesh,2026-03-07,15:45,3h 16m,15462,1 Stop,Partial Refund,15kg,T3
+FL4814,IndiGo,Kolkata,Kochi,2026-03-07,06:15,3h 13m,6198,1 Stop,Free Cancel,15kg,T1
+FL4456,Vistara,Mumbai,Patna,2026-03-07,21:15,2h 41m,15410,1 Stop,Partial Refund,15kg,T2
+FL5518,SpiceJet,Delhi,Udaipur,2026-03-07,02:30,1h 23m,10976,1 Stop,Free Cancel,15kg,T2
+FL3946,Akasa Air,Darjeeling,Hyderabad,2026-03-08,09:00,2h 47m,14494,1 Stop,Free Cancel,15kg,T2
+FL6881,SpiceJet,Madurai,Jodhpur,2026-03-08,17:00,3h 1m,11080,1 Stop,Partial Refund,15kg,T3
+FL5850,Go First,Mysore,Manali,2026-03-08,22:30,2h 56m,7401,1 Stop,Partial Refund,15kg,T1
+FL9285,Go First,Darjeeling,Agra,2026-03-08,04:30,1h 28m,13552,1 Stop,Partial Refund,15kg,T2
+FL3290,IndiGo,Ludhiana,Lucknow,2026-03-08,07:45,3h 14m,11831,Non-stop,Free Cancel,15kg,T2
+FL5169,Air India,Rishikesh,Darjeeling,2026-03-08,20:45,2h 9m,12186,1 Stop,Free Cancel,15kg,T1
+FL1348,Akasa Air,Hampi,Shimla,2026-03-08,05:30,2h 29m,7650,1 Stop,Partial Refund,15kg,T1
+FL4763,SpiceJet,Bhubaneswar,Amritsar,2026-03-08,21:30,2h 1m,6456,Non-stop,Free Cancel,15kg,T1
+FL2433,Air India,Manali,Vadodara,2026-03-08,02:15,1h 54m,15010,1 Stop,Free Cancel,15kg,T1
+FL4702,Go First,Delhi,Manali,2026-03-08,13:45,3h 33m,7025,1 Stop,Free Cancel,15kg,T3
+FL8538,Go First,Dehradun,Pune,2026-03-08,08:00,2h 53m,8929,1 Stop,Partial Refund,15kg,T3
+FL6704,Air India,Port Blair,Kozhikode,2026-03-08,20:45,2h 9m,14757,1 Stop,Free Cancel,15kg,T2
+FL8239,Akasa Air,Shimla,Mumbai,2026-03-08,19:00,3h 17m,4492,Non-stop,Free Cancel,15kg,T1
+FL3680,Air India,Visakhapatnam,Gwalior,2026-03-08,06:00,2h 27m,6727,Non-stop,Free Cancel,15kg,T2
+FL8205,IndiGo,Surat,Vadodara,2026-03-08,09:00,1h 19m,15159,Non-stop,Free Cancel,15kg,T2
+FL7660,Akasa Air,Trichy,Bangalore,2026-03-08,11:15,2h 27m,4038,Non-stop,Partial Refund,15kg,T1
+FL3385,Akasa Air,Madurai,Visakhapatnam,2026-03-08,07:15,2h 8m,13293,1 Stop,Free Cancel,15kg,T1
+FL4685,Go First,Mysore,Aurangabad,2026-03-08,14:00,3h 14m,7547,Non-stop,Partial Refund,15kg,T1
+FL2962,Go First,Ranchi,Amritsar,2026-03-08,20:45,2h 17m,15464,Non-stop,Partial Refund,15kg,T2
+FL6934,Go First,Lucknow,Ahmedabad,2026-03-08,22:45,3h 32m,4381,Non-stop,Free Cancel,15kg,T3
+FL8215,IndiGo,Amritsar,Kochi,2026-03-08,18:45,3h 13m,6182,1 Stop,Free Cancel,15kg,T1
+FL7262,Akasa Air,Hampi,Chennai,2026-03-08,13:45,3h 8m,14757,1 Stop,Partial Refund,15kg,T2
+FL2749,Go First,Goa,Patna,2026-03-08,08:00,1h 57m,14331,1 Stop,Partial Refund,15kg,T1
+FL5852,SpiceJet,Agra,Port Blair,2026-03-08,10:15,2h 26m,15681,Non-stop,Partial Refund,15kg,T2
+FL2397,Go First,Agra,Madurai,2026-03-08,06:45,1h 35m,8643,Non-stop,Free Cancel,15kg,T1
+FL6467,Vistara,Agra,Ludhiana,2026-03-08,14:30,3h 34m,6749,Non-stop,Partial Refund,15kg,T3
+FL3584,Vistara,Dehradun,Kozhikode,2026-03-08,19:45,2h 35m,4131,1 Stop,Free Cancel,15kg,T1
+FL1332,SpiceJet,Bhubaneswar,Ranchi,2026-03-08,16:30,2h 0m,6187,1 Stop,Free Cancel,15kg,T3
+FL1889,SpiceJet,Haridwar,Mangalore,2026-03-08,06:30,3h 57m,5733,1 Stop,Free Cancel,15kg,T2
+FL2394,Air India,Kochi,Haridwar,2026-03-08,11:15,1h 28m,9145,Non-stop,Partial Refund,15kg,T2
+FL2188,Akasa Air,Jaipur,Haridwar,2026-03-08,00:15,1h 13m,10653,Non-stop,Free Cancel,15kg,T1
+FL3521,IndiGo,Jaisalmer,Port Blair,2026-03-08,01:45,3h 2m,11817,Non-stop,Partial Refund,15kg,T3
+FL2394,Vistara,Goa,Thiruvananthapuram,2026-03-08,13:15,1h 37m,9438,1 Stop,Free Cancel,15kg,T1
+FL7256,Air India,Gwalior,Kolkata,2026-03-08,08:00,3h 29m,12607,Non-stop,Free Cancel,15kg,T2
+FL4062,Akasa Air,Mysore,Indore,2026-03-08,05:30,1h 48m,9781,Non-stop,Partial Refund,15kg,T3
+FL5529,Air India,Amritsar,Nashik,2026-03-08,20:00,3h 1m,5451,1 Stop,Partial Refund,15kg,T2
+FL2804,Air India,Raipur,Udaipur,2026-03-08,23:45,1h 38m,12353,Non-stop,Partial Refund,15kg,T2
+FL6927,Air India,Ahmedabad,Tirupati,2026-03-08,11:15,3h 3m,4082,Non-stop,Partial Refund,15kg,T1
+FL2145,Go First,Visakhapatnam,Jodhpur,2026-03-08,02:15,2h 7m,4458,Non-stop,Partial Refund,15kg,T1
+FL2399,Vistara,Mysore,Delhi,2026-03-08,03:45,3h 30m,6212,1 Stop,Partial Refund,15kg,T1
+FL7207,Vistara,Raipur,Gangtok,2026-03-08,13:30,2h 21m,9299,Non-stop,Free Cancel,15kg,T2
+FL9140,Air India,Madurai,Rishikesh,2026-03-08,14:00,3h 59m,5532,Non-stop,Free Cancel,15kg,T2
+FL7518,SpiceJet,Kochi,Port Blair,2026-03-08,01:00,2h 1m,15708,1 Stop,Partial Refund,15kg,T3
+FL9025,SpiceJet,Bhubaneswar,Chandigarh,2026-03-08,08:30,2h 45m,4645,Non-stop,Free Cancel,15kg,T3
+FL4720,IndiGo,Jaisalmer,Jaipur,2026-03-08,04:30,1h 5m,11520,Non-stop,Free Cancel,15kg,T2
+FL3073,Air India,Mumbai,Raipur,2026-03-08,08:00,3h 36m,15559,Non-stop,Partial Refund,15kg,T1
+FL7974,Go First,Goa,Mysore,2026-03-08,12:45,2h 38m,8080,1 Stop,Partial Refund,15kg,T1
+FL2451,Vistara,Aurangabad,Port Blair,2026-03-08,11:45,1h 36m,14927,Non-stop,Partial Refund,15kg,T3
+FL2633,IndiGo,Mumbai,Udaipur,2026-03-08,03:30,2h 53m,7384,1 Stop,Partial Refund,15kg,T1
+FL7264,IndiGo,Chandigarh,Kochi,2026-03-08,01:15,3h 25m,7552,Non-stop,Free Cancel,15kg,T3
+FL5852,Akasa Air,Goa,Varanasi,2026-03-09,02:30,3h 32m,9098,1 Stop,Partial Refund,15kg,T2
+FL4037,Go First,Haridwar,Goa,2026-03-09,07:45,3h 21m,14192,1 Stop,Free Cancel,15kg,T3
+FL9925,IndiGo,Ludhiana,Lucknow,2026-03-09,06:15,2h 4m,8054,Non-stop,Free Cancel,15kg,T1
+FL3664,Akasa Air,Jodhpur,Goa,2026-03-09,09:45,3h 51m,9764,1 Stop,Free Cancel,15kg,T1
+FL3681,Akasa Air,Guwahati,Varanasi,2026-03-09,06:00,1h 1m,4179,Non-stop,Partial Refund,15kg,T2
+FL9597,Go First,Dehradun,Amritsar,2026-03-09,02:30,3h 47m,13072,1 Stop,Partial Refund,15kg,T1
+FL6568,Air India,Tirupati,Chennai,2026-03-09,00:00,3h 17m,11785,1 Stop,Free Cancel,15kg,T2
+FL6442,Air India,Gangtok,Ranchi,2026-03-09,23:15,1h 46m,14046,1 Stop,Free Cancel,15kg,T3
+FL5221,Go First,Guwahati,Gangtok,2026-03-09,04:00,1h 5m,7688,Non-stop,Free Cancel,15kg,T2
+FL9816,Vistara,Haridwar,Manali,2026-03-09,02:15,3h 32m,3578,Non-stop,Free Cancel,15kg,T1
+FL4649,Air India,Chennai,Jodhpur,2026-03-09,21:15,2h 45m,9966,1 Stop,Partial Refund,15kg,T3
+FL7863,SpiceJet,Bhubaneswar,Goa,2026-03-09,06:00,2h 55m,8318,Non-stop,Free Cancel,15kg,T3
+FL8253,Go First,Ahmedabad,Jaipur,2026-03-09,16:00,2h 3m,6801,Non-stop,Partial Refund,15kg,T1
+FL2563,IndiGo,Aurangabad,Hyderabad,2026-03-09,08:15,2h 44m,9102,1 Stop,Free Cancel,15kg,T1
+FL7980,Vistara,Bangalore,Ranchi,2026-03-09,00:30,2h 23m,11216,1 Stop,Partial Refund,15kg,T3
+FL8775,Air India,Hyderabad,Ludhiana,2026-03-09,00:15,1h 30m,8690,1 Stop,Partial Refund,15kg,T1
+FL9909,Vistara,Kolkata,Pune,2026-03-09,22:45,3h 19m,6975,1 Stop,Partial Refund,15kg,T3
+FL5650,Akasa Air,Port Blair,Varanasi,2026-03-09,04:30,2h 4m,6615,1 Stop,Partial Refund,15kg,T1
+FL2388,Air India,Kolkata,Ranchi,2026-03-09,11:45,3h 57m,6539,Non-stop,Partial Refund,15kg,T3
+FL7482,SpiceJet,Raipur,Amritsar,2026-03-09,02:00,1h 34m,13825,Non-stop,Partial Refund,15kg,T1
+FL9767,Vistara,Darjeeling,Jodhpur,2026-03-09,16:45,3h 33m,4219,1 Stop,Partial Refund,15kg,T3
+FL6156,Air India,Pune,Gangtok,2026-03-09,03:45,1h 9m,6920,1 Stop,Partial Refund,15kg,T2
+FL7421,Vistara,Madurai,Trichy,2026-03-09,08:30,1h 34m,4496,1 Stop,Free Cancel,15kg,T3
+FL7392,Air India,Chandigarh,Manali,2026-03-09,15:00,2h 52m,3547,Non-stop,Free Cancel,15kg,T3
+FL7428,Air India,Bhopal,Jaisalmer,2026-03-09,22:45,1h 40m,12183,Non-stop,Free Cancel,15kg,T3
+FL2943,Air India,Raipur,Vadodara,2026-03-09,03:30,3h 32m,11303,1 Stop,Free Cancel,15kg,T2
+FL6354,Go First,Ludhiana,Agra,2026-03-09,23:45,3h 33m,9761,1 Stop,Free Cancel,15kg,T2
+FL4887,SpiceJet,Nagpur,Patna,2026-03-09,08:00,1h 29m,12778,Non-stop,Free Cancel,15kg,T2
+FL6924,Vistara,Rishikesh,Delhi,2026-03-09,10:15,3h 38m,13890,Non-stop,Partial Refund,15kg,T2
+FL4327,Go First,Lucknow,Mumbai,2026-03-09,09:15,3h 41m,12783,1 Stop,Free Cancel,15kg,T2
+FL7803,IndiGo,Kochi,Vijayawada,2026-03-09,04:45,3h 24m,3963,1 Stop,Partial Refund,15kg,T1
+FL9436,SpiceJet,Delhi,Jaipur,2026-03-09,19:00,1h 30m,12569,1 Stop,Free Cancel,15kg,T3
+FL5792,Air India,Rishikesh,Mangalore,2026-03-09,20:45,2h 10m,12563,1 Stop,Partial Refund,15kg,T3
+FL8301,IndiGo,Patna,Vadodara,2026-03-09,02:15,3h 5m,12070,Non-stop,Partial Refund,15kg,T1
+FL9845,SpiceJet,Kochi,Mysore,2026-03-09,21:30,2h 18m,13939,Non-stop,Partial Refund,15kg,T1
+FL9941,Vistara,Gangtok,Dehradun,2026-03-09,11:15,2h 24m,14096,Non-stop,Free Cancel,15kg,T2
+FL3838,SpiceJet,Haridwar,Port Blair,2026-03-09,16:15,1h 2m,12565,Non-stop,Free Cancel,15kg,T3
+FL9577,Go First,Port Blair,Indore,2026-03-09,01:00,1h 26m,8909,Non-stop,Free Cancel,15kg,T1
+FL8060,Go First,Bhopal,Gangtok,2026-03-09,18:45,1h 11m,11236,1 Stop,Free Cancel,15kg,T1
+FL7020,Air India,Hyderabad,Ranchi,2026-03-09,01:30,3h 47m,7079,Non-stop,Free Cancel,15kg,T2
+FL9383,Akasa Air,Jodhpur,Jaisalmer,2026-03-09,12:30,1h 27m,11142,1 Stop,Partial Refund,15kg,T2
+FL8514,Go First,Bhubaneswar,Hyderabad,2026-03-09,19:00,2h 40m,9377,Non-stop,Free Cancel,15kg,T2
+FL1311,SpiceJet,Lucknow,Gwalior,2026-03-09,17:15,3h 40m,13232,1 Stop,Free Cancel,15kg,T1
+FL4149,Akasa Air,Madurai,Aurangabad,2026-03-09,00:15,3h 37m,12401,Non-stop,Partial Refund,15kg,T2
+FL9578,SpiceJet,Port Blair,Guwahati,2026-03-09,21:45,2h 26m,5325,1 Stop,Free Cancel,15kg,T2
+FL8581,Air India,Kozhikode,Srinagar,2026-03-09,14:30,3h 19m,9916,Non-stop,Free Cancel,15kg,T3
+FL4867,SpiceJet,Trichy,Nashik,2026-03-09,12:00,2h 20m,3277,1 Stop,Partial Refund,15kg,T1
+FL7006,IndiGo,Nagpur,Varanasi,2026-03-09,03:30,1h 24m,6820,1 Stop,Partial Refund,15kg,T1
+FL8764,Vistara,Delhi,Chennai,2026-03-09,09:00,1h 12m,14641,1 Stop,Partial Refund,15kg,T2
+FL4799,Akasa Air,Manali,Visakhapatnam,2026-03-09,14:15,1h 40m,7220,1 Stop,Partial Refund,15kg,T2
+FL4642,IndiGo,Visakhapatnam,Dehradun,2026-03-10,07:45,1h 56m,5494,1 Stop,Free Cancel,15kg,T3
+FL9713,Air India,Ahmedabad,Hyderabad,2026-03-10,20:00,1h 18m,3806,1 Stop,Partial Refund,15kg,T1
+FL6228,IndiGo,Vijayawada,Lucknow,2026-03-10,00:45,3h 52m,11385,Non-stop,Free Cancel,15kg,T3
+FL9009,SpiceJet,Delhi,Udaipur,2026-03-10,04:00,1h 54m,7897,Non-stop,Free Cancel,15kg,T2
+FL3459,Go First,Aurangabad,Delhi,2026-03-10,13:30,1h 44m,11527,Non-stop,Free Cancel,15kg,T2
+FL9038,IndiGo,Gangtok,Indore,2026-03-10,06:45,2h 7m,5418,1 Stop,Free Cancel,15kg,T1
+FL6815,Air India,Varanasi,Mysore,2026-03-10,23:30,1h 52m,8294,1 Stop,Partial Refund,15kg,T2
+FL7938,Akasa Air,Manali,Varanasi,2026-03-10,00:45,1h 46m,10877,Non-stop,Partial Refund,15kg,T2
+FL1918,SpiceJet,Madurai,Hyderabad,2026-03-10,20:00,1h 15m,7421,1 Stop,Free Cancel,15kg,T3
+FL4252,Akasa Air,Kochi,Hyderabad,2026-03-10,09:00,3h 22m,10185,1 Stop,Free Cancel,15kg,T2
+FL4465,Go First,Haridwar,Vadodara,2026-03-10,01:45,2h 30m,3215,1 Stop,Free Cancel,15kg,T1
+FL7088,IndiGo,Ludhiana,Lucknow,2026-03-10,09:45,2h 40m,6831,1 Stop,Free Cancel,15kg,T1
+FL8758,Vistara,Bhubaneswar,Jodhpur,2026-03-10,16:00,1h 15m,14009,Non-stop,Free Cancel,15kg,T1
+FL9747,Vistara,Bhopal,Chandigarh,2026-03-10,06:00,1h 25m,6595,Non-stop,Partial Refund,15kg,T3
+FL8080,Air India,Mysore,Surat,2026-03-10,03:45,2h 22m,13090,Non-stop,Partial Refund,15kg,T3
+FL4670,Go First,Jodhpur,Darjeeling,2026-03-10,04:45,3h 58m,10330,Non-stop,Partial Refund,15kg,T2
+FL1080,Vistara,Ranchi,Bhopal,2026-03-10,19:30,2h 41m,8144,Non-stop,Partial Refund,15kg,T1
+FL9289,SpiceJet,Chennai,Aurangabad,2026-03-10,00:15,2h 30m,6657,1 Stop,Free Cancel,15kg,T1
+FL8732,IndiGo,Udaipur,Indore,2026-03-10,21:30,3h 20m,6820,Non-stop,Partial Refund,15kg,T2
+FL9494,Air India,Lucknow,Kochi,2026-03-10,07:30,2h 18m,12413,Non-stop,Partial Refund,15kg,T3
+FL9092,SpiceJet,Chennai,Mumbai,2026-03-10,05:30,3h 18m,8948,Non-stop,Free Cancel,15kg,T3
+FL4687,Akasa Air,Hampi,Coimbatore,2026-03-10,04:00,3h 0m,4852,1 Stop,Free Cancel,15kg,T1
+FL5594,IndiGo,Haridwar,Patna,2026-03-10,12:15,3h 47m,9105,1 Stop,Free Cancel,15kg,T2
+FL6367,Vistara,Bhopal,Bhubaneswar,2026-03-10,23:00,3h 28m,6860,Non-stop,Partial Refund,15kg,T1
+FL1826,Air India,Aurangabad,Chennai,2026-03-10,22:00,3h 20m,5600,Non-stop,Free Cancel,15kg,T1
+FL9348,Go First,Ahmedabad,Hampi,2026-03-10,16:15,1h 17m,13602,Non-stop,Partial Refund,15kg,T3
+FL7223,SpiceJet,Surat,Raipur,2026-03-10,16:15,3h 50m,8399,1 Stop,Partial Refund,15kg,T3
+FL9022,SpiceJet,Mangalore,Raipur,2026-03-10,02:30,2h 56m,9939,Non-stop,Partial Refund,15kg,T2
+FL3228,Air India,Hyderabad,Raipur,2026-03-10,13:30,3h 29m,12889,Non-stop,Partial Refund,15kg,T3
+FL8454,Akasa Air,Raipur,Lucknow,2026-03-10,17:00,3h 26m,9366,Non-stop,Partial Refund,15kg,T1
+FL7278,SpiceJet,Varanasi,Gangtok,2026-03-10,17:30,2h 14m,7327,Non-stop,Partial Refund,15kg,T1
+FL6604,IndiGo,Chennai,Kochi,2026-03-10,14:00,3h 8m,11465,1 Stop,Free Cancel,15kg,T3
+FL8910,SpiceJet,Gangtok,Agra,2026-03-10,02:15,2h 51m,5465,Non-stop,Free Cancel,15kg,T2
+FL8236,Akasa Air,Bhopal,Mysore,2026-03-10,18:00,2h 24m,6093,1 Stop,Free Cancel,15kg,T2
+FL6464,Vistara,Gangtok,Mangalore,2026-03-10,10:15,2h 20m,9639,Non-stop,Free Cancel,15kg,T1
+FL6394,Vistara,Amritsar,Thiruvananthapuram,2026-03-10,06:45,2h 10m,12372,1 Stop,Partial Refund,15kg,T3
+FL3437,Go First,Patna,Mysore,2026-03-10,06:45,1h 0m,9675,Non-stop,Free Cancel,15kg,T3
+FL2087,Akasa Air,Kochi,Madurai,2026-03-10,07:00,1h 21m,5793,1 Stop,Partial Refund,15kg,T3
+FL4687,IndiGo,Trichy,Srinagar,2026-03-10,12:15,3h 10m,5808,1 Stop,Partial Refund,15kg,T2
+FL1999,Vistara,Srinagar,Manali,2026-03-10,17:00,3h 14m,3713,1 Stop,Free Cancel,15kg,T1
+FL9636,SpiceJet,Surat,Kozhikode,2026-03-10,01:30,2h 37m,13261,1 Stop,Partial Refund,15kg,T1
+FL6764,Akasa Air,Dehradun,Gwalior,2026-03-10,01:00,1h 41m,14972,Non-stop,Partial Refund,15kg,T2
+FL8025,Vistara,Kolkata,Rishikesh,2026-03-10,11:15,2h 12m,3914,1 Stop,Partial Refund,15kg,T3
+FL1694,Go First,Vijayawada,Srinagar,2026-03-10,03:15,3h 16m,7435,Non-stop,Partial Refund,15kg,T3
+FL5299,Vistara,Chennai,Pune,2026-03-10,10:00,2h 36m,12315,1 Stop,Free Cancel,15kg,T3
+FL4308,IndiGo,Thiruvananthapuram,Tirupati,2026-03-10,23:30,2h 32m,7671,1 Stop,Free Cancel,15kg,T3
+FL1247,SpiceJet,Kolkata,Manali,2026-03-10,02:00,2h 16m,12069,Non-stop,Partial Refund,15kg,T2
+FL1817,Go First,Indore,Coimbatore,2026-03-10,13:15,3h 23m,12787,1 Stop,Partial Refund,15kg,T3
+FL5961,IndiGo,Visakhapatnam,Ahmedabad,2026-03-10,12:00,3h 41m,4283,1 Stop,Free Cancel,15kg,T1
+FL5445,SpiceJet,Dehradun,Thiruvananthapuram,2026-03-10,06:15,3h 20m,11243,1 Stop,Partial Refund,15kg,T3
+FL4032,Air India,Ahmedabad,Coimbatore,2026-03-11,13:15,1h 15m,14776,Non-stop,Partial Refund,15kg,T1
+FL9641,Akasa Air,Thiruvananthapuram,Jaisalmer,2026-03-11,21:15,3h 33m,4110,Non-stop,Partial Refund,15kg,T2
+FL2268,Air India,Chandigarh,Trichy,2026-03-11,11:45,3h 28m,8745,1 Stop,Free Cancel,15kg,T1
+FL3595,Akasa Air,Kozhikode,Goa,2026-03-11,04:30,3h 21m,10486,1 Stop,Free Cancel,15kg,T2
+FL4632,Akasa Air,Madurai,Raipur,2026-03-11,18:15,1h 36m,12796,1 Stop,Free Cancel,15kg,T2
+FL5927,IndiGo,Gangtok,Raipur,2026-03-11,07:30,1h 15m,13517,1 Stop,Free Cancel,15kg,T2
+FL3387,Air India,Bhubaneswar,Mangalore,2026-03-11,08:45,3h 49m,10777,1 Stop,Free Cancel,15kg,T2
+FL4218,SpiceJet,Indore,Mysore,2026-03-11,15:45,2h 59m,8280,1 Stop,Partial Refund,15kg,T2
+FL1317,Akasa Air,Patna,Ahmedabad,2026-03-11,08:45,1h 16m,9759,Non-stop,Free Cancel,15kg,T3
+FL8344,Akasa Air,Surat,Guwahati,2026-03-11,10:30,3h 36m,9393,Non-stop,Free Cancel,15kg,T2
+FL2320,Go First,Vadodara,Hampi,2026-03-11,03:15,1h 48m,13279,Non-stop,Partial Refund,15kg,T1
+FL3441,SpiceJet,Thiruvananthapuram,Lucknow,2026-03-11,08:00,1h 9m,10413,1 Stop,Free Cancel,15kg,T3
+FL9890,Air India,Rishikesh,Madurai,2026-03-11,11:30,1h 51m,9871,Non-stop,Partial Refund,15kg,T1
+FL1853,SpiceJet,Shimla,Jaisalmer,2026-03-11,00:00,1h 58m,3332,Non-stop,Partial Refund,15kg,T2
+FL3515,Vistara,Thiruvananthapuram,Ahmedabad,2026-03-11,17:30,2h 29m,3986,1 Stop,Partial Refund,15kg,T2
+FL5562,Vistara,Jaisalmer,Surat,2026-03-11,17:30,1h 26m,8637,Non-stop,Partial Refund,15kg,T2
+FL9968,IndiGo,Goa,Amritsar,2026-03-11,14:00,1h 7m,13407,Non-stop,Partial Refund,15kg,T3
+FL5833,Go First,Amritsar,Surat,2026-03-11,21:15,3h 10m,13338,Non-stop,Free Cancel,15kg,T3
+FL1795,IndiGo,Hyderabad,Darjeeling,2026-03-11,14:15,1h 39m,11922,1 Stop,Partial Refund,15kg,T3
+FL4074,Air India,Kozhikode,Manali,2026-03-11,03:45,3h 28m,12475,Non-stop,Free Cancel,15kg,T2
+FL8813,Go First,Kolkata,Haridwar,2026-03-11,18:45,1h 58m,11418,1 Stop,Partial Refund,15kg,T2
+FL4269,SpiceJet,Trichy,Mysore,2026-03-11,13:15,2h 17m,3035,Non-stop,Free Cancel,15kg,T2
+FL4989,Air India,Kozhikode,Jodhpur,2026-03-11,11:00,3h 34m,11252,1 Stop,Partial Refund,15kg,T3
+FL1042,Go First,Nagpur,Ranchi,2026-03-11,08:45,3h 55m,13067,Non-stop,Partial Refund,15kg,T1
+FL4663,Vistara,Tirupati,Mysore,2026-03-11,15:30,2h 12m,10143,1 Stop,Partial Refund,15kg,T3
+FL8267,Air India,Mumbai,Darjeeling,2026-03-11,06:30,2h 56m,12140,Non-stop,Free Cancel,15kg,T1
+FL1570,Akasa Air,Ludhiana,Bhopal,2026-03-11,04:00,3h 42m,8838,Non-stop,Free Cancel,15kg,T2
+FL5059,Vistara,Visakhapatnam,Lucknow,2026-03-11,08:45,2h 5m,3137,1 Stop,Partial Refund,15kg,T3
+FL1953,IndiGo,Delhi,Goa,2026-03-11,10:45,1h 41m,12566,Non-stop,Partial Refund,15kg,T3
+FL6791,Akasa Air,Amritsar,Mumbai,2026-03-11,02:00,3h 31m,14440,Non-stop,Free Cancel,15kg,T3
+FL4737,Akasa Air,Surat,Delhi,2026-03-11,10:30,1h 13m,9098,Non-stop,Partial Refund,15kg,T2
+FL7790,IndiGo,Patna,Thiruvananthapuram,2026-03-11,05:45,1h 35m,6844,Non-stop,Partial Refund,15kg,T2
+FL6515,Go First,Mumbai,Gwalior,2026-03-11,17:00,1h 8m,7445,Non-stop,Free Cancel,15kg,T3
+FL6030,SpiceJet,Port Blair,Udaipur,2026-03-11,20:00,2h 43m,10749,Non-stop,Free Cancel,15kg,T2
+FL4915,SpiceJet,Mumbai,Delhi,2026-03-11,01:30,3h 37m,3919,1 Stop,Free Cancel,15kg,T3
+FL9394,IndiGo,Mysore,Rishikesh,2026-03-11,23:30,3h 15m,8183,Non-stop,Free Cancel,15kg,T1
+FL9321,Air India,Mangalore,Thiruvananthapuram,2026-03-11,20:45,3h 21m,7211,1 Stop,Free Cancel,15kg,T2
+FL1870,Vistara,Manali,Mangalore,2026-03-11,18:15,1h 57m,3589,1 Stop,Partial Refund,15kg,T1
+FL2099,IndiGo,Delhi,Haridwar,2026-03-11,22:45,1h 18m,12685,1 Stop,Partial Refund,15kg,T2
+FL1761,IndiGo,Guwahati,Jaisalmer,2026-03-11,16:00,1h 26m,12029,Non-stop,Partial Refund,15kg,T2
+FL3165,Air India,Aurangabad,Pune,2026-03-11,03:15,1h 51m,7787,1 Stop,Free Cancel,15kg,T1
+FL4818,IndiGo,Ahmedabad,Indore,2026-03-11,19:30,2h 27m,12353,Non-stop,Partial Refund,15kg,T1
+FL4741,Vistara,Hampi,Lucknow,2026-03-11,09:30,2h 8m,13159,Non-stop,Free Cancel,15kg,T1
+FL9732,IndiGo,Mangalore,Guwahati,2026-03-11,07:30,2h 6m,3802,1 Stop,Partial Refund,15kg,T1
+FL4456,Vistara,Visakhapatnam,Hyderabad,2026-03-11,20:15,3h 36m,3615,1 Stop,Partial Refund,15kg,T1
+FL3926,SpiceJet,Udaipur,Nashik,2026-03-11,02:00,1h 58m,4186,1 Stop,Free Cancel,15kg,T2
+FL5340,IndiGo,Gangtok,Vadodara,2026-03-11,01:15,3h 14m,6761,1 Stop,Free Cancel,15kg,T3
+FL5244,Vistara,Pune,Aurangabad,2026-03-11,08:00,2h 56m,13958,1 Stop,Free Cancel,15kg,T1
+FL5037,Air India,Nashik,Gwalior,2026-03-11,10:15,1h 50m,12137,1 Stop,Partial Refund,15kg,T3
+FL8889,Go First,Udaipur,Madurai,2026-03-11,13:45,1h 25m,13065,Non-stop,Free Cancel,15kg,T2
+FL3780,SpiceJet,Srinagar,Patna,2026-03-12,18:00,1h 8m,10819,1 Stop,Free Cancel,15kg,T1
+FL1498,SpiceJet,Hyderabad,Gwalior,2026-03-12,10:45,1h 33m,4818,1 Stop,Partial Refund,15kg,T1
+FL1324,Go First,Goa,Vadodara,2026-03-12,17:30,1h 42m,10108,1 Stop,Partial Refund,15kg,T2
+FL3389,Air India,Pune,Shimla,2026-03-12,16:30,3h 47m,12362,Non-stop,Partial Refund,15kg,T1
+FL9513,Vistara,Patna,Shimla,2026-03-12,14:00,2h 29m,11071,Non-stop,Partial Refund,15kg,T1
+FL8828,Air India,Tirupati,Jaipur,2026-03-12,13:00,1h 25m,11606,Non-stop,Free Cancel,15kg,T1
+FL4569,Akasa Air,Srinagar,Vijayawada,2026-03-12,14:30,2h 56m,7003,1 Stop,Free Cancel,15kg,T3
+FL2862,IndiGo,Delhi,Lucknow,2026-03-12,12:30,3h 35m,3683,1 Stop,Free Cancel,15kg,T2
+FL6205,IndiGo,Lucknow,Jodhpur,2026-03-12,21:00,3h 52m,6323,1 Stop,Partial Refund,15kg,T3
+FL5760,IndiGo,Raipur,Coimbatore,2026-03-12,10:00,3h 33m,10378,1 Stop,Free Cancel,15kg,T3
+FL9701,Go First,Delhi,Visakhapatnam,2026-03-12,22:45,2h 39m,5489,1 Stop,Free Cancel,15kg,T3
+FL9460,Akasa Air,Mumbai,Surat,2026-03-12,05:00,3h 45m,12883,Non-stop,Partial Refund,15kg,T1
+FL8127,IndiGo,Chandigarh,Gwalior,2026-03-12,17:00,2h 43m,11144,Non-stop,Partial Refund,15kg,T2
+FL9987,IndiGo,Kochi,Agra,2026-03-12,00:30,3h 35m,7293,Non-stop,Free Cancel,15kg,T2
+FL7435,IndiGo,Hampi,Aurangabad,2026-03-12,08:30,3h 47m,5231,1 Stop,Partial Refund,15kg,T1
+FL6759,SpiceJet,Mumbai,Rishikesh,2026-03-12,21:15,3h 11m,4299,1 Stop,Free Cancel,15kg,T2
+FL3897,Go First,Udaipur,Tirupati,2026-03-12,23:15,2h 2m,3902,1 Stop,Free Cancel,15kg,T3
+FL9795,Air India,Thiruvananthapuram,Bhopal,2026-03-12,23:45,2h 9m,14427,1 Stop,Partial Refund,15kg,T1
+FL5950,SpiceJet,Ludhiana,Mumbai,2026-03-12,08:45,1h 16m,11798,1 Stop,Partial Refund,15kg,T2
+FL6255,Air India,Ranchi,Manali,2026-03-12,00:15,1h 27m,14994,Non-stop,Free Cancel,15kg,T2
+FL4261,Akasa Air,Gangtok,Haridwar,2026-03-12,23:45,1h 21m,7517,1 Stop,Free Cancel,15kg,T1
+FL3485,Air India,Ranchi,Patna,2026-03-12,09:15,3h 58m,10253,1 Stop,Free Cancel,15kg,T2
+FL9109,Air India,Trichy,Ludhiana,2026-03-12,12:45,2h 52m,4280,Non-stop,Partial Refund,15kg,T1
+FL2170,IndiGo,Raipur,Haridwar,2026-03-12,15:45,2h 26m,5150,Non-stop,Partial Refund,15kg,T2
+FL4109,SpiceJet,Coimbatore,Lucknow,2026-03-12,13:15,1h 50m,9085,1 Stop,Free Cancel,15kg,T2
+FL7826,Go First,Coimbatore,Chennai,2026-03-12,07:15,3h 51m,12953,Non-stop,Free Cancel,15kg,T1
+FL9834,Vistara,Darjeeling,Tirupati,2026-03-12,08:15,2h 29m,3483,Non-stop,Partial Refund,15kg,T1
+FL1410,SpiceJet,Bhubaneswar,Jodhpur,2026-03-12,04:30,4h 0m,11708,1 Stop,Partial Refund,15kg,T1
+FL8612,Go First,Visakhapatnam,Nagpur,2026-03-12,08:30,2h 20m,8917,1 Stop,Partial Refund,15kg,T1
+FL6509,Air India,Dehradun,Coimbatore,2026-03-12,04:15,2h 20m,8828,Non-stop,Partial Refund,15kg,T1
+FL9665,IndiGo,Indore,Chennai,2026-03-12,15:45,3h 20m,8205,Non-stop,Free Cancel,15kg,T3
+FL9837,Vistara,Visakhapatnam,Mumbai,2026-03-12,15:00,1h 15m,3498,1 Stop,Free Cancel,15kg,T1
+FL6553,SpiceJet,Pune,Rishikesh,2026-03-12,03:00,1h 15m,14120,Non-stop,Partial Refund,15kg,T3
+FL8968,Go First,Mumbai,Pune,2026-03-12,13:45,1h 55m,10072,1 Stop,Partial Refund,15kg,T1
+FL5904,Air India,Gwalior,Agra,2026-03-12,22:45,1h 47m,9124,Non-stop,Free Cancel,15kg,T2
+FL3456,Akasa Air,Amritsar,Hyderabad,2026-03-12,12:45,3h 32m,12982,Non-stop,Partial Refund,15kg,T2
+FL3676,IndiGo,Hyderabad,Bhopal,2026-03-12,12:00,4h 0m,13501,1 Stop,Free Cancel,15kg,T3
+FL4917,SpiceJet,Lucknow,Bhubaneswar,2026-03-12,16:15,1h 1m,13526,1 Stop,Free Cancel,15kg,T2
+FL9365,Vistara,Gangtok,Rishikesh,2026-03-12,18:15,1h 42m,4730,1 Stop,Free Cancel,15kg,T2
+FL6537,Go First,Jaisalmer,Agra,2026-03-12,19:15,2h 4m,10862,1 Stop,Partial Refund,15kg,T2
+FL9153,IndiGo,Varanasi,Rishikesh,2026-03-12,18:45,3h 10m,13132,1 Stop,Partial Refund,15kg,T3
+FL9075,Vistara,Tirupati,Pune,2026-03-12,11:45,1h 23m,9375,Non-stop,Partial Refund,15kg,T1
+FL8764,Go First,Madurai,Lucknow,2026-03-12,23:00,1h 20m,6701,Non-stop,Partial Refund,15kg,T3
+FL5006,Air India,Coimbatore,Srinagar,2026-03-12,17:45,2h 38m,12364,1 Stop,Free Cancel,15kg,T1
+FL6847,Akasa Air,Nagpur,Agra,2026-03-12,05:30,1h 37m,11561,1 Stop,Partial Refund,15kg,T3
+FL4329,Akasa Air,Port Blair,Jaisalmer,2026-03-12,12:15,1h 43m,8260,Non-stop,Partial Refund,15kg,T1
+FL3501,Vistara,Varanasi,Bangalore,2026-03-12,21:15,2h 13m,9501,Non-stop,Partial Refund,15kg,T1
+FL2058,SpiceJet,Bhopal,Surat,2026-03-12,19:30,1h 30m,4552,1 Stop,Free Cancel,15kg,T3
+FL5131,Vistara,Kochi,Goa,2026-03-12,19:45,3h 14m,14314,Non-stop,Free Cancel,15kg,T3
+FL3361,Go First,Aurangabad,Darjeeling,2026-03-12,00:00,3h 13m,6627,1 Stop,Free Cancel,15kg,T2
+FL8701,Go First,Srinagar,Visakhapatnam,2026-03-13,14:45,2h 39m,8710,1 Stop,Partial Refund,15kg,T2
+FL2434,Go First,Patna,Nagpur,2026-03-13,01:00,2h 54m,3461,Non-stop,Free Cancel,15kg,T1
+FL2595,Vistara,Srinagar,Chandigarh,2026-03-13,04:30,3h 24m,8937,Non-stop,Free Cancel,15kg,T2
+FL9532,SpiceJet,Kochi,Kozhikode,2026-03-13,12:30,3h 38m,5717,1 Stop,Free Cancel,15kg,T2
+FL8295,Akasa Air,Dehradun,Kozhikode,2026-03-13,23:00,1h 18m,10120,Non-stop,Partial Refund,15kg,T1
+FL8473,Vistara,Hyderabad,Kolkata,2026-03-13,10:30,1h 29m,13774,1 Stop,Partial Refund,15kg,T1
+FL3240,Go First,Hampi,Ludhiana,2026-03-13,08:00,3h 20m,6247,1 Stop,Free Cancel,15kg,T3
+FL4697,SpiceJet,Hampi,Chandigarh,2026-03-13,13:00,3h 6m,14507,1 Stop,Partial Refund,15kg,T2
+FL9681,IndiGo,Agra,Visakhapatnam,2026-03-13,07:00,3h 21m,3289,1 Stop,Free Cancel,15kg,T3
+FL5409,SpiceJet,Amritsar,Hyderabad,2026-03-13,02:45,1h 15m,4940,1 Stop,Partial Refund,15kg,T2
+FL9765,IndiGo,Varanasi,Agra,2026-03-13,01:45,1h 28m,3748,Non-stop,Partial Refund,15kg,T1
+FL6557,Air India,Hyderabad,Surat,2026-03-13,12:00,3h 44m,12884,1 Stop,Free Cancel,15kg,T2
+FL9293,Vistara,Jaipur,Bangalore,2026-03-13,23:30,2h 49m,5918,1 Stop,Partial Refund,15kg,T3
+FL9364,Go First,Chennai,Raipur,2026-03-13,19:45,2h 28m,5928,1 Stop,Free Cancel,15kg,T3
+FL5397,Go First,Visakhapatnam,Kochi,2026-03-13,05:30,1h 27m,9598,Non-stop,Partial Refund,15kg,T3
+FL7154,Air India,Vadodara,Kochi,2026-03-13,14:00,1h 20m,8812,Non-stop,Free Cancel,15kg,T3
+FL8996,Go First,Amritsar,Kozhikode,2026-03-13,18:30,2h 49m,12901,Non-stop,Free Cancel,15kg,T2
+FL8077,IndiGo,Jaipur,Trichy,2026-03-13,23:00,1h 48m,11648,1 Stop,Free Cancel,15kg,T2
+FL6542,IndiGo,Aurangabad,Kochi,2026-03-13,00:30,2h 14m,12815,1 Stop,Partial Refund,15kg,T2
+FL8811,IndiGo,Kozhikode,Nagpur,2026-03-13,11:00,3h 34m,11119,1 Stop,Partial Refund,15kg,T1
+FL1606,Akasa Air,Patna,Surat,2026-03-13,06:00,2h 19m,11523,Non-stop,Partial Refund,15kg,T2
+FL7345,Air India,Pune,Bangalore,2026-03-13,23:00,1h 14m,4743,1 Stop,Free Cancel,15kg,T3
+FL2756,Akasa Air,Jaipur,Mysore,2026-03-13,10:30,3h 0m,4615,Non-stop,Free Cancel,15kg,T1
+FL1522,IndiGo,Ranchi,Bhopal,2026-03-13,12:30,1h 25m,3509,Non-stop,Partial Refund,15kg,T1
+FL4020,Vistara,Mysore,Visakhapatnam,2026-03-13,17:15,3h 52m,6569,Non-stop,Free Cancel,15kg,T3
+FL1029,Air India,Gangtok,Guwahati,2026-03-13,22:15,2h 16m,9976,Non-stop,Free Cancel,15kg,T3
+FL1472,SpiceJet,Guwahati,Nagpur,2026-03-13,02:45,2h 43m,4191,Non-stop,Partial Refund,15kg,T3
+FL5844,Vistara,Hyderabad,Nashik,2026-03-13,20:45,3h 34m,12540,Non-stop,Partial Refund,15kg,T3
+FL9498,Air India,Nashik,Surat,2026-03-13,17:00,1h 49m,13899,1 Stop,Free Cancel,15kg,T3
+FL8709,Air India,Pune,Indore,2026-03-13,21:30,1h 11m,12986,Non-stop,Partial Refund,15kg,T3
+FL6510,Air India,Pune,Jaipur,2026-03-13,05:30,2h 44m,3291,Non-stop,Free Cancel,15kg,T2
+FL4985,Air India,Patna,Darjeeling,2026-03-13,20:00,3h 43m,3039,1 Stop,Free Cancel,15kg,T3
+FL6274,Go First,Gwalior,Varanasi,2026-03-13,03:15,2h 11m,11150,Non-stop,Partial Refund,15kg,T2
+FL2534,Air India,Indore,Agra,2026-03-13,08:30,2h 30m,12528,1 Stop,Partial Refund,15kg,T1
+FL2491,IndiGo,Jaipur,Aurangabad,2026-03-13,10:45,3h 57m,6826,Non-stop,Free Cancel,15kg,T3
+FL9277,IndiGo,Shimla,Pune,2026-03-13,02:45,2h 16m,13652,Non-stop,Free Cancel,15kg,T2
+FL8744,IndiGo,Hyderabad,Port Blair,2026-03-13,17:00,1h 59m,7160,1 Stop,Partial Refund,15kg,T1
+FL9208,Akasa Air,Gangtok,Bhopal,2026-03-13,22:30,1h 46m,10512,1 Stop,Partial Refund,15kg,T1
+FL5658,SpiceJet,Bangalore,Bhopal,2026-03-13,22:30,1h 24m,13463,1 Stop,Partial Refund,15kg,T1
+FL2251,IndiGo,Rishikesh,Hampi,2026-03-13,13:45,1h 3m,3177,Non-stop,Partial Refund,15kg,T2
+FL2581,SpiceJet,Rishikesh,Chandigarh,2026-03-13,22:45,2h 46m,10140,Non-stop,Partial Refund,15kg,T3
+FL6468,IndiGo,Trichy,Chandigarh,2026-03-13,01:30,1h 58m,14987,Non-stop,Free Cancel,15kg,T1
+FL6109,Air India,Srinagar,Hyderabad,2026-03-13,11:45,3h 11m,3791,1 Stop,Partial Refund,15kg,T2
+FL6177,IndiGo,Lucknow,Madurai,2026-03-13,11:30,2h 35m,5514,Non-stop,Free Cancel,15kg,T3
+FL4736,Air India,Nashik,Madurai,2026-03-13,04:30,2h 51m,13999,Non-stop,Free Cancel,15kg,T2
+FL7799,Air India,Haridwar,Bangalore,2026-03-13,19:45,2h 5m,8294,Non-stop,Free Cancel,15kg,T3
+FL4563,IndiGo,Nagpur,Udaipur,2026-03-13,01:30,3h 25m,4485,1 Stop,Free Cancel,15kg,T1
+FL6386,Go First,Trichy,Hampi,2026-03-13,18:30,2h 27m,13641,1 Stop,Free Cancel,15kg,T2
+FL1837,Air India,Delhi,Shimla,2026-03-13,19:00,1h 45m,6152,1 Stop,Free Cancel,15kg,T3
+FL4522,Go First,Vadodara,Tirupati,2026-03-13,11:30,3h 23m,3303,Non-stop,Free Cancel,15kg,T3
+FL8369,Go First,Trichy,Jaisalmer,2026-03-14,02:15,2h 23m,8131,1 Stop,Partial Refund,15kg,T2
+FL4143,IndiGo,Surat,Gangtok,2026-03-14,10:30,1h 13m,13782,Non-stop,Free Cancel,15kg,T3
+FL2988,SpiceJet,Dehradun,Aurangabad,2026-03-14,17:00,1h 36m,15728,1 Stop,Free Cancel,15kg,T3
+FL6460,Vistara,Nagpur,Surat,2026-03-14,03:15,1h 10m,6628,Non-stop,Free Cancel,15kg,T1
+FL6501,Air India,Raipur,Aurangabad,2026-03-14,10:45,2h 34m,13635,Non-stop,Free Cancel,15kg,T2
+FL5297,IndiGo,Kochi,Madurai,2026-03-14,20:45,2h 13m,13723,1 Stop,Free Cancel,15kg,T2
+FL2764,SpiceJet,Raipur,Darjeeling,2026-03-14,08:00,4h 0m,7180,Non-stop,Partial Refund,15kg,T3
+FL5223,IndiGo,Amritsar,Lucknow,2026-03-14,08:00,1h 26m,8876,Non-stop,Free Cancel,15kg,T2
+FL6524,Go First,Chennai,Aurangabad,2026-03-14,07:30,2h 57m,7077,1 Stop,Partial Refund,15kg,T3
+FL4235,Go First,Hampi,Port Blair,2026-03-14,21:30,1h 39m,6047,1 Stop,Partial Refund,15kg,T1
+FL2006,Vistara,Guwahati,Surat,2026-03-14,15:45,3h 47m,4298,Non-stop,Free Cancel,15kg,T3
+FL3117,Vistara,Bhopal,Chennai,2026-03-14,10:30,3h 41m,5839,Non-stop,Free Cancel,15kg,T1
+FL4556,SpiceJet,Kochi,Rishikesh,2026-03-14,10:15,2h 36m,14851,Non-stop,Partial Refund,15kg,T2
+FL1654,SpiceJet,Goa,Visakhapatnam,2026-03-14,15:15,2h 16m,5188,1 Stop,Free Cancel,15kg,T2
+FL1292,Vistara,Darjeeling,Tirupati,2026-03-14,09:00,1h 58m,11556,1 Stop,Partial Refund,15kg,T1
+FL1905,Go First,Madurai,Lucknow,2026-03-14,04:00,1h 32m,8079,1 Stop,Partial Refund,15kg,T2
+FL9864,Vistara,Bhubaneswar,Raipur,2026-03-14,06:15,1h 13m,11614,Non-stop,Partial Refund,15kg,T2
+FL8324,IndiGo,Rishikesh,Bangalore,2026-03-14,15:15,1h 51m,9745,1 Stop,Free Cancel,15kg,T1
+FL7755,Air India,Jaipur,Jodhpur,2026-03-14,06:00,3h 47m,10855,1 Stop,Free Cancel,15kg,T1
+FL8234,Go First,Port Blair,Gangtok,2026-03-14,18:15,1h 35m,14409,Non-stop,Free Cancel,15kg,T2
+FL2265,Vistara,Haridwar,Manali,2026-03-14,17:45,3h 50m,8721,Non-stop,Partial Refund,15kg,T2
+FL3521,Vistara,Gwalior,Agra,2026-03-14,20:00,3h 34m,7481,Non-stop,Free Cancel,15kg,T2
+FL2040,SpiceJet,Jaisalmer,Kochi,2026-03-14,15:45,2h 38m,4681,1 Stop,Free Cancel,15kg,T1
+FL7570,Akasa Air,Bhubaneswar,Vijayawada,2026-03-14,00:15,1h 2m,12788,Non-stop,Free Cancel,15kg,T3
+FL8834,IndiGo,Kozhikode,Delhi,2026-03-14,01:45,3h 37m,13317,1 Stop,Partial Refund,15kg,T2
+FL4156,IndiGo,Kochi,Coimbatore,2026-03-14,11:45,1h 11m,11882,Non-stop,Free Cancel,15kg,T3
+FL6400,IndiGo,Nagpur,Coimbatore,2026-03-14,23:45,2h 15m,13325,Non-stop,Partial Refund,15kg,T1
+FL2803,SpiceJet,Jaisalmer,Aurangabad,2026-03-14,06:30,1h 12m,11039,1 Stop,Free Cancel,15kg,T3
+FL5907,Air India,Udaipur,Jaisalmer,2026-03-14,00:15,2h 58m,6446,1 Stop,Partial Refund,15kg,T2
+FL1119,IndiGo,Raipur,Manali,2026-03-14,07:30,3h 42m,11789,Non-stop,Free Cancel,15kg,T3
+FL3407,SpiceJet,Goa,Tirupati,2026-03-14,17:45,3h 11m,11178,1 Stop,Free Cancel,15kg,T1
+FL4789,Akasa Air,Kozhikode,Manali,2026-03-14,14:15,1h 10m,4701,1 Stop,Free Cancel,15kg,T2
+FL6469,Go First,Madurai,Port Blair,2026-03-14,15:45,2h 12m,15137,Non-stop,Free Cancel,15kg,T1
+FL5602,Vistara,Gwalior,Visakhapatnam,2026-03-14,13:00,2h 7m,13414,1 Stop,Free Cancel,15kg,T1
+FL8965,Akasa Air,Gwalior,Srinagar,2026-03-14,11:15,2h 49m,4812,Non-stop,Partial Refund,15kg,T1
+FL6174,Air India,Surat,Nashik,2026-03-14,11:45,1h 3m,11812,Non-stop,Free Cancel,15kg,T1
+FL4495,Go First,Mysore,Mumbai,2026-03-14,01:00,1h 10m,4053,Non-stop,Partial Refund,15kg,T1
+FL2796,SpiceJet,Amritsar,Patna,2026-03-14,21:15,3h 10m,5952,Non-stop,Partial Refund,15kg,T2
+FL4489,Air India,Haridwar,Vadodara,2026-03-14,00:45,3h 19m,13014,Non-stop,Free Cancel,15kg,T1
+FL4040,Vistara,Haridwar,Vadodara,2026-03-14,22:00,1h 38m,6757,1 Stop,Free Cancel,15kg,T2
+FL3963,Vistara,Jaisalmer,Visakhapatnam,2026-03-14,02:45,2h 56m,5491,Non-stop,Partial Refund,15kg,T2
+FL5032,IndiGo,Ahmedabad,Haridwar,2026-03-14,09:15,3h 11m,7002,Non-stop,Free Cancel,15kg,T1
+FL4815,SpiceJet,Shimla,Raipur,2026-03-14,20:45,1h 0m,8584,Non-stop,Free Cancel,15kg,T3
+FL2807,Akasa Air,Port Blair,Chandigarh,2026-03-14,02:45,3h 41m,11602,Non-stop,Free Cancel,15kg,T1
+FL6105,Go First,Ludhiana,Pune,2026-03-14,21:30,3h 44m,8160,Non-stop,Free Cancel,15kg,T1
+FL4682,Air India,Dehradun,Vadodara,2026-03-14,21:30,3h 27m,4748,Non-stop,Partial Refund,15kg,T1
+FL6041,SpiceJet,Nagpur,Hampi,2026-03-14,00:15,1h 1m,5453,1 Stop,Free Cancel,15kg,T3
+FL9788,Go First,Indore,Visakhapatnam,2026-03-14,13:45,2h 10m,9741,Non-stop,Free Cancel,15kg,T2
+FL6023,Go First,Darjeeling,Kozhikode,2026-03-14,10:15,3h 44m,7336,Non-stop,Partial Refund,15kg,T1
+FL4417,Go First,Coimbatore,Udaipur,2026-03-14,20:15,1h 45m,5734,1 Stop,Partial Refund,15kg,T2
+FL2570,Akasa Air,Jaisalmer,Kozhikode,2026-03-15,23:45,1h 44m,9764,Non-stop,Free Cancel,15kg,T2
+FL6335,SpiceJet,Chennai,Jaipur,2026-03-15,11:45,3h 6m,15312,1 Stop,Free Cancel,15kg,T2
+FL4365,Air India,Jaipur,Shimla,2026-03-15,14:30,1h 17m,9520,Non-stop,Free Cancel,15kg,T2
+FL6293,Go First,Hampi,Manali,2026-03-15,18:30,3h 50m,15578,1 Stop,Partial Refund,15kg,T2
+FL7128,SpiceJet,Surat,Haridwar,2026-03-15,06:15,3h 2m,12212,Non-stop,Free Cancel,15kg,T1
+FL2098,Akasa Air,Indore,Visakhapatnam,2026-03-15,04:00,3h 57m,9158,1 Stop,Free Cancel,15kg,T1
+FL1401,Go First,Ludhiana,Indore,2026-03-15,20:30,1h 27m,15588,1 Stop,Partial Refund,15kg,T2
+FL5931,Go First,Patna,Darjeeling,2026-03-15,22:30,2h 1m,4197,1 Stop,Free Cancel,15kg,T1
+FL8513,Akasa Air,Chandigarh,Raipur,2026-03-15,12:45,1h 12m,4730,1 Stop,Free Cancel,15kg,T3
+FL6646,SpiceJet,Jodhpur,Haridwar,2026-03-15,03:45,3h 28m,5166,Non-stop,Free Cancel,15kg,T1
+FL4634,IndiGo,Vadodara,Port Blair,2026-03-15,00:00,1h 14m,14804,1 Stop,Partial Refund,15kg,T1
+FL6158,Akasa Air,Tirupati,Bangalore,2026-03-15,14:45,2h 32m,5551,Non-stop,Partial Refund,15kg,T1
+FL5552,Go First,Thiruvananthapuram,Nagpur,2026-03-15,11:00,1h 5m,9781,1 Stop,Free Cancel,15kg,T2
+FL9635,Go First,Hampi,Trichy,2026-03-15,13:15,1h 4m,14035,1 Stop,Partial Refund,15kg,T2
+FL2877,Vistara,Raipur,Bhopal,2026-03-15,21:30,1h 32m,6395,1 Stop,Partial Refund,15kg,T2
+FL8825,Go First,Jodhpur,Ranchi,2026-03-15,07:15,2h 5m,7008,Non-stop,Partial Refund,15kg,T2
+FL8133,Akasa Air,Gwalior,Darjeeling,2026-03-15,22:00,3h 17m,11518,1 Stop,Partial Refund,15kg,T2
+FL2982,Air India,Jaisalmer,Rishikesh,2026-03-15,05:00,2h 0m,11123,1 Stop,Free Cancel,15kg,T1
+FL8910,IndiGo,Manali,Mumbai,2026-03-15,21:15,1h 6m,7235,Non-stop,Free Cancel,15kg,T3
+FL5336,SpiceJet,Port Blair,Rishikesh,2026-03-15,10:15,3h 33m,9662,Non-stop,Partial Refund,15kg,T1
+FL1518,IndiGo,Pune,Ahmedabad,2026-03-15,15:00,3h 46m,15979,1 Stop,Free Cancel,15kg,T3
+FL5361,Vistara,Bhopal,Vijayawada,2026-03-15,04:15,1h 11m,6297,1 Stop,Partial Refund,15kg,T1
+FL2689,Air India,Tirupati,Ahmedabad,2026-03-15,22:45,1h 51m,14540,Non-stop,Partial Refund,15kg,T3
+FL1102,Go First,Chandigarh,Gangtok,2026-03-15,22:45,2h 37m,12075,1 Stop,Free Cancel,15kg,T1
+FL7073,Go First,Thiruvananthapuram,Kozhikode,2026-03-15,04:30,1h 26m,12906,Non-stop,Partial Refund,15kg,T1
+FL2592,Vistara,Port Blair,Haridwar,2026-03-15,03:00,3h 17m,9777,Non-stop,Partial Refund,15kg,T3
+FL6293,IndiGo,Vijayawada,Thiruvananthapuram,2026-03-15,01:15,2h 31m,11312,1 Stop,Partial Refund,15kg,T3
+FL3328,Akasa Air,Jodhpur,Goa,2026-03-15,04:00,1h 20m,14930,1 Stop,Free Cancel,15kg,T1
+FL3564,Akasa Air,Ranchi,Indore,2026-03-15,12:15,2h 40m,4296,1 Stop,Free Cancel,15kg,T2
+FL2992,SpiceJet,Indore,Ludhiana,2026-03-15,00:00,2h 31m,12358,Non-stop,Free Cancel,15kg,T1
+FL5821,Go First,Mysore,Indore,2026-03-15,03:30,3h 44m,15410,1 Stop,Partial Refund,15kg,T3
+FL9492,Go First,Lucknow,Madurai,2026-03-15,22:30,2h 56m,15199,Non-stop,Free Cancel,15kg,T1
+FL4706,SpiceJet,Udaipur,Thiruvananthapuram,2026-03-15,07:45,2h 30m,9949,Non-stop,Partial Refund,15kg,T2
+FL6885,SpiceJet,Madurai,Mumbai,2026-03-15,12:00,1h 37m,11844,Non-stop,Free Cancel,15kg,T3
+FL4545,IndiGo,Dehradun,Jaipur,2026-03-15,03:45,2h 56m,12755,1 Stop,Free Cancel,15kg,T2
+FL8327,IndiGo,Darjeeling,Kochi,2026-03-15,22:30,1h 52m,11351,Non-stop,Partial Refund,15kg,T2
+FL1088,Go First,Hampi,Ranchi,2026-03-15,13:30,2h 38m,8392,1 Stop,Free Cancel,15kg,T2
+FL5540,Go First,Jaipur,Thiruvananthapuram,2026-03-15,14:45,3h 56m,9185,1 Stop,Free Cancel,15kg,T3
+FL3748,Go First,Amritsar,Port Blair,2026-03-15,13:30,2h 49m,7095,1 Stop,Free Cancel,15kg,T1
+FL2970,Air India,Mangalore,Agra,2026-03-15,11:15,1h 4m,6367,1 Stop,Free Cancel,15kg,T2
+FL6709,IndiGo,Ranchi,Chennai,2026-03-15,02:00,1h 35m,11964,1 Stop,Free Cancel,15kg,T3
+FL3868,Air India,Dehradun,Indore,2026-03-15,15:15,3h 58m,6266,1 Stop,Partial Refund,15kg,T3
+FL1722,IndiGo,Bhubaneswar,Darjeeling,2026-03-15,15:45,2h 58m,7007,Non-stop,Free Cancel,15kg,T2
+FL1306,Vistara,Trichy,Mangalore,2026-03-15,13:15,1h 57m,8884,Non-stop,Free Cancel,15kg,T3
+FL6372,Vistara,Darjeeling,Agra,2026-03-15,13:00,2h 59m,8414,Non-stop,Free Cancel,15kg,T3
+FL5401,Air India,Jodhpur,Lucknow,2026-03-15,02:45,3h 32m,4085,1 Stop,Free Cancel,15kg,T2
+FL2439,Air India,Jodhpur,Ahmedabad,2026-03-15,06:30,1h 40m,11638,Non-stop,Partial Refund,15kg,T1
+FL9379,Vistara,Mangalore,Amritsar,2026-03-15,10:15,2h 31m,12733,Non-stop,Free Cancel,15kg,T2
+FL3515,Akasa Air,Ahmedabad,Mysore,2026-03-15,13:15,1h 38m,6448,1 Stop,Free Cancel,15kg,T3
+FL4802,Go First,Nagpur,Manali,2026-03-15,18:45,1h 40m,9227,Non-stop,Free Cancel,15kg,T1
+FL3563,Akasa Air,Rishikesh,Coimbatore,2026-03-16,22:15,1h 7m,4334,1 Stop,Partial Refund,15kg,T1
+FL9117,Go First,Surat,Madurai,2026-03-16,12:00,2h 45m,5785,Non-stop,Free Cancel,15kg,T3
+FL2994,IndiGo,Tirupati,Jodhpur,2026-03-16,11:15,2h 21m,3794,Non-stop,Free Cancel,15kg,T1
+FL8396,Air India,Jodhpur,Vadodara,2026-03-16,21:15,3h 39m,14654,Non-stop,Free Cancel,15kg,T2
+FL4587,IndiGo,Nagpur,Rishikesh,2026-03-16,02:00,3h 17m,12340,Non-stop,Partial Refund,15kg,T3
+FL4325,IndiGo,Vadodara,Bangalore,2026-03-16,08:00,2h 55m,14341,1 Stop,Partial Refund,15kg,T3
+FL6290,SpiceJet,Jaisalmer,Ranchi,2026-03-16,18:00,1h 24m,11582,Non-stop,Partial Refund,15kg,T1
+FL9707,Air India,Guwahati,Goa,2026-03-16,04:45,1h 34m,6113,Non-stop,Free Cancel,15kg,T3
+FL4913,SpiceJet,Gwalior,Dehradun,2026-03-16,18:30,1h 41m,4372,Non-stop,Free Cancel,15kg,T1
+FL8218,Vistara,Chandigarh,Pune,2026-03-16,05:15,3h 5m,5232,Non-stop,Partial Refund,15kg,T3
+FL2138,IndiGo,Bhopal,Madurai,2026-03-16,01:15,1h 59m,5704,1 Stop,Free Cancel,15kg,T3
+FL3138,Vistara,Pune,Bhubaneswar,2026-03-16,01:15,1h 31m,8577,Non-stop,Free Cancel,15kg,T2
+FL5603,Air India,Ranchi,Nagpur,2026-03-16,06:15,3h 16m,12816,1 Stop,Free Cancel,15kg,T3
+FL7707,Vistara,Goa,Mysore,2026-03-16,08:30,3h 6m,14647,Non-stop,Partial Refund,15kg,T3
+FL5911,Air India,Vijayawada,Bangalore,2026-03-16,23:45,3h 16m,12273,Non-stop,Partial Refund,15kg,T2
+FL5497,Vistara,Nagpur,Lucknow,2026-03-16,16:30,2h 29m,12499,Non-stop,Free Cancel,15kg,T2
+FL4437,Vistara,Delhi,Jaisalmer,2026-03-16,14:15,1h 46m,4221,1 Stop,Partial Refund,15kg,T1
+FL5159,Air India,Mysore,Agra,2026-03-16,00:00,1h 21m,7286,Non-stop,Partial Refund,15kg,T1
+FL5153,SpiceJet,Tirupati,Haridwar,2026-03-16,15:30,3h 54m,10595,Non-stop,Free Cancel,15kg,T3
+FL3197,Akasa Air,Chennai,Varanasi,2026-03-16,17:30,2h 16m,13110,Non-stop,Partial Refund,15kg,T1
+FL8224,Air India,Agra,Hyderabad,2026-03-16,17:30,2h 31m,8078,Non-stop,Partial Refund,15kg,T2
+FL4846,Akasa Air,Ranchi,Ahmedabad,2026-03-16,15:45,2h 11m,4515,1 Stop,Free Cancel,15kg,T1
+FL8855,Go First,Goa,Mysore,2026-03-16,08:45,1h 1m,7153,1 Stop,Free Cancel,15kg,T1
+FL1376,Air India,Indore,Shimla,2026-03-16,09:30,2h 23m,10216,1 Stop,Free Cancel,15kg,T1
+FL6792,SpiceJet,Ranchi,Ludhiana,2026-03-16,01:45,2h 2m,13490,1 Stop,Free Cancel,15kg,T1
+FL7051,Go First,Hampi,Raipur,2026-03-16,08:00,2h 46m,5186,1 Stop,Partial Refund,15kg,T2
+FL6401,IndiGo,Agra,Delhi,2026-03-16,18:30,2h 6m,4000,1 Stop,Free Cancel,15kg,T3
+FL6745,Akasa Air,Aurangabad,Darjeeling,2026-03-16,13:30,2h 51m,13774,Non-stop,Free Cancel,15kg,T2
+FL8558,SpiceJet,Hyderabad,Port Blair,2026-03-16,03:45,1h 46m,12938,1 Stop,Free Cancel,15kg,T3
+FL6923,IndiGo,Haridwar,Lucknow,2026-03-16,08:00,3h 55m,8215,1 Stop,Partial Refund,15kg,T3
+FL3457,Vistara,Kochi,Visakhapatnam,2026-03-16,17:30,1h 55m,11597,Non-stop,Partial Refund,15kg,T3
+FL7971,SpiceJet,Chennai,Pune,2026-03-16,06:15,2h 4m,11475,Non-stop,Partial Refund,15kg,T1
+FL7440,Air India,Gwalior,Ranchi,2026-03-16,21:45,1h 39m,9563,1 Stop,Partial Refund,15kg,T3
+FL5671,IndiGo,Thiruvananthapuram,Aurangabad,2026-03-16,17:45,1h 10m,11411,Non-stop,Free Cancel,15kg,T2
+FL9627,Vistara,Guwahati,Kolkata,2026-03-16,17:15,1h 21m,7007,Non-stop,Free Cancel,15kg,T2
+FL1022,Vistara,Madurai,Ahmedabad,2026-03-16,15:30,2h 53m,8357,1 Stop,Free Cancel,15kg,T2
+FL6013,Air India,Ranchi,Indore,2026-03-16,13:30,2h 12m,14281,1 Stop,Partial Refund,15kg,T3
+FL2217,SpiceJet,Nashik,Tirupati,2026-03-16,12:45,2h 58m,3944,Non-stop,Free Cancel,15kg,T2
+FL2144,Go First,Rishikesh,Visakhapatnam,2026-03-16,20:30,2h 51m,13495,Non-stop,Free Cancel,15kg,T1
+FL9003,SpiceJet,Agra,Chandigarh,2026-03-16,07:30,1h 54m,7166,1 Stop,Free Cancel,15kg,T3
+FL3905,Vistara,Jaipur,Aurangabad,2026-03-16,13:45,1h 9m,13323,1 Stop,Free Cancel,15kg,T1
+FL5064,Air India,Patna,Kochi,2026-03-16,18:00,2h 13m,5664,1 Stop,Free Cancel,15kg,T2
+FL5645,Go First,Nashik,Jodhpur,2026-03-16,14:15,2h 49m,8948,1 Stop,Partial Refund,15kg,T2
+FL1262,Air India,Jaipur,Tirupati,2026-03-16,09:30,2h 48m,5217,1 Stop,Partial Refund,15kg,T3
+FL4734,Air India,Rishikesh,Bangalore,2026-03-16,00:30,2h 59m,4587,1 Stop,Partial Refund,15kg,T3
+FL7664,Akasa Air,Ranchi,Udaipur,2026-03-16,05:15,1h 55m,14472,Non-stop,Partial Refund,15kg,T3
+FL1221,Akasa Air,Delhi,Patna,2026-03-16,12:45,2h 41m,14037,Non-stop,Free Cancel,15kg,T1
+FL9436,Go First,Jodhpur,Gangtok,2026-03-16,00:15,2h 31m,4455,1 Stop,Free Cancel,15kg,T2
+FL1948,IndiGo,Port Blair,Gwalior,2026-03-16,14:30,3h 6m,13426,Non-stop,Free Cancel,15kg,T1
+FL4801,Go First,Hyderabad,Goa,2026-03-16,20:00,3h 39m,3209,1 Stop,Free Cancel,15kg,T1
+FL3625,IndiGo,Pune,Srinagar,2026-03-17,04:45,2h 55m,11961,1 Stop,Free Cancel,15kg,T3
+FL3817,Air India,Agra,Ranchi,2026-03-17,00:00,1h 54m,14337,1 Stop,Partial Refund,15kg,T2
+FL2809,Go First,Lucknow,Gwalior,2026-03-17,00:00,1h 16m,9452,1 Stop,Free Cancel,15kg,T3
+FL8664,Vistara,Kolkata,Vijayawada,2026-03-17,09:15,2h 16m,13261,Non-stop,Partial Refund,15kg,T1
+FL9972,IndiGo,Raipur,Bhopal,2026-03-17,13:30,2h 37m,5196,1 Stop,Partial Refund,15kg,T2
+FL5688,SpiceJet,Gwalior,Visakhapatnam,2026-03-17,05:45,1h 58m,6212,1 Stop,Free Cancel,15kg,T3
+FL7717,Go First,Bhubaneswar,Jaisalmer,2026-03-17,04:30,3h 19m,9977,Non-stop,Partial Refund,15kg,T1
+FL6405,Akasa Air,Bhubaneswar,Kolkata,2026-03-17,09:45,3h 56m,4802,1 Stop,Free Cancel,15kg,T1
+FL1561,IndiGo,Hampi,Bhopal,2026-03-17,22:00,1h 34m,5695,Non-stop,Partial Refund,15kg,T1
+FL1181,SpiceJet,Haridwar,Vijayawada,2026-03-17,14:00,3h 28m,4033,1 Stop,Partial Refund,15kg,T2
+FL7580,Air India,Chandigarh,Surat,2026-03-17,01:15,1h 10m,8698,1 Stop,Partial Refund,15kg,T3
+FL7505,Vistara,Haridwar,Trichy,2026-03-17,08:15,2h 24m,8540,Non-stop,Partial Refund,15kg,T2
+FL5794,IndiGo,Goa,Rishikesh,2026-03-17,02:00,1h 7m,4103,1 Stop,Free Cancel,15kg,T1
+FL4155,Akasa Air,Ahmedabad,Bangalore,2026-03-17,06:15,2h 1m,7641,Non-stop,Free Cancel,15kg,T3
+FL2664,Vistara,Aurangabad,Manali,2026-03-17,02:00,2h 46m,5304,Non-stop,Partial Refund,15kg,T1
+FL6560,SpiceJet,Port Blair,Coimbatore,2026-03-17,06:00,3h 14m,8890,Non-stop,Free Cancel,15kg,T3
+FL3879,Vistara,Thiruvananthapuram,Kochi,2026-03-17,03:15,1h 48m,8751,1 Stop,Free Cancel,15kg,T1
+FL1256,SpiceJet,Bangalore,Shimla,2026-03-17,10:45,1h 45m,4806,1 Stop,Partial Refund,15kg,T3
+FL5274,Akasa Air,Amritsar,Bangalore,2026-03-17,02:45,2h 30m,3131,Non-stop,Free Cancel,15kg,T3
+FL9520,Air India,Nashik,Hyderabad,2026-03-17,09:30,2h 4m,12869,Non-stop,Partial Refund,15kg,T2
+FL8444,SpiceJet,Bhubaneswar,Tirupati,2026-03-17,06:15,1h 24m,7199,Non-stop,Free Cancel,15kg,T2
+FL5027,SpiceJet,Mumbai,Gangtok,2026-03-17,17:45,3h 23m,6890,Non-stop,Free Cancel,15kg,T1
+FL1363,IndiGo,Raipur,Gwalior,2026-03-17,19:45,3h 3m,8651,1 Stop,Free Cancel,15kg,T1
+FL6194,IndiGo,Darjeeling,Amritsar,2026-03-17,00:45,3h 10m,7823,Non-stop,Free Cancel,15kg,T1
+FL1719,Vistara,Kochi,Nagpur,2026-03-17,05:30,3h 22m,5065,1 Stop,Free Cancel,15kg,T1
+FL1540,Akasa Air,Thiruvananthapuram,Rishikesh,2026-03-17,03:30,1h 13m,3742,Non-stop,Free Cancel,15kg,T2
+FL4646,IndiGo,Hampi,Pune,2026-03-17,03:15,2h 27m,11734,1 Stop,Partial Refund,15kg,T2
+FL6532,Go First,Thiruvananthapuram,Indore,2026-03-17,08:00,2h 32m,8912,1 Stop,Free Cancel,15kg,T1
+FL4010,SpiceJet,Trichy,Port Blair,2026-03-17,11:30,2h 43m,11084,1 Stop,Free Cancel,15kg,T2
+FL5844,Go First,Bhubaneswar,Jodhpur,2026-03-17,12:15,2h 45m,6345,1 Stop,Partial Refund,15kg,T1
+FL2489,Vistara,Agra,Ahmedabad,2026-03-17,04:30,3h 50m,13614,1 Stop,Partial Refund,15kg,T3
+FL7333,Go First,Surat,Gangtok,2026-03-17,19:15,2h 14m,8720,Non-stop,Free Cancel,15kg,T2
+FL9597,Air India,Gangtok,Aurangabad,2026-03-17,18:30,3h 4m,3768,1 Stop,Partial Refund,15kg,T2
+FL9976,IndiGo,Jaisalmer,Aurangabad,2026-03-17,14:45,3h 2m,11401,Non-stop,Partial Refund,15kg,T3
+FL6705,IndiGo,Srinagar,Ahmedabad,2026-03-17,06:45,3h 19m,11301,Non-stop,Partial Refund,15kg,T3
+FL5262,Air India,Mysore,Visakhapatnam,2026-03-17,05:45,2h 53m,7776,Non-stop,Partial Refund,15kg,T2
+FL4123,Akasa Air,Ranchi,Vadodara,2026-03-17,03:30,3h 21m,3166,1 Stop,Partial Refund,15kg,T1
+FL4664,Air India,Hyderabad,Ranchi,2026-03-17,14:15,1h 24m,3332,Non-stop,Partial Refund,15kg,T2
+FL8268,IndiGo,Madurai,Gangtok,2026-03-17,16:45,1h 59m,13469,Non-stop,Partial Refund,15kg,T1
+FL9890,IndiGo,Goa,Chandigarh,2026-03-17,16:30,1h 49m,9988,1 Stop,Free Cancel,15kg,T2
+FL8548,Akasa Air,Kolkata,Indore,2026-03-17,16:45,1h 36m,10381,Non-stop,Free Cancel,15kg,T1
+FL6371,Akasa Air,Surat,Mysore,2026-03-17,07:45,1h 22m,14715,Non-stop,Free Cancel,15kg,T1
+FL4012,SpiceJet,Patna,Srinagar,2026-03-17,05:15,3h 11m,11823,Non-stop,Partial Refund,15kg,T1
+FL8727,Air India,Kozhikode,Trichy,2026-03-17,05:30,2h 30m,3889,1 Stop,Free Cancel,15kg,T2
+FL1607,Air India,Dehradun,Goa,2026-03-17,21:15,3h 32m,9346,1 Stop,Free Cancel,15kg,T1
+FL8631,Go First,Bhubaneswar,Varanasi,2026-03-17,13:00,2h 40m,9638,Non-stop,Free Cancel,15kg,T1
+FL7761,Go First,Dehradun,Varanasi,2026-03-17,13:00,2h 23m,6773,Non-stop,Partial Refund,15kg,T1
+FL6547,Go First,Udaipur,Kochi,2026-03-17,03:00,2h 8m,14781,1 Stop,Free Cancel,15kg,T3
+FL8005,Akasa Air,Agra,Port Blair,2026-03-17,10:15,1h 37m,7893,1 Stop,Partial Refund,15kg,T2
+FL1240,SpiceJet,Gangtok,Pune,2026-03-17,16:15,3h 28m,9996,Non-stop,Partial Refund,15kg,T1
+FL1174,Vistara,Gangtok,Bhubaneswar,2026-03-18,09:45,2h 30m,14480,Non-stop,Free Cancel,15kg,T1
+FL4908,Air India,Delhi,Bhubaneswar,2026-03-18,00:30,1h 18m,9714,Non-stop,Free Cancel,15kg,T1
+FL1313,Go First,Madurai,Mumbai,2026-03-18,08:45,2h 54m,13196,1 Stop,Free Cancel,15kg,T2
+FL6273,Vistara,Visakhapatnam,Dehradun,2026-03-18,18:00,3h 48m,12764,Non-stop,Free Cancel,15kg,T1
+FL6704,SpiceJet,Ranchi,Manali,2026-03-18,10:45,1h 41m,4355,1 Stop,Free Cancel,15kg,T3
+FL2255,IndiGo,Coimbatore,Darjeeling,2026-03-18,18:15,1h 14m,12606,Non-stop,Partial Refund,15kg,T2
+FL5141,IndiGo,Chennai,Mumbai,2026-03-18,02:30,1h 42m,8175,1 Stop,Free Cancel,15kg,T3
+FL5881,Vistara,Gwalior,Vadodara,2026-03-18,06:00,1h 27m,12281,1 Stop,Free Cancel,15kg,T1
+FL5585,Vistara,Jaisalmer,Hampi,2026-03-18,22:15,3h 6m,11842,1 Stop,Partial Refund,15kg,T1
+FL4783,Air India,Udaipur,Manali,2026-03-18,23:45,3h 45m,10844,Non-stop,Partial Refund,15kg,T1
+FL8375,SpiceJet,Ludhiana,Surat,2026-03-18,03:30,2h 19m,7427,1 Stop,Partial Refund,15kg,T1
+FL1274,Go First,Mysore,Guwahati,2026-03-18,03:15,2h 35m,8684,Non-stop,Partial Refund,15kg,T3
+FL5240,SpiceJet,Vijayawada,Ludhiana,2026-03-18,01:15,1h 4m,9116,Non-stop,Partial Refund,15kg,T2
+FL7894,Akasa Air,Gwalior,Mysore,2026-03-18,05:15,3h 29m,10548,Non-stop,Free Cancel,15kg,T2
+FL1081,Air India,Manali,Vadodara,2026-03-18,00:15,1h 26m,11813,1 Stop,Partial Refund,15kg,T3
+FL1600,Akasa Air,Rishikesh,Ludhiana,2026-03-18,04:00,2h 38m,12483,1 Stop,Partial Refund,15kg,T1
+FL1386,Vistara,Gwalior,Kolkata,2026-03-18,11:00,2h 14m,8171,1 Stop,Free Cancel,15kg,T3
+FL6145,SpiceJet,Haridwar,Jodhpur,2026-03-18,12:30,1h 31m,8008,1 Stop,Partial Refund,15kg,T1
+FL2862,IndiGo,Coimbatore,Ranchi,2026-03-18,04:30,2h 5m,11219,1 Stop,Partial Refund,15kg,T2
+FL3051,Air India,Port Blair,Patna,2026-03-18,14:45,3h 58m,12645,1 Stop,Free Cancel,15kg,T1
+FL9940,IndiGo,Trichy,Bangalore,2026-03-18,11:45,1h 51m,7746,Non-stop,Free Cancel,15kg,T2
+FL8619,Akasa Air,Aurangabad,Raipur,2026-03-18,09:30,1h 17m,14608,1 Stop,Partial Refund,15kg,T3
+FL6759,SpiceJet,Haridwar,Tirupati,2026-03-18,21:30,2h 38m,4544,Non-stop,Partial Refund,15kg,T1
+FL1933,Air India,Jodhpur,Goa,2026-03-18,02:30,3h 19m,8897,1 Stop,Partial Refund,15kg,T3
+FL2025,Air India,Jodhpur,Kozhikode,2026-03-18,04:45,3h 50m,6520,Non-stop,Free Cancel,15kg,T2
+FL3653,IndiGo,Bhopal,Ranchi,2026-03-18,05:15,3h 16m,4378,1 Stop,Free Cancel,15kg,T1
+FL6185,IndiGo,Ahmedabad,Coimbatore,2026-03-18,14:15,2h 48m,9234,Non-stop,Free Cancel,15kg,T2
+FL8988,SpiceJet,Patna,Jaipur,2026-03-18,23:00,3h 7m,10624,Non-stop,Partial Refund,15kg,T1
+FL1640,Vistara,Bhubaneswar,Mangalore,2026-03-18,19:30,1h 49m,9660,1 Stop,Free Cancel,15kg,T3
+FL5537,Akasa Air,Trichy,Vadodara,2026-03-18,21:00,3h 33m,12873,1 Stop,Free Cancel,15kg,T2
+FL1366,SpiceJet,Guwahati,Kochi,2026-03-18,23:00,3h 41m,9363,Non-stop,Partial Refund,15kg,T1
+FL9797,IndiGo,Aurangabad,Raipur,2026-03-18,12:15,3h 39m,13709,1 Stop,Partial Refund,15kg,T1
+FL7960,Air India,Srinagar,Manali,2026-03-18,03:45,3h 40m,13193,Non-stop,Free Cancel,15kg,T1
+FL7421,SpiceJet,Varanasi,Ranchi,2026-03-18,07:00,2h 38m,6998,Non-stop,Partial Refund,15kg,T1
+FL6446,Air India,Jaipur,Visakhapatnam,2026-03-18,18:15,1h 27m,4803,1 Stop,Partial Refund,15kg,T2
+FL8123,IndiGo,Dehradun,Trichy,2026-03-18,23:15,2h 7m,6211,Non-stop,Partial Refund,15kg,T3
+FL5627,IndiGo,Varanasi,Kochi,2026-03-18,10:00,2h 20m,13736,1 Stop,Partial Refund,15kg,T3
+FL6904,Akasa Air,Bhubaneswar,Mangalore,2026-03-18,20:45,3h 53m,11537,1 Stop,Free Cancel,15kg,T1
+FL4000,Vistara,Tirupati,Mangalore,2026-03-18,17:15,1h 57m,5105,Non-stop,Free Cancel,15kg,T1
+FL9340,SpiceJet,Chandigarh,Gwalior,2026-03-18,19:00,1h 28m,3872,1 Stop,Free Cancel,15kg,T3
+FL1673,Akasa Air,Trichy,Surat,2026-03-18,01:45,1h 11m,9067,1 Stop,Free Cancel,15kg,T1
+FL1649,Go First,Ranchi,Indore,2026-03-18,09:00,3h 38m,14451,Non-stop,Free Cancel,15kg,T2
+FL6653,Vistara,Manali,Guwahati,2026-03-18,19:15,3h 58m,4365,Non-stop,Partial Refund,15kg,T1
+FL9258,Akasa Air,Guwahati,Bhopal,2026-03-18,02:15,1h 16m,6367,Non-stop,Free Cancel,15kg,T2
+FL8222,Go First,Ranchi,Udaipur,2026-03-18,05:15,1h 56m,14965,Non-stop,Free Cancel,15kg,T1
+FL2828,Air India,Ranchi,Ahmedabad,2026-03-18,23:30,2h 24m,7276,1 Stop,Partial Refund,15kg,T1
+FL2975,Vistara,Jodhpur,Indore,2026-03-18,04:15,2h 32m,4655,1 Stop,Free Cancel,15kg,T1
+FL1630,Akasa Air,Shimla,Gwalior,2026-03-18,11:00,3h 54m,3749,1 Stop,Partial Refund,15kg,T3
+FL8320,Go First,Jaisalmer,Udaipur,2026-03-18,15:30,1h 31m,4208,Non-stop,Partial Refund,15kg,T3
+FL3877,Akasa Air,Surat,Thiruvananthapuram,2026-03-18,06:45,1h 48m,6972,1 Stop,Free Cancel,15kg,T2
+FL6214,SpiceJet,Jaisalmer,Hampi,2026-03-19,02:30,1h 16m,3963,Non-stop,Free Cancel,15kg,T3
+FL4513,Akasa Air,Tirupati,Port Blair,2026-03-19,13:30,2h 34m,14048,1 Stop,Free Cancel,15kg,T3
+FL3934,Vistara,Surat,Hyderabad,2026-03-19,06:00,3h 48m,10197,Non-stop,Partial Refund,15kg,T3
+FL6086,IndiGo,Agra,Kolkata,2026-03-19,00:30,4h 0m,14292,Non-stop,Free Cancel,15kg,T3
+FL8978,Air India,Jaisalmer,Vijayawada,2026-03-19,17:00,2h 54m,13598,1 Stop,Free Cancel,15kg,T2
+FL9930,Akasa Air,Visakhapatnam,Lucknow,2026-03-19,19:15,1h 27m,14667,Non-stop,Partial Refund,15kg,T1
+FL3100,SpiceJet,Jaipur,Jodhpur,2026-03-19,03:00,2h 10m,7456,1 Stop,Free Cancel,15kg,T1
+FL3115,SpiceJet,Mumbai,Vadodara,2026-03-19,19:00,2h 19m,4794,Non-stop,Free Cancel,15kg,T2
+FL7772,Vistara,Srinagar,Hyderabad,2026-03-19,08:30,2h 45m,4495,1 Stop,Free Cancel,15kg,T3
+FL7290,Air India,Surat,Hyderabad,2026-03-19,23:30,3h 12m,14333,Non-stop,Free Cancel,15kg,T1
+FL1723,Akasa Air,Vadodara,Goa,2026-03-19,08:15,3h 38m,7737,1 Stop,Free Cancel,15kg,T1
+FL2517,SpiceJet,Varanasi,Srinagar,2026-03-19,16:30,3h 35m,10760,Non-stop,Partial Refund,15kg,T1
+FL7763,Go First,Chennai,Haridwar,2026-03-19,02:45,2h 34m,10673,1 Stop,Partial Refund,15kg,T1
+FL3266,IndiGo,Varanasi,Mysore,2026-03-19,07:30,2h 46m,8680,1 Stop,Free Cancel,15kg,T3
+FL8351,Go First,Surat,Gangtok,2026-03-19,03:45,1h 12m,8498,Non-stop,Partial Refund,15kg,T2
+FL7564,Akasa Air,Dehradun,Guwahati,2026-03-19,06:45,3h 7m,9531,1 Stop,Free Cancel,15kg,T3
+FL2322,Air India,Madurai,Delhi,2026-03-19,11:15,2h 52m,14192,1 Stop,Partial Refund,15kg,T3
+FL3940,Akasa Air,Haridwar,Manali,2026-03-19,12:15,3h 25m,10959,Non-stop,Free Cancel,15kg,T2
+FL4226,IndiGo,Udaipur,Hyderabad,2026-03-19,18:30,3h 13m,14197,1 Stop,Partial Refund,15kg,T3
+FL3510,Akasa Air,Srinagar,Jodhpur,2026-03-19,10:30,1h 28m,5998,1 Stop,Partial Refund,15kg,T2
+FL1851,Go First,Ahmedabad,Rishikesh,2026-03-19,09:45,1h 28m,7093,Non-stop,Free Cancel,15kg,T2
+FL8744,Vistara,Gwalior,Vadodara,2026-03-19,13:30,2h 50m,6443,Non-stop,Partial Refund,15kg,T3
+FL5862,Akasa Air,Manali,Bangalore,2026-03-19,10:45,1h 7m,7457,Non-stop,Partial Refund,15kg,T1
+FL7384,Go First,Aurangabad,Nashik,2026-03-19,17:15,2h 7m,10812,1 Stop,Free Cancel,15kg,T2
+FL3572,Akasa Air,Goa,Ahmedabad,2026-03-19,15:45,3h 7m,4365,1 Stop,Free Cancel,15kg,T3
+FL7930,IndiGo,Ahmedabad,Ranchi,2026-03-19,19:45,1h 22m,13472,1 Stop,Partial Refund,15kg,T1
+FL1129,Air India,Aurangabad,Trichy,2026-03-19,04:15,1h 53m,3476,1 Stop,Partial Refund,15kg,T3
+FL9883,IndiGo,Vijayawada,Surat,2026-03-19,23:45,1h 2m,5296,Non-stop,Free Cancel,15kg,T3
+FL3732,Akasa Air,Port Blair,Kochi,2026-03-19,02:30,2h 22m,3090,1 Stop,Free Cancel,15kg,T1
+FL7142,Vistara,Darjeeling,Chandigarh,2026-03-19,20:00,1h 55m,10749,Non-stop,Partial Refund,15kg,T2
+FL8783,Go First,Amritsar,Jodhpur,2026-03-19,10:00,1h 15m,3449,Non-stop,Free Cancel,15kg,T2
+FL5115,Go First,Ranchi,Srinagar,2026-03-19,05:15,2h 34m,14211,Non-stop,Partial Refund,15kg,T1
+FL1365,SpiceJet,Aurangabad,Port Blair,2026-03-19,08:30,2h 45m,9084,1 Stop,Partial Refund,15kg,T2
+FL5753,Vistara,Coimbatore,Agra,2026-03-19,10:30,1h 45m,3888,1 Stop,Partial Refund,15kg,T3
+FL6548,Akasa Air,Bhubaneswar,Delhi,2026-03-19,16:00,3h 47m,11762,Non-stop,Partial Refund,15kg,T3
+FL8228,Go First,Haridwar,Amritsar,2026-03-19,00:30,1h 1m,4798,Non-stop,Free Cancel,15kg,T3
+FL5450,IndiGo,Nagpur,Surat,2026-03-19,02:15,2h 0m,6326,1 Stop,Partial Refund,15kg,T3
+FL2614,Akasa Air,Varanasi,Indore,2026-03-19,04:15,2h 47m,12425,Non-stop,Free Cancel,15kg,T1
+FL1496,IndiGo,Jaisalmer,Guwahati,2026-03-19,05:00,2h 54m,6291,Non-stop,Free Cancel,15kg,T1
+FL1815,Air India,Nagpur,Thiruvananthapuram,2026-03-19,05:45,3h 56m,3991,1 Stop,Free Cancel,15kg,T3
+FL4148,SpiceJet,Rishikesh,Vijayawada,2026-03-19,13:30,2h 40m,3037,1 Stop,Partial Refund,15kg,T2
+FL9160,Air India,Ludhiana,Tirupati,2026-03-19,23:00,2h 3m,6260,Non-stop,Partial Refund,15kg,T2
+FL2446,Akasa Air,Coimbatore,Pune,2026-03-19,14:15,2h 7m,4275,Non-stop,Partial Refund,15kg,T1
+FL6436,SpiceJet,Nashik,Aurangabad,2026-03-19,07:30,1h 11m,12808,1 Stop,Free Cancel,15kg,T1
+FL9183,SpiceJet,Delhi,Hampi,2026-03-19,03:15,2h 3m,10180,1 Stop,Partial Refund,15kg,T2
+FL7079,Go First,Kolkata,Visakhapatnam,2026-03-19,07:30,3h 21m,12481,1 Stop,Free Cancel,15kg,T1
+FL3547,Go First,Tirupati,Kolkata,2026-03-19,23:00,2h 41m,12565,1 Stop,Partial Refund,15kg,T1
+FL3581,Vistara,Indore,Jodhpur,2026-03-19,02:45,1h 4m,8231,Non-stop,Free Cancel,15kg,T1
+FL3874,Go First,Ahmedabad,Bangalore,2026-03-19,17:15,1h 50m,14861,1 Stop,Free Cancel,15kg,T3
+FL9407,SpiceJet,Aurangabad,Delhi,2026-03-19,07:15,1h 25m,8921,Non-stop,Partial Refund,15kg,T1
+FL5952,Akasa Air,Bhopal,Shimla,2026-03-20,15:15,3h 32m,3308,1 Stop,Partial Refund,15kg,T3
+FL2617,IndiGo,Lucknow,Varanasi,2026-03-20,00:15,2h 58m,9854,Non-stop,Partial Refund,15kg,T2
+FL3040,SpiceJet,Manali,Patna,2026-03-20,22:45,3h 53m,3854,1 Stop,Partial Refund,15kg,T2
+FL7605,IndiGo,Kolkata,Raipur,2026-03-20,13:15,2h 57m,4225,1 Stop,Partial Refund,15kg,T3
+FL3100,Vistara,Vijayawada,Mumbai,2026-03-20,18:30,1h 41m,9251,Non-stop,Free Cancel,15kg,T2
+FL4564,Vistara,Indore,Trichy,2026-03-20,05:00,2h 30m,7220,1 Stop,Free Cancel,15kg,T3
+FL9278,Air India,Gwalior,Ludhiana,2026-03-20,18:15,3h 20m,4736,Non-stop,Partial Refund,15kg,T3
+FL9831,Go First,Pune,Raipur,2026-03-20,22:00,2h 9m,4236,1 Stop,Partial Refund,15kg,T3
+FL9304,Air India,Amritsar,Chennai,2026-03-20,07:15,3h 8m,5333,1 Stop,Partial Refund,15kg,T1
+FL5374,SpiceJet,Chennai,Coimbatore,2026-03-20,02:30,3h 58m,6465,Non-stop,Partial Refund,15kg,T3
+FL4638,Air India,Ranchi,Vijayawada,2026-03-20,10:30,3h 23m,14755,1 Stop,Free Cancel,15kg,T1
+FL3734,Vistara,Varanasi,Darjeeling,2026-03-20,07:15,2h 47m,14632,1 Stop,Free Cancel,15kg,T1
+FL8564,Vistara,Vadodara,Kolkata,2026-03-20,04:45,3h 40m,10764,1 Stop,Partial Refund,15kg,T2
+FL3634,Air India,Surat,Indore,2026-03-20,19:00,2h 38m,10445,1 Stop,Partial Refund,15kg,T2
+FL1650,Air India,Rishikesh,Port Blair,2026-03-20,18:45,1h 25m,6632,1 Stop,Partial Refund,15kg,T3
+FL5906,SpiceJet,Bangalore,Rishikesh,2026-03-20,14:00,1h 31m,12145,1 Stop,Partial Refund,15kg,T1
+FL8126,Vistara,Surat,Srinagar,2026-03-20,14:30,1h 2m,9066,1 Stop,Partial Refund,15kg,T3
+FL8325,Akasa Air,Srinagar,Bhubaneswar,2026-03-20,15:45,1h 5m,5567,1 Stop,Partial Refund,15kg,T2
+FL9866,SpiceJet,Haridwar,Bhopal,2026-03-20,09:30,3h 41m,5346,1 Stop,Free Cancel,15kg,T2
+FL9154,Go First,Bhopal,Haridwar,2026-03-20,17:30,1h 42m,3761,Non-stop,Partial Refund,15kg,T2
+FL6602,SpiceJet,Darjeeling,Vadodara,2026-03-20,05:15,1h 12m,10291,1 Stop,Free Cancel,15kg,T2
+FL4385,IndiGo,Jaipur,Shimla,2026-03-20,12:45,2h 8m,6918,Non-stop,Partial Refund,15kg,T3
+FL8101,SpiceJet,Patna,Jodhpur,2026-03-20,03:00,1h 4m,12868,Non-stop,Partial Refund,15kg,T3
+FL9220,IndiGo,Haridwar,Darjeeling,2026-03-20,19:45,3h 23m,12824,1 Stop,Partial Refund,15kg,T3
+FL7900,IndiGo,Bangalore,Vijayawada,2026-03-20,10:45,2h 31m,4013,1 Stop,Partial Refund,15kg,T1
+FL1102,SpiceJet,Indore,Bangalore,2026-03-20,23:00,1h 25m,12019,1 Stop,Free Cancel,15kg,T2
+FL1792,Vistara,Jodhpur,Patna,2026-03-20,18:15,3h 16m,5235,Non-stop,Partial Refund,15kg,T2
+FL5441,Air India,Madurai,Haridwar,2026-03-20,17:00,2h 9m,8571,Non-stop,Partial Refund,15kg,T3
+FL2236,Go First,Vijayawada,Delhi,2026-03-20,11:00,2h 32m,5400,1 Stop,Partial Refund,15kg,T1
+FL1163,IndiGo,Mysore,Dehradun,2026-03-20,15:00,3h 22m,9551,1 Stop,Free Cancel,15kg,T3
+FL7020,Vistara,Shimla,Raipur,2026-03-20,08:15,1h 48m,12189,Non-stop,Partial Refund,15kg,T3
+FL5389,Air India,Patna,Kochi,2026-03-20,09:00,3h 34m,8194,1 Stop,Free Cancel,15kg,T2
+FL5823,Vistara,Kozhikode,Gangtok,2026-03-20,06:15,3h 4m,8003,Non-stop,Partial Refund,15kg,T2
+FL9493,Go First,Coimbatore,Trichy,2026-03-20,06:15,3h 37m,12043,Non-stop,Partial Refund,15kg,T1
+FL3899,Air India,Vadodara,Nagpur,2026-03-20,12:45,3h 21m,12646,Non-stop,Partial Refund,15kg,T1
+FL4032,SpiceJet,Nashik,Mangalore,2026-03-20,08:15,1h 45m,11909,1 Stop,Partial Refund,15kg,T3
+FL3371,IndiGo,Trichy,Bhubaneswar,2026-03-20,20:00,3h 12m,11846,1 Stop,Partial Refund,15kg,T3
+FL1812,IndiGo,Aurangabad,Haridwar,2026-03-20,18:30,1h 27m,8240,Non-stop,Partial Refund,15kg,T3
+FL7176,IndiGo,Aurangabad,Ranchi,2026-03-20,17:30,3h 47m,4434,Non-stop,Partial Refund,15kg,T1
+FL6163,Vistara,Hampi,Pune,2026-03-20,09:00,1h 43m,14497,Non-stop,Partial Refund,15kg,T2
+FL2726,Akasa Air,Hampi,Vadodara,2026-03-20,00:30,1h 6m,5084,Non-stop,Free Cancel,15kg,T1
+FL8932,SpiceJet,Gwalior,Ranchi,2026-03-20,20:45,3h 30m,14923,Non-stop,Partial Refund,15kg,T2
+FL8045,Air India,Jodhpur,Agra,2026-03-20,06:15,3h 38m,14725,1 Stop,Partial Refund,15kg,T2
+FL4962,Air India,Mangalore,Ranchi,2026-03-20,18:15,1h 15m,14177,1 Stop,Partial Refund,15kg,T1
+FL3860,SpiceJet,Jodhpur,Varanasi,2026-03-20,00:45,2h 18m,5677,1 Stop,Partial Refund,15kg,T3
+FL2901,Air India,Agra,Dehradun,2026-03-20,11:00,2h 14m,13823,Non-stop,Free Cancel,15kg,T1
+FL6212,Air India,Manali,Madurai,2026-03-20,19:00,3h 45m,5448,Non-stop,Free Cancel,15kg,T3
+FL9397,Air India,Kozhikode,Delhi,2026-03-20,10:00,3h 47m,3849,1 Stop,Partial Refund,15kg,T1
+FL9888,Akasa Air,Port Blair,Trichy,2026-03-20,12:00,3h 19m,12389,1 Stop,Partial Refund,15kg,T2
+FL9004,IndiGo,Aurangabad,Nashik,2026-03-20,15:15,2h 22m,3203,Non-stop,Free Cancel,15kg,T2
+FL5411,Go First,Bangalore,Shimla,2026-03-21,14:30,3h 34m,8406,Non-stop,Free Cancel,15kg,T3
+FL9266,Vistara,Tirupati,Coimbatore,2026-03-21,13:15,2h 34m,8745,1 Stop,Free Cancel,15kg,T2
+FL5203,SpiceJet,Kozhikode,Gwalior,2026-03-21,22:15,1h 49m,4764,1 Stop,Partial Refund,15kg,T2
+FL2524,SpiceJet,Indore,Kozhikode,2026-03-21,17:30,3h 41m,12175,Non-stop,Partial Refund,15kg,T1
+FL7208,Vistara,Guwahati,Thiruvananthapuram,2026-03-21,05:15,2h 52m,13142,1 Stop,Free Cancel,15kg,T1
+FL8962,Go First,Madurai,Rishikesh,2026-03-21,06:00,2h 29m,12730,Non-stop,Partial Refund,15kg,T3
+FL9350,Akasa Air,Srinagar,Delhi,2026-03-21,12:00,3h 38m,8977,Non-stop,Free Cancel,15kg,T2
+FL8289,Akasa Air,Chennai,Tirupati,2026-03-21,21:45,3h 29m,13559,Non-stop,Free Cancel,15kg,T2
+FL1981,Vistara,Jaipur,Bhubaneswar,2026-03-21,01:00,1h 58m,15883,1 Stop,Partial Refund,15kg,T3
+FL1825,Go First,Ranchi,Chandigarh,2026-03-21,21:30,2h 44m,10869,1 Stop,Free Cancel,15kg,T3
+FL5836,Akasa Air,Trichy,Goa,2026-03-21,00:30,2h 37m,7128,1 Stop,Partial Refund,15kg,T1
+FL8334,Air India,Mangalore,Dehradun,2026-03-21,05:15,1h 16m,4227,1 Stop,Partial Refund,15kg,T2
+FL5336,Akasa Air,Hampi,Raipur,2026-03-21,22:30,1h 25m,4792,1 Stop,Partial Refund,15kg,T3
+FL2228,Vistara,Rishikesh,Raipur,2026-03-21,13:00,1h 6m,10971,1 Stop,Partial Refund,15kg,T3
+FL6042,Go First,Lucknow,Surat,2026-03-21,15:00,3h 11m,7417,Non-stop,Partial Refund,15kg,T1
+FL6568,Vistara,Tirupati,Patna,2026-03-21,23:45,1h 54m,13429,1 Stop,Partial Refund,15kg,T2
+FL7132,IndiGo,Delhi,Patna,2026-03-21,03:30,1h 36m,9682,Non-stop,Partial Refund,15kg,T3
+FL8394,Go First,Rishikesh,Visakhapatnam,2026-03-21,04:00,3h 51m,14756,1 Stop,Free Cancel,15kg,T2
+FL6122,SpiceJet,Coimbatore,Darjeeling,2026-03-21,19:15,1h 15m,14457,Non-stop,Free Cancel,15kg,T3
+FL7325,SpiceJet,Agra,Haridwar,2026-03-21,09:00,3h 58m,15170,Non-stop,Partial Refund,15kg,T3
+FL9562,SpiceJet,Lucknow,Ahmedabad,2026-03-21,15:15,1h 28m,7993,1 Stop,Free Cancel,15kg,T3
+FL2710,Vistara,Trichy,Mangalore,2026-03-21,05:00,3h 12m,13279,Non-stop,Free Cancel,15kg,T3
+FL9984,Vistara,Kozhikode,Jaisalmer,2026-03-21,22:00,3h 32m,12897,Non-stop,Partial Refund,15kg,T1
+FL4690,SpiceJet,Pune,Mysore,2026-03-21,16:00,2h 27m,13750,Non-stop,Partial Refund,15kg,T3
+FL2632,Go First,Ahmedabad,Nagpur,2026-03-21,05:30,3h 10m,5193,1 Stop,Partial Refund,15kg,T2
+FL9661,IndiGo,Dehradun,Nagpur,2026-03-21,18:15,3h 36m,7139,1 Stop,Partial Refund,15kg,T2
+FL5472,Vistara,Vijayawada,Ludhiana,2026-03-21,00:45,2h 33m,8028,1 Stop,Free Cancel,15kg,T2
+FL3225,SpiceJet,Haridwar,Hyderabad,2026-03-21,19:30,2h 17m,13881,Non-stop,Free Cancel,15kg,T2
+FL7555,Vistara,Mangalore,Trichy,2026-03-21,18:00,3h 41m,9992,1 Stop,Free Cancel,15kg,T3
+FL7929,Akasa Air,Haridwar,Nashik,2026-03-21,09:15,1h 11m,15472,1 Stop,Partial Refund,15kg,T1
+FL8456,Air India,Agra,Chandigarh,2026-03-21,16:15,3h 35m,6588,Non-stop,Partial Refund,15kg,T2
+FL1035,SpiceJet,Hyderabad,Guwahati,2026-03-21,00:15,3h 54m,9893,Non-stop,Free Cancel,15kg,T3
+FL7476,Vistara,Jaisalmer,Ahmedabad,2026-03-21,21:15,1h 22m,14865,Non-stop,Partial Refund,15kg,T1
+FL2157,Akasa Air,Dehradun,Bhopal,2026-03-21,09:30,1h 27m,5274,Non-stop,Free Cancel,15kg,T1
+FL2490,Air India,Mysore,Jaipur,2026-03-21,20:45,1h 49m,13299,1 Stop,Partial Refund,15kg,T1
+FL3719,IndiGo,Haridwar,Kolkata,2026-03-21,05:30,3h 34m,10879,Non-stop,Free Cancel,15kg,T2
+FL7068,SpiceJet,Madurai,Kolkata,2026-03-21,11:15,3h 24m,7042,Non-stop,Partial Refund,15kg,T2
+FL2742,Go First,Tirupati,Madurai,2026-03-21,22:15,3h 16m,9631,Non-stop,Free Cancel,15kg,T3
+FL5203,SpiceJet,Nagpur,Visakhapatnam,2026-03-21,05:00,3h 51m,8708,1 Stop,Free Cancel,15kg,T3
+FL5296,Akasa Air,Bangalore,Raipur,2026-03-21,08:00,2h 48m,4776,Non-stop,Partial Refund,15kg,T3
+FL3810,Akasa Air,Bangalore,Indore,2026-03-21,13:30,2h 18m,8066,Non-stop,Partial Refund,15kg,T3
+FL9553,Go First,Rishikesh,Ahmedabad,2026-03-21,10:45,1h 51m,8170,1 Stop,Partial Refund,15kg,T1
+FL7121,Go First,Nagpur,Darjeeling,2026-03-21,23:15,3h 52m,9143,1 Stop,Partial Refund,15kg,T2
+FL9130,Vistara,Kolkata,Madurai,2026-03-21,20:00,2h 20m,4261,Non-stop,Free Cancel,15kg,T2
+FL7825,Akasa Air,Kolkata,Jodhpur,2026-03-21,22:00,1h 49m,5733,1 Stop,Free Cancel,15kg,T1
+FL5459,IndiGo,Visakhapatnam,Nagpur,2026-03-21,10:45,1h 10m,15998,Non-stop,Free Cancel,15kg,T2
+FL4517,Akasa Air,Ludhiana,Pune,2026-03-21,18:30,2h 10m,11870,1 Stop,Free Cancel,15kg,T2
+FL9393,Go First,Mysore,Agra,2026-03-21,00:00,1h 13m,12899,Non-stop,Free Cancel,15kg,T2
+FL2938,Go First,Delhi,Patna,2026-03-21,08:30,2h 9m,12757,Non-stop,Free Cancel,15kg,T3
+FL9920,SpiceJet,Amritsar,Ahmedabad,2026-03-21,10:00,3h 35m,4277,1 Stop,Partial Refund,15kg,T3
+FL2028,Vistara,Vadodara,Amritsar,2026-03-22,13:00,1h 31m,6670,Non-stop,Free Cancel,15kg,T2
+FL6591,Akasa Air,Darjeeling,Manali,2026-03-22,23:45,2h 13m,13429,Non-stop,Free Cancel,15kg,T1
+FL5645,Go First,Mumbai,Bhubaneswar,2026-03-22,12:30,3h 2m,4521,1 Stop,Free Cancel,15kg,T3
+FL1477,SpiceJet,Indore,Dehradun,2026-03-22,10:30,1h 6m,9582,1 Stop,Partial Refund,15kg,T1
+FL4132,SpiceJet,Guwahati,Bhopal,2026-03-22,14:45,2h 9m,9459,1 Stop,Free Cancel,15kg,T2
+FL4823,IndiGo,Mangalore,Kochi,2026-03-22,23:15,2h 56m,7130,1 Stop,Partial Refund,15kg,T2
+FL1866,Akasa Air,Guwahati,Hyderabad,2026-03-22,18:00,3h 30m,11540,Non-stop,Free Cancel,15kg,T2
+FL4179,Air India,Aurangabad,Delhi,2026-03-22,14:15,1h 14m,13268,Non-stop,Partial Refund,15kg,T3
+FL5423,IndiGo,Tirupati,Gangtok,2026-03-22,02:30,3h 19m,14530,Non-stop,Free Cancel,15kg,T3
+FL8767,IndiGo,Raipur,Vadodara,2026-03-22,18:30,3h 27m,10145,Non-stop,Free Cancel,15kg,T2
+FL8870,SpiceJet,Bhubaneswar,Mysore,2026-03-22,01:45,1h 48m,5498,Non-stop,Partial Refund,15kg,T3
+FL5666,Akasa Air,Thiruvananthapuram,Bangalore,2026-03-22,12:30,1h 4m,13507,Non-stop,Free Cancel,15kg,T3
+FL7388,Akasa Air,Madurai,Raipur,2026-03-22,18:30,2h 1m,15029,Non-stop,Partial Refund,15kg,T3
+FL2430,Vistara,Vadodara,Vijayawada,2026-03-22,07:45,3h 20m,10478,Non-stop,Partial Refund,15kg,T3
+FL6352,Air India,Indore,Nagpur,2026-03-22,05:00,1h 36m,13784,1 Stop,Partial Refund,15kg,T3
+FL1012,SpiceJet,Aurangabad,Indore,2026-03-22,23:45,2h 35m,9342,Non-stop,Free Cancel,15kg,T1
+FL7690,IndiGo,Kochi,Trichy,2026-03-22,00:00,2h 0m,7045,1 Stop,Partial Refund,15kg,T3
+FL7411,Go First,Udaipur,Guwahati,2026-03-22,10:45,1h 50m,13267,1 Stop,Partial Refund,15kg,T3
+FL7911,IndiGo,Kolkata,Hampi,2026-03-22,08:15,1h 41m,14373,1 Stop,Free Cancel,15kg,T2
+FL3650,Vistara,Pune,Tirupati,2026-03-22,17:30,2h 7m,7051,Non-stop,Partial Refund,15kg,T2
+FL4671,Akasa Air,Bangalore,Ludhiana,2026-03-22,02:00,1h 56m,11955,Non-stop,Free Cancel,15kg,T3
+FL3810,IndiGo,Raipur,Bangalore,2026-03-22,10:15,1h 16m,15173,Non-stop,Free Cancel,15kg,T3
+FL6566,Go First,Srinagar,Rishikesh,2026-03-22,21:45,1h 6m,12635,1 Stop,Partial Refund,15kg,T1
+FL7038,Go First,Visakhapatnam,Ahmedabad,2026-03-22,00:15,3h 25m,10682,1 Stop,Free Cancel,15kg,T2
+FL6738,Vistara,Indore,Delhi,2026-03-22,04:15,2h 44m,4093,1 Stop,Free Cancel,15kg,T1
+FL5500,SpiceJet,Dehradun,Gwalior,2026-03-22,23:15,2h 5m,15205,1 Stop,Free Cancel,15kg,T1
+FL3701,Air India,Goa,Amritsar,2026-03-22,02:00,1h 46m,4472,1 Stop,Partial Refund,15kg,T1
+FL1413,Vistara,Gangtok,Nashik,2026-03-22,12:45,1h 43m,15513,Non-stop,Partial Refund,15kg,T3
+FL2515,SpiceJet,Lucknow,Trichy,2026-03-22,12:15,2h 8m,15750,1 Stop,Free Cancel,15kg,T2
+FL6595,Air India,Amritsar,Agra,2026-03-22,21:15,2h 13m,12411,1 Stop,Free Cancel,15kg,T1
+FL6682,SpiceJet,Hampi,Patna,2026-03-22,00:45,3h 28m,6338,1 Stop,Partial Refund,15kg,T2
+FL5559,IndiGo,Hyderabad,Mysore,2026-03-22,02:15,1h 35m,8082,1 Stop,Free Cancel,15kg,T1
+FL5928,SpiceJet,Rishikesh,Agra,2026-03-22,19:00,1h 44m,14457,1 Stop,Partial Refund,15kg,T2
+FL6313,Vistara,Srinagar,Goa,2026-03-22,02:00,2h 43m,10744,Non-stop,Partial Refund,15kg,T3
+FL8994,Akasa Air,Srinagar,Delhi,2026-03-22,03:30,3h 23m,14851,1 Stop,Free Cancel,15kg,T2
+FL2144,SpiceJet,Kolkata,Kozhikode,2026-03-22,14:00,3h 6m,4195,Non-stop,Free Cancel,15kg,T2
+FL9082,IndiGo,Rishikesh,Bhopal,2026-03-22,19:00,1h 56m,4050,1 Stop,Partial Refund,15kg,T1
+FL7922,IndiGo,Nashik,Gwalior,2026-03-22,19:15,1h 31m,15154,1 Stop,Free Cancel,15kg,T1
+FL9034,Air India,Ludhiana,Bhubaneswar,2026-03-22,13:15,3h 40m,5956,Non-stop,Partial Refund,15kg,T2
+FL2944,Go First,Coimbatore,Goa,2026-03-22,11:45,3h 0m,8472,Non-stop,Partial Refund,15kg,T3
+FL3991,IndiGo,Mangalore,Ahmedabad,2026-03-22,17:45,2h 44m,11704,Non-stop,Partial Refund,15kg,T2
+FL5528,IndiGo,Varanasi,Kolkata,2026-03-22,13:30,2h 3m,7834,1 Stop,Partial Refund,15kg,T3
+FL6429,Vistara,Gwalior,Tirupati,2026-03-22,21:45,2h 0m,4293,1 Stop,Free Cancel,15kg,T1
+FL5450,Akasa Air,Nagpur,Jaisalmer,2026-03-22,03:15,2h 26m,11971,Non-stop,Partial Refund,15kg,T3
+FL4845,Go First,Lucknow,Surat,2026-03-22,17:00,2h 38m,8621,1 Stop,Partial Refund,15kg,T3
+FL1345,Akasa Air,Darjeeling,Guwahati,2026-03-22,22:45,2h 18m,10696,1 Stop,Free Cancel,15kg,T1
+FL5482,IndiGo,Kochi,Madurai,2026-03-22,11:45,1h 11m,6903,Non-stop,Free Cancel,15kg,T3
+FL7476,SpiceJet,Manali,Ludhiana,2026-03-22,18:15,3h 39m,13374,1 Stop,Partial Refund,15kg,T2
+FL5863,Akasa Air,Dehradun,Indore,2026-03-22,23:45,2h 6m,12754,Non-stop,Free Cancel,15kg,T1
+FL2128,IndiGo,Agra,Kolkata,2026-03-22,15:30,3h 12m,13941,1 Stop,Free Cancel,15kg,T1
+FL8452,SpiceJet,Ranchi,Vadodara,2026-03-23,13:00,1h 10m,6453,1 Stop,Partial Refund,15kg,T2
+FL9231,Air India,Kochi,Ranchi,2026-03-23,23:00,2h 5m,9342,1 Stop,Free Cancel,15kg,T3
+FL6412,Vistara,Ludhiana,Kochi,2026-03-23,21:30,3h 31m,13615,1 Stop,Partial Refund,15kg,T3
+FL2763,IndiGo,Guwahati,Jaipur,2026-03-23,18:00,3h 5m,14539,Non-stop,Free Cancel,15kg,T1
+FL6863,IndiGo,Patna,Ludhiana,2026-03-23,18:00,1h 15m,13110,Non-stop,Free Cancel,15kg,T3
+FL4889,Go First,Ranchi,Srinagar,2026-03-23,02:30,1h 11m,7456,1 Stop,Partial Refund,15kg,T1
+FL3724,SpiceJet,Rishikesh,Nashik,2026-03-23,07:45,3h 16m,6202,Non-stop,Free Cancel,15kg,T3
+FL9962,Air India,Dehradun,Bhopal,2026-03-23,21:00,2h 31m,12533,Non-stop,Free Cancel,15kg,T3
+FL3255,Air India,Jodhpur,Darjeeling,2026-03-23,01:30,3h 17m,9431,Non-stop,Free Cancel,15kg,T2
+FL7866,Air India,Gangtok,Vijayawada,2026-03-23,09:30,2h 48m,12957,Non-stop,Free Cancel,15kg,T3
+FL9467,Go First,Tirupati,Bangalore,2026-03-23,22:00,1h 28m,12666,Non-stop,Partial Refund,15kg,T3
+FL2098,SpiceJet,Nagpur,Guwahati,2026-03-23,09:00,2h 49m,12436,Non-stop,Partial Refund,15kg,T3
+FL4046,Akasa Air,Dehradun,Indore,2026-03-23,17:00,1h 49m,11991,Non-stop,Free Cancel,15kg,T3
+FL7869,Vistara,Bhopal,Haridwar,2026-03-23,06:45,1h 55m,6771,1 Stop,Free Cancel,15kg,T2
+FL6567,Vistara,Vadodara,Srinagar,2026-03-23,11:30,1h 43m,13372,1 Stop,Partial Refund,15kg,T1
+FL1997,Air India,Mangalore,Manali,2026-03-23,03:15,3h 35m,7878,1 Stop,Free Cancel,15kg,T1
+FL9206,Akasa Air,Jaisalmer,Srinagar,2026-03-23,15:00,1h 42m,8784,Non-stop,Free Cancel,15kg,T2
+FL6483,Vistara,Chandigarh,Mangalore,2026-03-23,21:30,3h 57m,5759,1 Stop,Partial Refund,15kg,T1
+FL3203,SpiceJet,Pune,Guwahati,2026-03-23,09:30,1h 24m,12833,1 Stop,Free Cancel,15kg,T2
+FL8794,Akasa Air,Mangalore,Vadodara,2026-03-23,00:45,1h 41m,6905,1 Stop,Free Cancel,15kg,T2
+FL2201,Vistara,Amritsar,Bhopal,2026-03-23,10:45,3h 53m,3642,Non-stop,Free Cancel,15kg,T3
+FL3298,IndiGo,Gwalior,Pune,2026-03-23,15:30,2h 38m,3796,Non-stop,Free Cancel,15kg,T3
+FL4631,Air India,Ranchi,Pune,2026-03-23,06:45,3h 42m,11047,Non-stop,Partial Refund,15kg,T1
+FL2487,SpiceJet,Coimbatore,Tirupati,2026-03-23,21:15,3h 34m,7093,1 Stop,Partial Refund,15kg,T3
+FL7575,Go First,Bhopal,Guwahati,2026-03-23,18:30,2h 29m,6576,1 Stop,Free Cancel,15kg,T3
+FL3212,Vistara,Jaisalmer,Visakhapatnam,2026-03-23,08:30,3h 16m,7843,Non-stop,Partial Refund,15kg,T3
+FL5311,SpiceJet,Jaisalmer,Tirupati,2026-03-23,04:30,1h 31m,8534,Non-stop,Partial Refund,15kg,T1
+FL6700,Vistara,Surat,Udaipur,2026-03-23,16:00,2h 26m,14997,Non-stop,Partial Refund,15kg,T2
+FL8017,Akasa Air,Tirupati,Mumbai,2026-03-23,21:30,1h 39m,6848,Non-stop,Partial Refund,15kg,T1
+FL3975,Air India,Srinagar,Coimbatore,2026-03-23,23:15,3h 45m,14536,1 Stop,Partial Refund,15kg,T3
+FL6017,Akasa Air,Vadodara,Indore,2026-03-23,20:30,1h 56m,3168,1 Stop,Free Cancel,15kg,T2
+FL3310,SpiceJet,Chennai,Guwahati,2026-03-23,10:30,3h 20m,5368,1 Stop,Partial Refund,15kg,T2
+FL5273,Akasa Air,Coimbatore,Jaisalmer,2026-03-23,20:15,1h 11m,13337,Non-stop,Free Cancel,15kg,T1
+FL7453,Vistara,Gangtok,Jaipur,2026-03-23,01:15,1h 42m,13444,1 Stop,Free Cancel,15kg,T3
+FL3421,Vistara,Manali,Darjeeling,2026-03-23,04:45,2h 59m,11696,Non-stop,Free Cancel,15kg,T1
+FL7521,Air India,Chennai,Srinagar,2026-03-23,22:00,1h 22m,5199,Non-stop,Partial Refund,15kg,T1
+FL7682,SpiceJet,Kozhikode,Varanasi,2026-03-23,22:00,3h 8m,8962,1 Stop,Partial Refund,15kg,T3
+FL6344,IndiGo,Delhi,Jaisalmer,2026-03-23,20:45,2h 25m,9126,Non-stop,Free Cancel,15kg,T2
+FL9985,Go First,Vadodara,Srinagar,2026-03-23,00:00,1h 2m,3884,1 Stop,Partial Refund,15kg,T1
+FL2039,Akasa Air,Ranchi,Kolkata,2026-03-23,04:00,3h 41m,12922,1 Stop,Partial Refund,15kg,T2
+FL8336,Akasa Air,Raipur,Shimla,2026-03-23,16:30,1h 51m,5435,Non-stop,Free Cancel,15kg,T1
+FL9468,Go First,Patna,Trichy,2026-03-23,06:00,2h 28m,9092,1 Stop,Free Cancel,15kg,T1
+FL7844,Akasa Air,Jaisalmer,Bangalore,2026-03-23,13:15,2h 29m,6603,1 Stop,Free Cancel,15kg,T3
+FL1070,Vistara,Udaipur,Gwalior,2026-03-23,14:30,3h 40m,11508,1 Stop,Free Cancel,15kg,T1
+FL8278,IndiGo,Chandigarh,Kozhikode,2026-03-23,06:00,3h 17m,7415,1 Stop,Free Cancel,15kg,T2
+FL6013,SpiceJet,Aurangabad,Haridwar,2026-03-23,06:30,3h 12m,10945,Non-stop,Partial Refund,15kg,T3
+FL7769,Go First,Visakhapatnam,Mangalore,2026-03-23,10:45,3h 59m,7296,1 Stop,Partial Refund,15kg,T1
+FL7677,Air India,Varanasi,Port Blair,2026-03-23,02:45,3h 11m,3060,1 Stop,Free Cancel,15kg,T1
+FL5475,SpiceJet,Gangtok,Ranchi,2026-03-23,23:45,1h 3m,10244,1 Stop,Free Cancel,15kg,T2
+FL9736,Akasa Air,Srinagar,Visakhapatnam,2026-03-23,12:45,1h 50m,12160,1 Stop,Free Cancel,15kg,T1
+FL2168,Vistara,Varanasi,Surat,2026-03-24,05:15,1h 7m,7183,Non-stop,Free Cancel,15kg,T1
+FL9652,SpiceJet,Shimla,Goa,2026-03-24,04:15,3h 5m,5402,Non-stop,Partial Refund,15kg,T1
+FL3007,IndiGo,Gangtok,Trichy,2026-03-24,21:15,2h 29m,4415,1 Stop,Free Cancel,15kg,T1
+FL6071,SpiceJet,Gangtok,Rishikesh,2026-03-24,15:00,2h 52m,13227,Non-stop,Free Cancel,15kg,T1
+FL3391,Air India,Lucknow,Kochi,2026-03-24,09:45,2h 39m,12425,1 Stop,Partial Refund,15kg,T1
+FL8676,Vistara,Haridwar,Patna,2026-03-24,13:30,2h 1m,12149,Non-stop,Free Cancel,15kg,T3
+FL1142,Vistara,Srinagar,Aurangabad,2026-03-24,22:00,1h 22m,12499,Non-stop,Free Cancel,15kg,T3
+FL7289,Go First,Dehradun,Mangalore,2026-03-24,02:45,1h 27m,10511,1 Stop,Partial Refund,15kg,T3
+FL1063,IndiGo,Jaipur,Chennai,2026-03-24,19:45,1h 15m,5005,Non-stop,Partial Refund,15kg,T1
+FL5280,Akasa Air,Darjeeling,Jodhpur,2026-03-24,20:00,3h 37m,6531,1 Stop,Partial Refund,15kg,T1
+FL3170,Go First,Mangalore,Bhopal,2026-03-24,00:30,2h 11m,8211,1 Stop,Partial Refund,15kg,T2
+FL7345,IndiGo,Chandigarh,Ahmedabad,2026-03-24,08:45,3h 57m,9649,1 Stop,Free Cancel,15kg,T3
+FL8020,Vistara,Manali,Ranchi,2026-03-24,08:00,2h 30m,10465,1 Stop,Free Cancel,15kg,T1
+FL6417,Vistara,Visakhapatnam,Lucknow,2026-03-24,00:45,2h 25m,6951,1 Stop,Free Cancel,15kg,T1
+FL5340,Vistara,Jaipur,Gwalior,2026-03-24,07:45,3h 43m,7978,Non-stop,Free Cancel,15kg,T2
+FL1690,Akasa Air,Ludhiana,Mumbai,2026-03-24,12:00,2h 37m,12523,1 Stop,Free Cancel,15kg,T3
+FL2867,Akasa Air,Udaipur,Tirupati,2026-03-24,13:15,2h 42m,7821,Non-stop,Free Cancel,15kg,T2
+FL9587,IndiGo,Gangtok,Lucknow,2026-03-24,11:00,2h 45m,10049,Non-stop,Free Cancel,15kg,T3
+FL4988,Akasa Air,Jaipur,Agra,2026-03-24,12:15,2h 6m,14811,1 Stop,Free Cancel,15kg,T3
+FL4748,IndiGo,Manali,Mangalore,2026-03-24,16:45,1h 54m,12887,1 Stop,Partial Refund,15kg,T3
+FL2704,Akasa Air,Aurangabad,Ranchi,2026-03-24,22:30,1h 50m,6289,Non-stop,Free Cancel,15kg,T2
+FL4488,Akasa Air,Patna,Haridwar,2026-03-24,16:00,2h 24m,7060,1 Stop,Partial Refund,15kg,T2
+FL7989,Vistara,Madurai,Bhubaneswar,2026-03-24,04:45,3h 55m,6881,1 Stop,Free Cancel,15kg,T2
+FL7801,Air India,Hampi,Udaipur,2026-03-24,19:45,1h 35m,5260,1 Stop,Partial Refund,15kg,T3
+FL6847,SpiceJet,Darjeeling,Vadodara,2026-03-24,14:30,3h 43m,4144,1 Stop,Partial Refund,15kg,T3
+FL8485,SpiceJet,Visakhapatnam,Kozhikode,2026-03-24,15:00,2h 49m,6468,1 Stop,Free Cancel,15kg,T3
+FL3279,Akasa Air,Dehradun,Lucknow,2026-03-24,07:15,2h 26m,8587,Non-stop,Partial Refund,15kg,T1
+FL8874,SpiceJet,Mysore,Shimla,2026-03-24,11:15,3h 26m,13075,Non-stop,Free Cancel,15kg,T2
+FL3425,IndiGo,Bhopal,Rishikesh,2026-03-24,10:00,3h 45m,3775,1 Stop,Free Cancel,15kg,T2
+FL9008,Go First,Agra,Jaisalmer,2026-03-24,08:30,1h 27m,14134,Non-stop,Free Cancel,15kg,T2
+FL8186,Akasa Air,Mysore,Patna,2026-03-24,13:15,3h 3m,6156,Non-stop,Free Cancel,15kg,T2
+FL3298,Air India,Goa,Ludhiana,2026-03-24,09:00,2h 42m,7831,1 Stop,Free Cancel,15kg,T2
+FL9851,SpiceJet,Ranchi,Bangalore,2026-03-24,23:30,3h 35m,5410,1 Stop,Partial Refund,15kg,T1
+FL8215,IndiGo,Srinagar,Jaipur,2026-03-24,22:30,1h 39m,4591,Non-stop,Free Cancel,15kg,T3
+FL3776,Akasa Air,Gangtok,Ludhiana,2026-03-24,19:15,3h 8m,11883,1 Stop,Partial Refund,15kg,T2
+FL2009,Go First,Mangalore,Amritsar,2026-03-24,02:15,1h 24m,11755,Non-stop,Free Cancel,15kg,T3
+FL6126,Air India,Coimbatore,Jaipur,2026-03-24,23:45,1h 9m,4381,1 Stop,Partial Refund,15kg,T2
+FL3550,SpiceJet,Lucknow,Jaisalmer,2026-03-24,09:15,1h 41m,7746,1 Stop,Partial Refund,15kg,T2
+FL5593,Go First,Aurangabad,Gwalior,2026-03-24,17:30,3h 29m,14194,Non-stop,Partial Refund,15kg,T2
+FL8278,SpiceJet,Ahmedabad,Chennai,2026-03-24,20:45,1h 57m,7352,1 Stop,Partial Refund,15kg,T1
+FL6761,Go First,Udaipur,Ranchi,2026-03-24,03:00,2h 30m,12698,1 Stop,Partial Refund,15kg,T3
+FL4082,Akasa Air,Port Blair,Coimbatore,2026-03-24,08:00,1h 38m,14995,1 Stop,Free Cancel,15kg,T2
+FL9971,Go First,Srinagar,Raipur,2026-03-24,06:15,3h 43m,10195,Non-stop,Free Cancel,15kg,T1
+FL6879,Air India,Mangalore,Vadodara,2026-03-24,17:45,3h 25m,8467,Non-stop,Free Cancel,15kg,T3
+FL2741,Air India,Delhi,Goa,2026-03-24,00:45,1h 40m,7638,Non-stop,Partial Refund,15kg,T2
+FL3013,Go First,Coimbatore,Bangalore,2026-03-24,20:30,3h 54m,11419,Non-stop,Partial Refund,15kg,T1
+FL7201,SpiceJet,Ranchi,Goa,2026-03-24,13:45,2h 13m,13027,Non-stop,Free Cancel,15kg,T2
+FL6258,SpiceJet,Nashik,Port Blair,2026-03-24,05:15,2h 45m,14722,1 Stop,Partial Refund,15kg,T1
+FL7231,Akasa Air,Amritsar,Delhi,2026-03-24,02:30,2h 3m,3585,Non-stop,Partial Refund,15kg,T2
+FL5629,Air India,Agra,Amritsar,2026-03-24,08:30,3h 40m,9508,Non-stop,Free Cancel,15kg,T3
+FL1196,Akasa Air,Ahmedabad,Dehradun,2026-03-25,05:15,1h 53m,3276,1 Stop,Partial Refund,15kg,T3
+FL5603,SpiceJet,Rishikesh,Dehradun,2026-03-25,23:45,2h 54m,9132,1 Stop,Free Cancel,15kg,T2
+FL8590,Air India,Shimla,Chennai,2026-03-25,19:15,2h 3m,5560,Non-stop,Free Cancel,15kg,T3
+FL4746,Air India,Amritsar,Nagpur,2026-03-25,06:30,1h 19m,6893,1 Stop,Partial Refund,15kg,T1
+FL8091,Vistara,Mumbai,Agra,2026-03-25,19:45,3h 6m,10175,1 Stop,Free Cancel,15kg,T2
+FL9667,Go First,Dehradun,Nashik,2026-03-25,14:30,1h 55m,11294,Non-stop,Free Cancel,15kg,T1
+FL2464,IndiGo,Udaipur,Surat,2026-03-25,01:00,2h 28m,7223,1 Stop,Partial Refund,15kg,T1
+FL8477,Go First,Rishikesh,Visakhapatnam,2026-03-25,10:30,1h 1m,6697,Non-stop,Free Cancel,15kg,T3
+FL8796,IndiGo,Hampi,Mysore,2026-03-25,04:30,3h 55m,4434,1 Stop,Partial Refund,15kg,T2
+FL1434,Air India,Ranchi,Kolkata,2026-03-25,21:30,1h 29m,13419,Non-stop,Partial Refund,15kg,T1
+FL6128,Vistara,Mysore,Shimla,2026-03-25,01:30,2h 20m,4861,1 Stop,Free Cancel,15kg,T3
+FL1350,Air India,Ahmedabad,Kochi,2026-03-25,01:30,2h 58m,11664,1 Stop,Free Cancel,15kg,T2
+FL1044,IndiGo,Thiruvananthapuram,Trichy,2026-03-25,02:15,3h 21m,3426,Non-stop,Free Cancel,15kg,T3
+FL1820,Go First,Ahmedabad,Bhubaneswar,2026-03-25,00:45,3h 41m,4376,1 Stop,Partial Refund,15kg,T1
+FL6152,Vistara,Bangalore,Guwahati,2026-03-25,02:30,1h 42m,13142,Non-stop,Partial Refund,15kg,T3
+FL2114,Air India,Shimla,Dehradun,2026-03-25,20:30,2h 39m,13077,Non-stop,Free Cancel,15kg,T1
+FL1599,Go First,Pune,Kozhikode,2026-03-25,11:15,2h 28m,12544,Non-stop,Free Cancel,15kg,T1
+FL6560,Air India,Kochi,Darjeeling,2026-03-25,08:15,2h 36m,11379,1 Stop,Free Cancel,15kg,T2
+FL8047,Akasa Air,Jaipur,Agra,2026-03-25,02:00,1h 3m,14040,1 Stop,Partial Refund,15kg,T3
+FL6005,IndiGo,Goa,Aurangabad,2026-03-25,08:30,2h 18m,14802,Non-stop,Free Cancel,15kg,T3
+FL3820,Vistara,Ludhiana,Port Blair,2026-03-25,08:00,3h 42m,3607,Non-stop,Free Cancel,15kg,T2
+FL4543,Air India,Hampi,Udaipur,2026-03-25,14:00,3h 46m,9101,1 Stop,Free Cancel,15kg,T3
+FL1596,Go First,Kozhikode,Visakhapatnam,2026-03-25,17:00,2h 50m,6801,1 Stop,Partial Refund,15kg,T1
+FL5585,Go First,Ludhiana,Mumbai,2026-03-25,09:30,2h 19m,13422,1 Stop,Free Cancel,15kg,T2
+FL2016,IndiGo,Aurangabad,Mangalore,2026-03-25,23:00,2h 11m,14023,Non-stop,Free Cancel,15kg,T3
+FL3448,IndiGo,Delhi,Coimbatore,2026-03-25,05:15,1h 27m,7036,1 Stop,Free Cancel,15kg,T3
+FL8807,Go First,Nashik,Mumbai,2026-03-25,04:45,3h 5m,12651,Non-stop,Partial Refund,15kg,T3
+FL6818,IndiGo,Thiruvananthapuram,Pune,2026-03-25,07:00,3h 19m,5862,Non-stop,Partial Refund,15kg,T3
+FL1453,SpiceJet,Jaisalmer,Mumbai,2026-03-25,10:45,2h 0m,7259,Non-stop,Free Cancel,15kg,T3
+FL7981,Go First,Varanasi,Bangalore,2026-03-25,23:15,1h 2m,8981,Non-stop,Free Cancel,15kg,T2
+FL1435,Go First,Bangalore,Jodhpur,2026-03-25,01:45,3h 9m,5974,1 Stop,Free Cancel,15kg,T1
+FL1143,Go First,Bangalore,Coimbatore,2026-03-25,04:15,1h 44m,11318,1 Stop,Partial Refund,15kg,T3
+FL7559,IndiGo,Kolkata,Port Blair,2026-03-25,05:30,2h 42m,8640,Non-stop,Free Cancel,15kg,T1
+FL5708,Vistara,Chandigarh,Gwalior,2026-03-25,19:45,1h 45m,4777,Non-stop,Free Cancel,15kg,T1
+FL1384,Air India,Manali,Udaipur,2026-03-25,13:30,2h 50m,8548,Non-stop,Free Cancel,15kg,T3
+FL3696,Air India,Mumbai,Chandigarh,2026-03-25,01:15,3h 46m,5314,1 Stop,Free Cancel,15kg,T1
+FL2920,Go First,Surat,Darjeeling,2026-03-25,00:15,3h 31m,6433,1 Stop,Free Cancel,15kg,T1
+FL4274,Akasa Air,Thiruvananthapuram,Kolkata,2026-03-25,19:00,3h 40m,11803,Non-stop,Partial Refund,15kg,T3
+FL6913,SpiceJet,Aurangabad,Kozhikode,2026-03-25,19:00,3h 20m,5716,Non-stop,Free Cancel,15kg,T1
+FL1798,Akasa Air,Vijayawada,Kolkata,2026-03-25,07:30,2h 41m,6265,1 Stop,Free Cancel,15kg,T2
+FL6608,Akasa Air,Chennai,Dehradun,2026-03-25,03:00,1h 34m,10396,1 Stop,Free Cancel,15kg,T1
+FL1175,SpiceJet,Shimla,Srinagar,2026-03-25,18:30,4h 0m,9522,1 Stop,Partial Refund,15kg,T3
+FL9897,Akasa Air,Gwalior,Chennai,2026-03-25,09:00,3h 56m,14154,Non-stop,Free Cancel,15kg,T3
+FL8205,SpiceJet,Kolkata,Nashik,2026-03-25,04:30,2h 54m,12380,Non-stop,Partial Refund,15kg,T1
+FL5207,Akasa Air,Delhi,Jodhpur,2026-03-25,21:15,2h 35m,13815,Non-stop,Free Cancel,15kg,T2
+FL8355,Vistara,Rishikesh,Mysore,2026-03-25,19:45,3h 9m,3807,Non-stop,Partial Refund,15kg,T1
+FL6030,Akasa Air,Rishikesh,Varanasi,2026-03-25,17:30,3h 24m,13662,Non-stop,Partial Refund,15kg,T3
+FL3695,Akasa Air,Jodhpur,Agra,2026-03-25,14:15,2h 47m,6818,Non-stop,Free Cancel,15kg,T2
+FL6088,IndiGo,Chennai,Trichy,2026-03-25,05:45,1h 42m,5061,Non-stop,Free Cancel,15kg,T1
+FL3246,Air India,Amritsar,Shimla,2026-03-25,09:45,1h 15m,13600,1 Stop,Free Cancel,15kg,T1

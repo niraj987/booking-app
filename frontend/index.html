@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Bus Booking - 3D Experience</title>
+    <link rel="stylesheet" href="styles.css">
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+
+
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <h1><i class="fas fa-paper-plane logo-icon"></i> Travel <span class="highlight">Buddy</span></h1>
+                </div>
+
+                <nav>
+                    <button class="nav-btn active" data-tab="bus"><i class="fas fa-bus"></i> Buses</button>
+                    <button class="nav-btn" data-tab="train"><i class="fas fa-train"></i> Trains</button>
+                    <button class="nav-btn" data-tab="flight"><i class="fas fa-plane"></i> Flights</button>
+                    <button class="nav-btn" data-tab="hotel"><i class="fas fa-hotel"></i> Hotels</button>
+                    <button class="nav-btn" data-tab="food"><i class="fas fa-hamburger"></i> Food</button>
+                    <button class="nav-btn" data-tab="history"><i class="fas fa-history"></i> Bookings</button>
+                </nav>
+                <div class="auth-buttons">
+                    <button id="login-btn" class="secondary-btn">Login</button>
+                    <button id="register-btn" class="primary-btn">Register</button>
+                    <span id="user-display" class="hidden">
+                        <span class="welcome-text">Hi, <span id="username-span">User</span></span>
+                        <button id="profile-btn" class="secondary-btn small-btn"><i class="fas fa-user-circle"></i> Profile</button>
+                        <button id="logout-btn" class="text-btn">Logout</button>
+                    </span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- HERO SECTION -->
+            <section class="hero-section" style="position:relative; overflow:hidden;">
+                <div id="rain-container" style="position:absolute; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:0;"></div>
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h2>Explore the World</h2>
+                    <p>Your personal travel companion.</p>
+                    <div class="global-search-container" style="margin-top:20px; text-align:center;">
+                        <input type="text" id="global-search-input" placeholder="Search for buses, flights, hotels, or food..." style="padding:15px; width:60%; border-radius:30px; border:none; outline:none; font-size:16px; box-shadow:0 4px 15px rgba(0,0,0,0.2);">
+                        <button id="global-search-btn" class="primary-btn" style="border-radius:30px; margin-left:-50px; padding:15px 30px;">Search</button>
+                    </div>
+                </div>
+                <!-- 3D Globe Container -->
+                <div id="globe-container"></div>
+            </section>
+
+    <!-- CHATBOT WIDGET -->
+    <button id="theme-toggle-btn" class="theme-btn" title="Toggle Theme">
+        <i class="fas fa-moon"></i>
+    </button>
+    
+    <div id="chatbot-widget" class="chatbot-widget">
+        <button id="chat-toggle-btn" class="chat-toggle-btn">
+            <i class="fas fa-robot"></i>
+        </button>
+        <div id="chat-window" class="chat-window hidden">
+            <div class="chat-header">
+                <h3>Travel Buddy AI</h3>
+                <button id="close-chat-btn">&times;</button>
+            </div>
+            <div id="chat-messages" class="chat-messages">
+                <div class="message bot-message">
+                    Hello! I'm your Travel Assistant. How can I help you today?
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Ask about flights, bookings...">
+                <button id="send-chat-btn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+            <!-- BUS SECTION -->
+            <section id="bus-section" class="tab-content active">
+                <div class="section-container">
+                    <div class="glass-panel search-panel">
+                        <h3><i class="fas fa-bus"></i> Search Buses</h3>
+                        <div class="search-controls">
+                            <div class="input-wrapper">
+                                <label>From</label>
+                                <select id="source-select"></select>
+                            </div>
+                            <span class="arrow">⇄</span>
+                            <div class="input-wrapper">
+                                <label>To</label>
+                                <select id="dest-select"></select>
+                            </div>
+                            <div class="input-wrapper">
+                                <label>Date</label>
+                                <input type="date" id="bus-date" style="padding:10px; border-radius:8px; border:1px solid #ccc;">
+                            </div>
+                            <button id="search-bus-btn" class="primary-btn huge-btn">Find my Bus</button>
+                        </div>
+                    </div>
+
+                    <div id="bus-booking-container" class="hidden slide-in">
+                        <div class="booking-layout">
+                            <div class="booking-sidebar glass-panel">
+                                <button id="back-bus-btn" class="secondary-btn small-btn">← Back to Search</button>
+                                <h2 id="selected-bus-name">Bus Name</h2>
+                                <div class="booking-details">
+                                    <div class="seat-info">
+                                        <h4>Selected Seat</h4>
+                                        <div id="seat-label" class="seat-display">None</div>
+                                    </div>
+                                    <div class="legend">
+                                        <div class="legend-item"><span class="color-box available"></span> Available</div>
+                                        <div class="legend-item"><span class="color-box booked"></span> Booked</div>
+                                        <div class="legend-item"><span class="color-box selected"></span> Selected</div>
+                                    </div>
+                                    <button id="book-bus-btn" class="primary-btn full-width" disabled>Confirm</button>
+                                </div>
+                            </div>
+                            <div class="canvas-wrapper glass-panel">
+                                <div id="canvas-container" class="canvas-container"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Comparison & Sort Controls -->
+                     <div class="filter-bar glass-panel" style="padding:10px 20px; display:flex; justify-content:space-between; align-items:center; margin-bottom:15px">
+                        <span><i class="fas fa-filter"></i> Sort Results:</span>
+                        <div class="sort-options-bus">
+                             <button class="secondary-btn small-btn" onclick="sortTours('price', 'bus')">Cheapest First</button>
+                             <button class="secondary-btn small-btn" onclick="sortTours('duration', 'bus')">Fastest</button>
+                        </div>
+                     </div>
+
+                     <!-- Recommendation Section -->
+                     <div id="bus-recommendation" class="list-container hidden" style="margin-bottom:20px; border: 2px solid #fdcb6e; border-radius:10px; padding:10px; background:#fffbf0">
+                        <div id="rec-bus-content"></div>
+                     </div>
+
+                    <div id="bus-list" class="list-container hidden"></div>
+                </div>
+            </section>
+
+            <!-- TRAIN SECTION -->
+            <section id="train-section" class="tab-content hidden">
+                <div class="booking-layout">
+                    <div class="booking-sidebar">
+                        <div class="glass-panel slide-in">
+                            <h2><i class="fas fa-train"></i> Search Trains</h2>
+                            <p style="color:var(--text-light); margin-bottom: 20px;">IRCTC Authorized Partner</p>
+                            <div class="search-controls" style="flex-direction:column; align-items:stretch;">
+                                <div class="input-wrapper">
+                                    <label>From Station</label>
+                                    <select id="train-src-select" style="width:100%"></select>
+                                </div>
+                                <div class="input-wrapper">
+                                    <label>To Station</label>
+                                    <select id="train-dest-select" style="width:100%"></select>
+                                </div>
+                                <div class="input-wrapper">
+                                    <label>Journey Date</label>
+                                    <input type="date" id="train-date" style="width:100%; padding:10px; border-radius:8px; border:1px solid #ccc;">
+                                </div>
+                                <div class="input-wrapper" style="margin-top:10px;">
+                                    <label>Quota</label>
+                                    <select id="train-quota" style="width:100%">
+                                        <option value="GN">General (GN)</option>
+                                        <option value="TQ">Tatkal (TQ)</option>
+                                        <option value="LD">Ladies (LD)</option>
+                                    </select>
+                                </div>
+                                <button id="search-train-btn" class="primary-btn huge-btn" style="margin-top:20px;">Search Trains</button>
+                            </div>
+                        </div>
+
+                        <!-- PNR CHECK WIDGET -->
+                        <div class="glass-panel slide-in" style="margin-top:15px; border-left: 4px solid var(--primary-color);">
+                            <h3><i class="fas fa-ticket-alt"></i> PNR Status & Prediction</h3>
+                            <p style="font-size:0.85rem; color:#636e72;">Powered by AI Confirmation Prediction</p>
+                            <div style="display:flex; gap:10px; margin-top:10px;">
+                                <input type="text" id="pnr-input" placeholder="Enter 10-digit PNR" style="flex:1;">
+                                <button id="check-pnr-btn" class="primary-btn">Check</button>
+                            </div>
+                            <div id="pnr-result" style="margin-top:15px; display:none;">
+                                <!-- PNR result injected here -->
+                            </div>
+                            <div class="payment-body" id="history-content-area" style="max-height: 400px; overflow-y:auto; padding: 20px;">
+                                <!-- Content here -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Live Train Status Modal -->
+                    <div id="live-status-modal" class="payment-modal hidden">
+                        <div class="payment-content" style="width:600px;">
+                            <div class="payment-header">
+                                <h3><i class="fas fa-map-marked-alt"></i> Live Tracking</h3>
+                                <button class="close-btn" id="close-status-modal">&times;</button>
+                            </div>
+                            <div class="payment-body" style="text-align:center; position:relative; height: 300px; background: #eef2f3;">
+                                <h4 id="live-trip-name" style="margin-top:0; color:#34495e;">Trip</h4>
+                                
+                                <!-- Mock Map Line -->
+                                <div style="position:absolute; top:50%; left:10%; right:10%; height:4px; background:#bdc3c7; border-radius:4px; transform:translateY(-50%);"></div>
+                                
+                                <!-- Moving Vehicle -->
+                                <i id="live-vehicle-icon" class="fas fa-train" style="position:absolute; top:calc(50% - 15px); left:10%; font-size:30px; color:#e74c3c; animation: moveVehicle 3s infinite alternate ease-in-out;"></i>
+                                
+                                <style>
+                                    @keyframes moveVehicle {
+                                        from { left: 10%; }
+                                        to { left: 85%; }
+                                    }
+                                </style>
+                                
+                                <div style="position:absolute; bottom: 20px; width:100%; color:#7f8c8d; font-size:0.9rem;">
+                                    Status: <strong style="color:#27ae60;">On Time</strong> - Next Stop arriving in <span id="mock-eta">14</span> mins
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="canvas-wrapper">
+                         <!-- Comparison & Sort Controls -->
+                         <div class="filter-bar glass-panel" style="padding:10px 20px; display:flex; justify-content:space-between; align-items:center; margin-bottom:15px">
+                            <span><i class="fas fa-filter"></i> Sort Results:</span>
+                            <div class="sort-options-train">
+                                 <button class="secondary-btn small-btn" onclick="sortTours('price', 'train')">Cheapest First</button>
+                                 <button class="secondary-btn small-btn" onclick="sortTours('duration', 'train')">Fastest</button>
+                            </div>
+                         </div>
+
+                         <!-- Recommendation Section -->
+                         <div id="train-recommendation" class="list-container hidden" style="margin-bottom:20px; border: 2px solid #fdcb6e; border-radius:10px; padding:10px; background:#fffbf0">
+                            <div id="rec-train-content"></div>
+                         </div>
+                         
+                        <div id="train-list" class="list-container" style="padding: 20px; height: 100%; overflow-y: auto; background: var(--bg-color);">
+                            <div style="text-align:center; padding: 50px; color:#aaa;">
+                                <i class="fas fa-train" style="font-size:4rem; opacity:0.2;"></i>
+                                <h3>Anywhere to Everywhere</h3>
+                                <p>Search your route to find trains</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FLIGHT SECTION -->
+            <section id="flight-section" class="tab-content hidden">
+                 <div class="section-container">
+                    <div class="glass-panel search-panel">
+                        <h3><i class="fas fa-plane"></i> Book a Flight</h3>
+                        <div class="search-controls">
+                            <div class="input-wrapper">
+                                <label>From</label>
+                                <select id="flight-src-select">
+                                    <option value="All">Anywhere</option>
+                                    <!-- Populated by JS -->
+                                </select>
+                            </div>
+                            <span class="arrow">⇄</span>
+                            <div class="input-wrapper">
+                                <label>To Destination</label>
+                                <select id="flight-dest-select">
+                                    <option value="All">Anywhere</option>
+                                    <!-- Populated by JS -->
+                                </select>
+                            </div>
+                            <div class="input-wrapper">
+                                <label>Date</label>
+                                <input type="date" id="flight-date" style="padding:10px; border-radius:8px; border:1px solid #ccc;">
+                            </div>
+                            <button id="load-flights-btn" class="primary-btn huge-btn">Search Flights</button>
+                        </div>
+                    </div>
+                    
+                    <div id="flight-visual" class="hidden glass-panel" style="height: 300px; margin-bottom: 20px; position:relative;">
+                        <h4 style="position:absolute; top:10px; left:20px; z-index:10;">Live Flight Preview</h4>
+                        <div id="plane-canvas" style="width:100%; height:100%;"></div>
+                    </div>
+
+                    <!-- Comparison & Sort Controls -->
+                     <div class="filter-bar glass-panel" style="padding:10px 20px; display:flex; justify-content:space-between; align-items:center; margin-bottom:15px">
+                        <span><i class="fas fa-filter"></i> Sort Results:</span>
+                        <div class="sort-options">
+                             <button class="secondary-btn small-btn" onclick="sortFlights('price')">Cheapest First</button>
+                             <button class="secondary-btn small-btn" onclick="sortFlights('duration')">Fastest</button>
+                        </div>
+                     </div>
+
+                     <!-- Recommendation Section -->
+                     <div id="flight-recommendation" class="list-container hidden" style="margin-bottom:20px; border: 2px solid #fdcb6e; border-radius:10px; padding:10px; background:#fffbf0">
+                        <h4 style="margin:5px 0; color:#e67e22"><i class="fas fa-star"></i> Travel Buddy Recommendation</h4>
+                        <div id="rec-flight-content"></div>
+                     </div>
+
+                    <div id="flight-list" class="list-container"></div>
+                </div>
+            </section>
+
+
+
+            <!-- GLOBAL SEARCH RESULTS SECTION -->
+            <section id="global-section" class="tab-content hidden">
+                 <div class="section-container">
+                    <div class="glass-panel">
+                        <h3><i class="fas fa-search"></i> Search Results</h3>
+                        <div id="global-search-list" class="list-container grid-view"></div>
+                    </div>
+                 </div>
+            </section>
+
+            <!-- FOOD SECTION -->
+            <section id="food-section" class="tab-content hidden">
+                 <div class="section-container">
+                    <div class="glass-panel search-panel">
+                        <h3><i class="fas fa-utensils"></i> Order Food on Train/Bus/Flight</h3>
+                        <div class="search-controls">
+                             <div class="input-wrapper">
+                                <label>Restaurant / Item</label>
+                                <input type="text" id="food-search-input" placeholder="e.g. Pizza, KFC" style="padding:10px; border-radius:8px; border:1px solid #ccc; width:200px;">
+                            </div>
+                            <button id="load-foods-btn" class="primary-btn huge-btn">Find Food</button>
+                        </div>
+                    </div>
+                    <div id="food-list" class="list-container grid-view"></div>
+                </div>
+            </section>
+            
+            <!-- HOTEL SECTION -->
+            <section id="hotel-section" class="tab-content hidden">
+                 <div class="section-container">
+                    <div class="glass-panel search-panel">
+                        <h3><i class="fas fa-hotel"></i> Find Hotels</h3>
+                        <div class="search-controls">
+                             <div class="input-wrapper">
+                                <label>Location</label>
+                                <select id="hotel-loc-select">
+                                    <option value="All">All Locations</option>
+                                    <!-- Populated by JS -->
+                                </select>
+                            </div>
+                            <div class="input-wrapper">
+                                <label>Check-in Date</label>
+                                <input type="date" id="hotel-date" style="padding:10px; border-radius:8px; border:1px solid #ccc;">
+                            </div>
+                            <button id="load-hotels-btn" class="primary-btn huge-btn">Find Hotels</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Hotel Visual Removed as requested -->
+
+                    <div id="hotel-list" class="list-container grid-view"></div>
+                </div>
+            </section>
+            
+            <!-- HISTORY SECTION -->
+            <section id="history-section" class="tab-content hidden">
+                <div class="section-container">
+                    <div class="glass-panel" style="position:relative;">
+                        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:20px;">
+                            <h2 style="color:#2d3436; margin:0"><i class="fas fa-history"></i> My Booking History</h2>
+                            <div style="text-align:right;">
+                                <button id="support-btn" class="secondary-btn small-btn" style="border-color:#e17055; color:#e17055;"><i class="fas fa-life-ring"></i> Need Help?</button>
+                                <div id="support-panel" class="hidden" style="margin-top:10px; background:#fffbf0; border:1px solid #fdcb6e; padding:15px; border-radius:8px; text-align:left; width:300px; box-shadow:0 4px 15px rgba(0,0,0,0.1); position:absolute; right:20px; z-index:100;">
+                                    <h4 style="margin-top:0"><i class="fas fa-headset"></i> Support Request</h4>
+                                    <select id="support-type" style="width:100%; margin-bottom:10px; padding:5px; border-radius:4px;">
+                                        <option value="missing_booking">Booking not showing in History</option>
+                                        <option value="stuck_payment">Money deducted but ticket not booked</option>
+                                    </select>
+                                    <input type="number" id="support-amount" placeholder="Amount Deducted (if applicable)" style="width:100%; margin-bottom:10px; padding:5px; border-radius:4px; display:none;">
+                                    <button id="submit-support-btn" class="primary-btn small-btn" style="width:100%">Submit Request</button>
+                                    <p id="support-msg" style="margin-bottom:0; font-size:0.8rem; color:#27ae60; display:none;"></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="history-list" class="list-container" style="position:relative; z-index:1;">
+                            <p>Loading history...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- PAYMENT MODAL -->
+        <div id="payment-modal" class="payment-modal hidden">
+            <div class="payment-content">
+                <div class="payment-header">
+                    <h3><i class="fas fa-lock"></i> Secure Payment</h3>
+                    <button class="close-btn" id="close-payment">&times;</button>
+                </div>
+                <div class="payment-body">
+                <div class="amount-display">
+                    <span class="amount-label">Total Amount</span>
+                    <span id="payment-amount-text">₹0</span>
+                </div>
+                
+                <div id="free-cancel-container" style="background:#e8f4f8; padding:15px; border-radius:8px; margin-bottom:20px; display:none; align-items:flex-start; gap:15px;">
+                    <input type="checkbox" id="free-cancel-check" style="width:20px; height:20px; margin-top:3px;">
+                    <div>
+                        <strong style="display:block; color:#0984e3;">Add Free Cancellation @ ₹50</strong>
+                        <small style="color:#636e72;">Get full refund upon cancellation. Recommended for waitlisted tickets.</small>
+                    </div>
+                </div>
+
+                <div class="payment-methods">
+                        <div class="payment-option selected" onclick="selectPayment(this, 'upi')">
+                            <div class="radio-circle"></div>
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>UPI (GPay / PhonePe)</span>
+                        </div>
+                        <div class="payment-option" onclick="selectPayment(this, 'card')">
+                            <div class="radio-circle"></div>
+                            <i class="fas fa-credit-card"></i>
+                            <span>Credit / Debit Card</span>
+                        </div>
+                        <div class="payment-option" onclick="selectPayment(this, 'netbanking')">
+                            <div class="radio-circle"></div>
+                            <i class="fas fa-landmark"></i>
+                            <span>Net Banking</span>
+                        </div>
+                        <div class="payment-option" onclick="selectPayment(this, 'wallet')">
+                            <div class="radio-circle"></div>
+                            <i class="fas fa-wallet"></i>
+                            <span>Travel Buddy Wallet (<span id="payment-wallet-bal">₹0</span>)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="payment-footer">
+                    <button id="confirm-pay-btn" class="pay-btn">
+                        <span>Pay Now</span>
+                        <div class="spinner"></div>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PROFILE MODAL -->
+        <div id="profile-modal" class="payment-modal hidden">
+            <div class="payment-content">
+                <div class="payment-header">
+                    <h3><i class="fas fa-user-circle"></i> My Profile</h3>
+                    <button class="close-btn" id="close-profile">&times;</button>
+                </div>
+                <div class="payment-body" style="text-align:center;">
+                    <div style="font-size:4rem; color:var(--primary-color);"><i class="fas fa-user-circle"></i></div>
+                    <h2 id="profile-name">User Name</h2>
+                    <p id="profile-email" style="color:#636e72">email@example.com</p>
+                    
+                    <div style="background:#f1f2f6; border-radius:10px; padding:20px; margin-top:20px;">
+                        <span style="display:block; color:#2d3436; font-weight:600;">Wallet Balance</span>
+                        <h1 style="color:#27ae60; margin:10px 0;" id="profile-wallet-bal">₹0.00</h1>
+                        <div style="display:flex; gap:10px; justify-content:center; margin-top:15px">
+                            <input type="number" id="add-wallet-amount" placeholder="Amount (₹)" style="padding:10px; border-radius:8px; border:1px solid #ccc; width:120px;">
+                            <button id="add-money-btn" class="primary-btn small-btn"><i class="fas fa-plus"></i> Add Money</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="3d_scene.js"></script>
+    <script src="scripts.js"></script>
+</body>
+</html>

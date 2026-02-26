@@ -1,0 +1,23 @@
+# Documentation and Walkthrough files
+Project_Documentation.*
+Travel_Buddy_Comprehensive_Documentation.*
+~$*
+*.docx
+*.md
+walkthrough*
+task*
+implementation_plan*
+
+# Test and Scripting files not part of core app
+export_doc*.py
+generate_word_doc.py
+verify_*.py
+test_*.py
+
+# Virtual Environments
+venv/
+.env
+
+# Python specific
+__pycache__/
+*.py[cod]

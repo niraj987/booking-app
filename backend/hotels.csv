@@ -1,0 +1,1501 @@
+id,name,location,price_per_night,rating
+h0,Novotel Suites Thiruvananthapuram,Thiruvananthapuram,18738,3.0
+h1,Taj Palace Bangalore,Bangalore,15260,3.2
+h2,Oyo Boutique Rajkot,Rajkot,11118,3.0
+h3,Oyo Resort Delhi,Delhi,11449,4.8
+h4,Lemon Tree Resort Howrah,Howrah,14272,4.5
+h5,Oberoi Palace Chandigarh,Chandigarh,12456,4.1
+h6,Marriott Palace Agra,Agra,15928,4.7
+h7,Novotel Palace Gangtok,Gangtok,6148,4.0
+h8,Oyo Boutique Salem,Salem,16024,3.1
+h9,ITC Resort Visakhapatnam,Visakhapatnam,17370,4.7
+h10,Marriott Boutique Chandigarh,Chandigarh,13697,4.0
+h11,Oberoi Grand Guwahati,Guwahati,5956,3.3
+h12,Radisson Grand Varanasi,Varanasi,19097,3.6
+h13,Taj Suites Ranchi,Ranchi,6748,4.1
+h14,Lemon Tree Premium Darjeeling,Darjeeling,9443,3.0
+h15,ITC Boutique Ghaziabad,Ghaziabad,3340,3.9
+h16,Treebo Boutique Ahmedabad,Ahmedabad,14061,4.8
+h17,Radisson Palace Raipur,Raipur,4708,4.7
+h18,FabHotels Premium Aligarh,Aligarh,15526,3.7
+h19,Marriott Suites Kota,Kota,12611,3.6
+h20,Taj Resort Srinagar,Srinagar,11635,3.9
+h21,Treebo Inn Jalandhar,Jalandhar,7317,4.5
+h22,Marriott Grand Amritsar,Amritsar,5753,4.2
+h23,Novotel Resort Coimbatore,Coimbatore,6074,4.8
+h24,Oyo Premium Agra,Agra,15004,4.5
+h25,Oyo Palace Faridabad,Faridabad,4231,3.7
+h26,Oyo Boutique Gurgaon,Gurgaon,10057,4.2
+h27,Oyo Palace Salem,Salem,1183,4.1
+h28,ITC Palace Manali,Manali,12161,4.1
+h29,Lemon Tree Suites Hyderabad,Hyderabad,4903,4.9
+h30,Oberoi Grand Varanasi,Varanasi,2623,3.2
+h31,Taj Palace Chandigarh,Chandigarh,6590,3.4
+h32,Marriott Premium Ghaziabad,Ghaziabad,6623,3.3
+h33,Marriott Suites Dhanbad,Dhanbad,16231,4.4
+h34,Radisson Boutique Coimbatore,Coimbatore,19180,4.4
+h35,Radisson Grand Allahabad,Allahabad,3769,4.9
+h36,Taj Resort Thane,Thane,8997,3.0
+h37,Treebo Palace Gurgaon,Gurgaon,7310,5.0
+h38,Radisson Boutique Gangtok,Gangtok,7766,3.3
+h39,Novotel Suites Mysore,Mysore,12514,3.7
+h40,Oyo Premium Lucknow,Lucknow,14741,4.8
+h41,Oberoi Grand Rajkot,Rajkot,13812,4.0
+h42,Taj Grand Goa,Goa,17483,4.6
+h43,Marriott Boutique Darjeeling,Darjeeling,6347,3.5
+h44,ITC Premium Srinagar,Srinagar,13585,3.6
+h45,Radisson Boutique Nagpur,Nagpur,15420,4.2
+h46,Taj Suites Thane,Thane,2865,4.2
+h47,Oberoi Inn Jabalpur,Jabalpur,11382,4.5
+h48,Radisson Resort Jalandhar,Jalandhar,6838,4.3
+h49,Oberoi Resort Jalandhar,Jalandhar,15521,4.8
+h50,Treebo Inn Indore,Indore,10086,3.9
+h51,FabHotels Grand Bhopal,Bhopal,4740,4.2
+h52,Oberoi Grand Thane,Thane,12468,3.3
+h53,ITC Grand Gangtok,Gangtok,9522,4.4
+h54,FabHotels Premium Jodhpur,Jodhpur,2976,3.4
+h55,Radisson Resort Chennai,Chennai,17223,3.3
+h56,Lemon Tree Suites Patna,Patna,2926,4.3
+h57,Oyo Inn Jaipur,Jaipur,16387,4.3
+h58,Novotel Grand Coimbatore,Coimbatore,4984,5.0
+h59,Novotel Suites Visakhapatnam,Visakhapatnam,7596,3.4
+h60,Marriott Palace Pune,Pune,11775,3.2
+h61,Radisson Palace Gurgaon,Gurgaon,4569,3.1
+h62,Taj Grand Delhi,Delhi,7831,3.4
+h63,FabHotels Palace Gangtok,Gangtok,10601,3.4
+h64,Oberoi Boutique Jabalpur,Jabalpur,16341,3.7
+h65,Radisson Inn Ranchi,Ranchi,5748,3.3
+h66,Novotel Resort Visakhapatnam,Visakhapatnam,19973,5.0
+h67,Oberoi Grand Kochi,Kochi,16595,3.2
+h68,Radisson Grand Indore,Indore,6395,4.6
+h69,Marriott Suites Ranchi,Ranchi,10603,3.3
+h70,Radisson Inn Navi Mumbai,Navi Mumbai,9025,4.8
+h71,Marriott Resort Rishikesh,Rishikesh,3824,4.4
+h72,Taj Inn Kochi,Kochi,7582,4.4
+h73,Lemon Tree Grand Ahmedabad,Ahmedabad,10012,3.9
+h74,FabHotels Premium Chennai,Chennai,17253,4.1
+h75,Novotel Suites Mysore,Mysore,12077,3.0
+h76,ITC Inn Raipur,Raipur,8986,4.1
+h77,ITC Inn Varanasi,Varanasi,19447,4.6
+h78,Oberoi Palace Ahmedabad,Ahmedabad,1273,3.1
+h79,Lemon Tree Premium Vadodara,Vadodara,5889,3.9
+h80,Lemon Tree Inn Agra,Agra,3029,4.7
+h81,Taj Palace Patna,Patna,19863,3.5
+h82,ITC Premium Varanasi,Varanasi,11774,4.9
+h83,Marriott Premium Salem,Salem,15771,4.0
+h84,FabHotels Resort Aligarh,Aligarh,8366,3.0
+h85,Novotel Inn Kanpur,Kanpur,19157,4.6
+h86,Marriott Boutique Amritsar,Amritsar,16153,3.3
+h87,Oberoi Boutique Howrah,Howrah,6078,3.5
+h88,Lemon Tree Boutique Gurgaon,Gurgaon,5983,3.5
+h89,Marriott Palace Ghaziabad,Ghaziabad,6173,3.5
+h90,ITC Premium Vadodara,Vadodara,10850,3.1
+h91,Novotel Premium Pune,Pune,10576,3.9
+h92,Novotel Premium Ahmedabad,Ahmedabad,17462,3.5
+h93,Lemon Tree Resort Raipur,Raipur,15095,3.0
+h94,Oberoi Premium Howrah,Howrah,17490,4.5
+h95,Oberoi Premium Jodhpur,Jodhpur,1756,4.9
+h96,Taj Inn Ahmedabad,Ahmedabad,7643,3.5
+h97,FabHotels Suites Kanpur,Kanpur,15797,4.3
+h98,ITC Resort Varanasi,Varanasi,18542,3.3
+h99,Novotel Suites Ludhiana,Ludhiana,16175,3.7
+h100,Radisson Boutique Jodhpur,Jodhpur,7894,3.2
+h101,Treebo Premium Rajkot,Rajkot,10841,3.4
+h102,Taj Boutique Amritsar,Amritsar,12011,4.1
+h103,Taj Boutique Nashik,Nashik,19031,3.4
+h104,Taj Inn Chennai,Chennai,4664,4.8
+h105,ITC Resort Pune,Pune,16790,4.1
+h106,Taj Suites Agra,Agra,9510,4.3
+h107,Taj Grand Rishikesh,Rishikesh,17136,4.2
+h108,Treebo Grand Jodhpur,Jodhpur,4370,3.8
+h109,Oyo Palace Ghaziabad,Ghaziabad,14357,3.1
+h110,Lemon Tree Resort Allahabad,Allahabad,2644,4.0
+h111,Novotel Resort Jodhpur,Jodhpur,10363,3.1
+h112,Radisson Suites Shimla,Shimla,16747,4.0
+h113,ITC Boutique Visakhapatnam,Visakhapatnam,7706,4.1
+h114,Taj Premium Kanpur,Kanpur,1312,4.0
+h115,Oberoi Resort Pune,Pune,5250,3.8
+h116,Oyo Inn Ghaziabad,Ghaziabad,3728,3.1
+h117,FabHotels Premium Nagpur,Nagpur,7232,3.2
+h118,FabHotels Suites Chennai,Chennai,17677,3.5
+h119,FabHotels Grand Rishikesh,Rishikesh,3673,4.6
+h120,Taj Grand Jodhpur,Jodhpur,8273,4.6
+h121,Marriott Resort Goa,Goa,5565,4.0
+h122,Radisson Grand Kochi,Kochi,14503,4.8
+h123,Oyo Grand Guwahati,Guwahati,10745,3.7
+h124,Oyo Boutique Bhubaneswar,Bhubaneswar,1130,4.4
+h125,ITC Palace Coimbatore,Coimbatore,12173,3.8
+h126,Taj Inn Ahmedabad,Ahmedabad,18097,3.1
+h127,Oyo Boutique Bangalore,Bangalore,15325,3.4
+h128,Novotel Inn Raipur,Raipur,17491,4.8
+h129,Taj Inn Howrah,Howrah,2966,3.9
+h130,Lemon Tree Grand Faridabad,Faridabad,5519,4.2
+h131,Lemon Tree Boutique Jaipur,Jaipur,6304,4.9
+h132,FabHotels Resort Jodhpur,Jodhpur,19429,3.9
+h133,Novotel Inn Darjeeling,Darjeeling,7914,3.4
+h134,Treebo Suites Ahmedabad,Ahmedabad,6970,4.0
+h135,Novotel Palace Coimbatore,Coimbatore,5262,3.0
+h136,Oyo Suites Manali,Manali,14019,4.2
+h137,Marriott Premium Allahabad,Allahabad,19802,4.0
+h138,Oberoi Palace Lucknow,Lucknow,16339,4.9
+h139,Oyo Suites Vijayawada,Vijayawada,1948,3.5
+h140,Oyo Suites Mumbai,Mumbai,17130,4.2
+h141,Marriott Palace Shimla,Shimla,10032,3.1
+h142,Oyo Resort Madurai,Madurai,1527,3.1
+h143,Marriott Resort Coimbatore,Coimbatore,14864,3.2
+h144,Lemon Tree Resort Rajkot,Rajkot,4649,3.4
+h145,Oberoi Premium Guwahati,Guwahati,10920,3.7
+h146,Treebo Resort Ghaziabad,Ghaziabad,1361,3.9
+h147,Treebo Boutique Kanpur,Kanpur,14258,4.0
+h148,FabHotels Boutique Raipur,Raipur,4592,3.8
+h149,Lemon Tree Grand Shimla,Shimla,16197,4.4
+h150,Oberoi Boutique Nashik,Nashik,18963,3.0
+h151,ITC Grand Rajkot,Rajkot,7042,4.7
+h152,Taj Resort Faridabad,Faridabad,15266,4.2
+h153,Marriott Suites Ghaziabad,Ghaziabad,3738,3.8
+h154,Taj Inn Mumbai,Mumbai,15816,3.5
+h155,Oberoi Inn Faridabad,Faridabad,7275,4.9
+h156,FabHotels Grand Shimla,Shimla,11804,4.5
+h157,Novotel Palace Kanpur,Kanpur,12228,3.8
+h158,Treebo Suites Meerut,Meerut,7582,4.4
+h159,Lemon Tree Boutique Mumbai,Mumbai,18880,3.0
+h160,Oberoi Boutique Jaipur,Jaipur,11337,4.0
+h161,Lemon Tree Palace Ranchi,Ranchi,2165,3.5
+h162,Oberoi Boutique Ludhiana,Ludhiana,5604,3.2
+h163,FabHotels Palace Ranchi,Ranchi,11711,4.5
+h164,Oyo Suites Ranchi,Ranchi,6521,3.2
+h165,Radisson Boutique Rishikesh,Rishikesh,6295,3.3
+h166,FabHotels Inn Haridwar,Haridwar,11212,3.0
+h167,Oberoi Premium Vijayawada,Vijayawada,1050,5.0
+h168,Taj Boutique Kochi,Kochi,10795,3.7
+h169,ITC Resort Mysore,Mysore,6659,3.8
+h170,Radisson Palace Vijayawada,Vijayawada,2910,3.8
+h171,Taj Suites Mysore,Mysore,13904,3.1
+h172,Radisson Palace Srinagar,Srinagar,15895,3.4
+h173,FabHotels Boutique Thane,Thane,5553,3.1
+h174,ITC Palace Solapur,Solapur,9130,3.3
+h175,Oyo Premium Indore,Indore,12762,4.6
+h176,FabHotels Grand Gangtok,Gangtok,19034,4.6
+h177,Novotel Boutique Chandigarh,Chandigarh,14667,3.4
+h178,Novotel Inn Jabalpur,Jabalpur,17012,3.3
+h179,Marriott Inn Solapur,Solapur,3400,3.5
+h180,Taj Palace Coimbatore,Coimbatore,2572,4.2
+h181,Novotel Suites Vadodara,Vadodara,5844,4.7
+h182,Marriott Suites Nagpur,Nagpur,8145,4.7
+h183,Treebo Premium Lucknow,Lucknow,15356,4.3
+h184,Oberoi Inn Thane,Thane,13143,3.6
+h185,Novotel Premium Allahabad,Allahabad,10205,3.4
+h186,Marriott Resort Bangalore,Bangalore,16025,4.7
+h187,Novotel Suites Allahabad,Allahabad,19635,4.8
+h188,Novotel Palace Kochi,Kochi,1594,4.0
+h189,Treebo Palace Navi Mumbai,Navi Mumbai,5798,4.0
+h190,Oberoi Premium Rajkot,Rajkot,2866,3.8
+h191,Taj Grand Kanpur,Kanpur,14392,3.4
+h192,Oberoi Resort Ahmedabad,Ahmedabad,13549,4.8
+h193,Oberoi Premium Patna,Patna,19591,3.3
+h194,Taj Boutique Dhanbad,Dhanbad,18662,3.3
+h195,FabHotels Resort Rajkot,Rajkot,12435,4.0
+h196,Novotel Premium Solapur,Solapur,4785,3.2
+h197,Novotel Boutique Hyderabad,Hyderabad,2273,3.6
+h198,Treebo Grand Chennai,Chennai,11776,3.5
+h199,Oberoi Premium Pune,Pune,4137,3.1
+h200,Treebo Grand Pune,Pune,6437,4.5
+h201,FabHotels Premium Jabalpur,Jabalpur,6933,3.9
+h202,Taj Boutique Thane,Thane,18249,3.5
+h203,Lemon Tree Grand Solapur,Solapur,16102,3.2
+h204,Taj Suites Haridwar,Haridwar,7111,4.9
+h205,Marriott Suites Mumbai,Mumbai,9139,4.6
+h206,Lemon Tree Boutique Visakhapatnam,Visakhapatnam,18256,3.7
+h207,Taj Premium Jalandhar,Jalandhar,1573,4.0
+h208,Oyo Resort Navi Mumbai,Navi Mumbai,5544,4.4
+h209,Marriott Inn Ranchi,Ranchi,5420,3.8
+h210,Radisson Inn Faridabad,Faridabad,3284,3.3
+h211,Taj Suites Delhi,Delhi,16984,4.3
+h212,Radisson Inn Amritsar,Amritsar,14009,4.3
+h213,Radisson Boutique Goa,Goa,9063,4.7
+h214,ITC Resort Thiruvananthapuram,Thiruvananthapuram,6999,3.5
+h215,Taj Palace Patna,Patna,18503,3.9
+h216,Radisson Palace Chandigarh,Chandigarh,14380,4.5
+h217,Oberoi Resort Vijayawada,Vijayawada,6869,4.7
+h218,Oyo Grand Shimla,Shimla,13169,4.1
+h219,Novotel Palace Bhubaneswar,Bhubaneswar,14602,3.5
+h220,Lemon Tree Resort Goa,Goa,3615,4.3
+h221,ITC Premium Gwalior,Gwalior,14735,3.5
+h222,ITC Premium Mysore,Mysore,1339,3.6
+h223,Oberoi Grand Jalandhar,Jalandhar,16781,3.3
+h224,Treebo Grand Vijayawada,Vijayawada,17776,3.7
+h225,Lemon Tree Palace Ghaziabad,Ghaziabad,18173,4.8
+h226,Marriott Premium Gwalior,Gwalior,15391,4.8
+h227,Novotel Inn Solapur,Solapur,3752,3.9
+h228,FabHotels Inn Kanpur,Kanpur,6013,4.4
+h229,ITC Suites Gurgaon,Gurgaon,12197,4.3
+h230,Marriott Resort Bhubaneswar,Bhubaneswar,3323,3.5
+h231,Novotel Grand Solapur,Solapur,9784,4.9
+h232,ITC Suites Goa,Goa,5157,4.9
+h233,Radisson Premium Mumbai,Mumbai,15463,5.0
+h234,Lemon Tree Boutique Thane,Thane,14683,3.9
+h235,Marriott Palace Amritsar,Amritsar,1066,3.4
+h236,Oberoi Resort Varanasi,Varanasi,11963,4.4
+h237,Novotel Premium Bhopal,Bhopal,9153,3.0
+h238,Oyo Resort Mumbai,Mumbai,19994,3.9
+h239,Marriott Boutique Srinagar,Srinagar,6994,3.7
+h240,FabHotels Palace Haridwar,Haridwar,9841,4.4
+h241,FabHotels Resort Vijayawada,Vijayawada,14423,3.4
+h242,Treebo Resort Mumbai,Mumbai,9954,4.2
+h243,ITC Inn Bhopal,Bhopal,11265,3.4
+h244,Novotel Premium Thane,Thane,15862,4.6
+h245,Oyo Inn Jabalpur,Jabalpur,6946,4.2
+h246,Marriott Suites Vijayawada,Vijayawada,17641,4.2
+h247,Oberoi Resort Bhopal,Bhopal,13528,3.3
+h248,Lemon Tree Grand Madurai,Madurai,8588,3.1
+h249,Radisson Resort Darjeeling,Darjeeling,14590,3.9
+h250,FabHotels Resort Kota,Kota,4453,3.1
+h251,Taj Inn Dhanbad,Dhanbad,8957,4.4
+h252,FabHotels Inn Ludhiana,Ludhiana,4628,4.3
+h253,ITC Resort Navi Mumbai,Navi Mumbai,18083,3.9
+h254,Treebo Inn Coimbatore,Coimbatore,10766,3.1
+h255,Novotel Palace Madurai,Madurai,12642,3.9
+h256,Treebo Palace Mysore,Mysore,13922,4.8
+h257,Radisson Palace Faridabad,Faridabad,13041,4.6
+h258,Treebo Inn Aligarh,Aligarh,5945,4.8
+h259,Lemon Tree Boutique Solapur,Solapur,15020,3.2
+h260,Oyo Boutique Navi Mumbai,Navi Mumbai,3969,3.1
+h261,Lemon Tree Boutique Patna,Patna,19317,3.6
+h262,ITC Inn Ahmedabad,Ahmedabad,2779,4.7
+h263,Oyo Boutique Coimbatore,Coimbatore,1470,3.4
+h264,Lemon Tree Palace Shimla,Shimla,17650,3.2
+h265,Marriott Resort Ranchi,Ranchi,2494,3.3
+h266,Treebo Grand Kota,Kota,13827,3.1
+h267,Novotel Suites Shimla,Shimla,11598,5.0
+h268,FabHotels Suites Guwahati,Guwahati,17846,5.0
+h269,ITC Premium Faridabad,Faridabad,8115,4.0
+h270,Taj Inn Aligarh,Aligarh,12974,4.4
+h271,Novotel Suites Salem,Salem,15937,4.5
+h272,Lemon Tree Inn Jodhpur,Jodhpur,12526,4.8
+h273,Taj Suites Meerut,Meerut,9399,4.4
+h274,ITC Boutique Bhubaneswar,Bhubaneswar,15562,3.5
+h275,Radisson Suites Vijayawada,Vijayawada,19475,3.6
+h276,ITC Grand Srinagar,Srinagar,5912,3.6
+h277,Taj Premium Amritsar,Amritsar,7008,4.2
+h278,Taj Inn Haridwar,Haridwar,4605,5.0
+h279,FabHotels Resort Patna,Patna,1887,3.6
+h280,Novotel Grand Meerut,Meerut,17308,3.0
+h281,Radisson Grand Howrah,Howrah,12725,4.6
+h282,Lemon Tree Resort Thiruvananthapuram,Thiruvananthapuram,4357,3.4
+h283,Taj Premium Solapur,Solapur,8782,4.4
+h284,Radisson Grand Meerut,Meerut,13649,3.6
+h285,Radisson Palace Jaipur,Jaipur,8276,3.6
+h286,Marriott Boutique Aurangabad,Aurangabad,17982,4.9
+h287,Radisson Suites Patna,Patna,1029,4.8
+h288,Lemon Tree Grand Srinagar,Srinagar,11086,3.5
+h289,Oyo Palace Raipur,Raipur,2588,3.1
+h290,Oberoi Inn Navi Mumbai,Navi Mumbai,18950,4.5
+h291,FabHotels Palace Gangtok,Gangtok,1944,3.8
+h292,Oberoi Premium Visakhapatnam,Visakhapatnam,7535,3.8
+h293,Oyo Grand Pune,Pune,8470,3.6
+h294,Lemon Tree Premium Ahmedabad,Ahmedabad,13959,4.9
+h295,Novotel Suites Ghaziabad,Ghaziabad,9200,4.2
+h296,Marriott Grand Gwalior,Gwalior,15487,4.9
+h297,ITC Premium Solapur,Solapur,19141,4.7
+h298,Radisson Inn Dhanbad,Dhanbad,16228,3.4
+h299,Novotel Suites Patna,Patna,19309,4.4
+h300,ITC Grand Vadodara,Vadodara,7678,4.1
+h301,Lemon Tree Premium Kanpur,Kanpur,1741,4.5
+h302,Novotel Palace Bhopal,Bhopal,14448,3.2
+h303,FabHotels Suites Aligarh,Aligarh,2598,3.6
+h304,ITC Palace Guwahati,Guwahati,16072,4.5
+h305,Lemon Tree Resort Bhubaneswar,Bhubaneswar,6410,4.8
+h306,Treebo Inn Kota,Kota,5924,4.4
+h307,Treebo Suites Chandigarh,Chandigarh,11321,3.3
+h308,FabHotels Premium Kanpur,Kanpur,18332,4.7
+h309,FabHotels Grand Agra,Agra,4358,3.9
+h310,Oyo Inn Raipur,Raipur,10210,3.6
+h311,Taj Resort Howrah,Howrah,4673,4.7
+h312,Novotel Inn Bhopal,Bhopal,7305,4.5
+h313,FabHotels Suites Vijayawada,Vijayawada,14169,3.6
+h314,Radisson Premium Delhi,Delhi,8322,3.4
+h315,Treebo Resort Howrah,Howrah,14403,3.3
+h316,ITC Grand Howrah,Howrah,18966,4.7
+h317,Novotel Grand Bhubaneswar,Bhubaneswar,7706,3.0
+h318,Lemon Tree Inn Jalandhar,Jalandhar,2071,3.2
+h319,Treebo Palace Madurai,Madurai,7176,3.3
+h320,Lemon Tree Premium Mysore,Mysore,13913,3.3
+h321,Novotel Palace Bhopal,Bhopal,6384,3.2
+h322,Radisson Resort Nashik,Nashik,2268,3.9
+h323,Oyo Suites Allahabad,Allahabad,8925,4.3
+h324,ITC Boutique Jaipur,Jaipur,18773,4.3
+h325,ITC Resort Thiruvananthapuram,Thiruvananthapuram,15869,3.7
+h326,Novotel Palace Aurangabad,Aurangabad,15724,3.7
+h327,Taj Premium Bhubaneswar,Bhubaneswar,18012,4.3
+h328,Marriott Resort Rishikesh,Rishikesh,9713,4.7
+h329,Lemon Tree Grand Vadodara,Vadodara,14864,4.4
+h330,Treebo Grand Kochi,Kochi,2403,4.4
+h331,Taj Premium Darjeeling,Darjeeling,8697,4.7
+h332,Taj Boutique Thane,Thane,12610,3.8
+h333,Oyo Boutique Thane,Thane,2304,4.5
+h334,Oberoi Grand Aligarh,Aligarh,3059,3.3
+h335,Taj Grand Darjeeling,Darjeeling,4813,4.0
+h336,Oyo Suites Haridwar,Haridwar,18712,3.3
+h337,ITC Grand Varanasi,Varanasi,4294,4.2
+h338,Treebo Resort Hyderabad,Hyderabad,3381,3.5
+h339,FabHotels Resort Dhanbad,Dhanbad,16598,4.6
+h340,Oberoi Boutique Raipur,Raipur,14321,4.2
+h341,Taj Palace Kanpur,Kanpur,7149,4.2
+h342,Treebo Suites Jaipur,Jaipur,13087,4.3
+h343,Novotel Suites Aurangabad,Aurangabad,7183,4.9
+h344,Marriott Resort Gangtok,Gangtok,5449,3.9
+h345,FabHotels Boutique Allahabad,Allahabad,8940,4.1
+h346,Novotel Inn Rishikesh,Rishikesh,14434,3.9
+h347,Radisson Palace Meerut,Meerut,5947,4.4
+h348,Radisson Resort Faridabad,Faridabad,13335,3.3
+h349,Taj Resort Gangtok,Gangtok,12092,4.0
+h350,ITC Premium Mysore,Mysore,18896,3.4
+h351,ITC Boutique Howrah,Howrah,16537,4.4
+h352,ITC Premium Chennai,Chennai,9039,4.6
+h353,Treebo Palace Gangtok,Gangtok,8117,3.1
+h354,Marriott Resort Delhi,Delhi,12671,3.8
+h355,Novotel Resort Gangtok,Gangtok,17346,3.1
+h356,Taj Premium Agra,Agra,8012,3.1
+h357,Oyo Palace Salem,Salem,5642,4.3
+h358,Treebo Suites Solapur,Solapur,17843,4.0
+h359,Lemon Tree Premium Allahabad,Allahabad,10189,3.9
+h360,FabHotels Suites Bhubaneswar,Bhubaneswar,5164,4.7
+h361,Novotel Suites Nagpur,Nagpur,1146,4.8
+h362,Taj Inn Madurai,Madurai,18127,4.2
+h363,Radisson Boutique Mumbai,Mumbai,12064,3.2
+h364,ITC Boutique Agra,Agra,13248,3.4
+h365,Marriott Grand Dhanbad,Dhanbad,4319,3.4
+h366,Treebo Premium Howrah,Howrah,10510,3.2
+h367,Taj Boutique Kanpur,Kanpur,11611,4.8
+h368,Lemon Tree Suites Darjeeling,Darjeeling,14309,4.4
+h369,Lemon Tree Grand Jodhpur,Jodhpur,1863,3.5
+h370,Taj Resort Thiruvananthapuram,Thiruvananthapuram,2486,4.6
+h371,ITC Suites Patna,Patna,10838,4.1
+h372,Lemon Tree Palace Visakhapatnam,Visakhapatnam,14677,3.1
+h373,Oberoi Inn Jalandhar,Jalandhar,11749,4.8
+h374,Novotel Boutique Rishikesh,Rishikesh,14096,4.3
+h375,Novotel Inn Jaipur,Jaipur,3203,3.7
+h376,Taj Suites Aurangabad,Aurangabad,8552,4.5
+h377,Marriott Resort Jodhpur,Jodhpur,4356,3.5
+h378,Lemon Tree Resort Solapur,Solapur,4763,4.4
+h379,ITC Premium Visakhapatnam,Visakhapatnam,15404,4.8
+h380,Novotel Inn Ahmedabad,Ahmedabad,17314,4.7
+h381,Taj Resort Lucknow,Lucknow,19596,3.7
+h382,Novotel Resort Kanpur,Kanpur,2612,4.3
+h383,ITC Palace Madurai,Madurai,1355,3.9
+h384,Radisson Grand Jaipur,Jaipur,16009,4.2
+h385,Radisson Inn Indore,Indore,15121,4.3
+h386,Treebo Resort Lucknow,Lucknow,1324,3.3
+h387,Marriott Grand Amritsar,Amritsar,9297,4.0
+h388,Lemon Tree Resort Meerut,Meerut,5702,4.2
+h389,Taj Inn Coimbatore,Coimbatore,9292,4.9
+h390,Novotel Boutique Patna,Patna,16895,4.5
+h391,Marriott Boutique Guwahati,Guwahati,14508,3.1
+h392,Oyo Premium Faridabad,Faridabad,4681,4.5
+h393,Lemon Tree Palace Bhopal,Bhopal,9161,4.7
+h394,FabHotels Premium Patna,Patna,15163,4.9
+h395,FabHotels Resort Goa,Goa,4898,4.8
+h396,Taj Inn Chennai,Chennai,8105,3.8
+h397,FabHotels Grand Thane,Thane,16809,4.4
+h398,ITC Palace Varanasi,Varanasi,2243,3.1
+h399,Taj Boutique Goa,Goa,9518,3.9
+h400,Marriott Premium Raipur,Raipur,15685,3.9
+h401,FabHotels Palace Gwalior,Gwalior,4563,3.3
+h402,Radisson Palace Srinagar,Srinagar,18627,3.1
+h403,Oberoi Palace Agra,Agra,3162,3.5
+h404,Novotel Resort Mysore,Mysore,17049,3.8
+h405,Taj Boutique Solapur,Solapur,15967,4.6
+h406,Novotel Suites Pune,Pune,18632,4.9
+h407,Oberoi Palace Guwahati,Guwahati,5472,3.5
+h408,Lemon Tree Inn Shimla,Shimla,17532,3.5
+h409,Novotel Boutique Howrah,Howrah,12462,4.1
+h410,Novotel Palace Goa,Goa,9822,4.0
+h411,Marriott Premium Aligarh,Aligarh,19604,3.8
+h412,Oyo Inn Madurai,Madurai,15280,3.9
+h413,FabHotels Suites Madurai,Madurai,8799,4.3
+h414,Lemon Tree Palace Thane,Thane,15326,3.8
+h415,Radisson Premium Haridwar,Haridwar,15319,4.0
+h416,Oberoi Boutique Coimbatore,Coimbatore,11255,3.7
+h417,ITC Palace Gangtok,Gangtok,18772,4.3
+h418,Oberoi Grand Kochi,Kochi,10164,4.8
+h419,Oyo Resort Navi Mumbai,Navi Mumbai,17976,3.4
+h420,Oberoi Premium Nagpur,Nagpur,8770,4.6
+h421,Radisson Resort Darjeeling,Darjeeling,9389,3.8
+h422,Lemon Tree Boutique Ghaziabad,Ghaziabad,7711,4.4
+h423,Treebo Boutique Aurangabad,Aurangabad,12246,3.4
+h424,Lemon Tree Inn Vijayawada,Vijayawada,12500,4.8
+h425,Marriott Boutique Aligarh,Aligarh,8838,3.3
+h426,Novotel Boutique Jabalpur,Jabalpur,13923,3.9
+h427,Treebo Boutique Guwahati,Guwahati,17367,4.0
+h428,Oberoi Premium Darjeeling,Darjeeling,14333,3.5
+h429,Oyo Palace Manali,Manali,10147,3.1
+h430,ITC Inn Kochi,Kochi,3541,3.1
+h431,Marriott Premium Nagpur,Nagpur,2731,3.7
+h432,ITC Palace Kochi,Kochi,9349,3.8
+h433,ITC Suites Gwalior,Gwalior,3005,3.4
+h434,FabHotels Palace Lucknow,Lucknow,11004,5.0
+h435,Taj Boutique Kolkata,Kolkata,8049,4.8
+h436,Marriott Inn Hyderabad,Hyderabad,12947,3.4
+h437,ITC Inn Lucknow,Lucknow,3381,3.1
+h438,Radisson Grand Visakhapatnam,Visakhapatnam,4369,3.7
+h439,ITC Palace Goa,Goa,16937,4.5
+h440,Marriott Premium Ludhiana,Ludhiana,7060,3.9
+h441,FabHotels Palace Haridwar,Haridwar,1379,3.4
+h442,Novotel Premium Salem,Salem,10037,4.7
+h443,Lemon Tree Resort Ludhiana,Ludhiana,11527,3.2
+h444,Oberoi Suites Jaipur,Jaipur,15764,4.4
+h445,Treebo Boutique Chennai,Chennai,8507,3.8
+h446,FabHotels Palace Patna,Patna,9017,4.4
+h447,Oyo Grand Bhubaneswar,Bhubaneswar,17771,3.2
+h448,ITC Grand Navi Mumbai,Navi Mumbai,7574,4.3
+h449,Radisson Boutique Thane,Thane,8075,3.4
+h450,Treebo Resort Allahabad,Allahabad,8388,4.4
+h451,Treebo Grand Hyderabad,Hyderabad,10989,3.3
+h452,Oyo Boutique Aligarh,Aligarh,17055,3.8
+h453,Taj Premium Howrah,Howrah,5190,4.8
+h454,Oyo Suites Ludhiana,Ludhiana,2458,3.7
+h455,FabHotels Inn Pune,Pune,7389,3.2
+h456,Radisson Resort Indore,Indore,15689,3.8
+h457,Treebo Suites Goa,Goa,8170,4.2
+h458,Treebo Palace Meerut,Meerut,3939,3.5
+h459,Lemon Tree Palace Lucknow,Lucknow,2067,3.5
+h460,Oberoi Inn Kochi,Kochi,15224,3.1
+h461,Treebo Palace Thane,Thane,6755,4.8
+h462,FabHotels Grand Hyderabad,Hyderabad,14610,3.2
+h463,Oyo Resort Pune,Pune,4136,3.2
+h464,ITC Grand Allahabad,Allahabad,9670,3.2
+h465,Oberoi Suites Srinagar,Srinagar,7047,3.7
+h466,Treebo Resort Ghaziabad,Ghaziabad,7807,3.1
+h467,Radisson Resort Shimla,Shimla,9702,4.6
+h468,Taj Suites Vadodara,Vadodara,17286,4.3
+h469,Lemon Tree Resort Guwahati,Guwahati,15417,3.2
+h470,Lemon Tree Palace Vadodara,Vadodara,18119,5.0
+h471,Oyo Resort Aligarh,Aligarh,16897,4.2
+h472,Marriott Palace Howrah,Howrah,7402,5.0
+h473,ITC Premium Darjeeling,Darjeeling,4001,4.8
+h474,Lemon Tree Suites Navi Mumbai,Navi Mumbai,8626,4.7
+h475,Oyo Resort Vijayawada,Vijayawada,13863,3.1
+h476,Oberoi Inn Salem,Salem,14036,5.0
+h477,Novotel Resort Darjeeling,Darjeeling,1635,4.0
+h478,Taj Suites Ghaziabad,Ghaziabad,11379,4.8
+h479,Lemon Tree Premium Aligarh,Aligarh,15621,3.7
+h480,Lemon Tree Inn Darjeeling,Darjeeling,18166,4.1
+h481,Treebo Resort Ahmedabad,Ahmedabad,11729,3.1
+h482,ITC Resort Srinagar,Srinagar,11811,3.4
+h483,Marriott Grand Mumbai,Mumbai,9857,4.9
+h484,FabHotels Premium Indore,Indore,17161,4.3
+h485,ITC Suites Salem,Salem,18382,3.4
+h486,ITC Grand Ghaziabad,Ghaziabad,16715,3.0
+h487,Oberoi Suites Jodhpur,Jodhpur,12928,3.2
+h488,Treebo Palace Hyderabad,Hyderabad,16059,4.7
+h489,Lemon Tree Grand Darjeeling,Darjeeling,15209,4.5
+h490,ITC Grand Indore,Indore,5116,4.0
+h491,Radisson Resort Gurgaon,Gurgaon,13829,4.5
+h492,Treebo Suites Varanasi,Varanasi,12570,4.5
+h493,Treebo Palace Jaipur,Jaipur,6073,4.0
+h494,Treebo Inn Haridwar,Haridwar,2557,4.5
+h495,FabHotels Premium Mysore,Mysore,10482,4.1
+h496,Novotel Grand Coimbatore,Coimbatore,2442,4.7
+h497,FabHotels Grand Kota,Kota,11933,4.4
+h498,ITC Suites Navi Mumbai,Navi Mumbai,13096,4.2
+h499,Lemon Tree Boutique Jaipur,Jaipur,6870,4.0
+h500,FabHotels Resort Kolkata,Kolkata,16717,3.3
+h501,FabHotels Boutique Nagpur,Nagpur,5492,4.1
+h502,Oberoi Grand Coimbatore,Coimbatore,10931,5.0
+h503,Treebo Boutique Thane,Thane,11397,3.5
+h504,Oyo Suites Kanpur,Kanpur,15057,4.3
+h505,ITC Inn Jalandhar,Jalandhar,14989,3.5
+h506,Oberoi Suites Gurgaon,Gurgaon,12089,4.7
+h507,Marriott Grand Chandigarh,Chandigarh,8004,3.9
+h508,Lemon Tree Inn Kanpur,Kanpur,17236,4.9
+h509,Marriott Inn Bangalore,Bangalore,19763,3.7
+h510,Lemon Tree Inn Manali,Manali,10822,3.4
+h511,Oberoi Resort Allahabad,Allahabad,11149,3.3
+h512,Taj Inn Madurai,Madurai,14120,3.7
+h513,ITC Palace Howrah,Howrah,18623,4.7
+h514,Treebo Boutique Indore,Indore,2943,3.5
+h515,Oberoi Premium Ludhiana,Ludhiana,12913,4.0
+h516,Radisson Resort Mumbai,Mumbai,1915,4.4
+h517,Radisson Inn Guwahati,Guwahati,5028,4.6
+h518,Marriott Premium Ludhiana,Ludhiana,13517,4.7
+h519,Taj Palace Jodhpur,Jodhpur,13711,3.9
+h520,Treebo Resort Guwahati,Guwahati,4302,3.7
+h521,Treebo Premium Goa,Goa,6024,4.9
+h522,FabHotels Grand Visakhapatnam,Visakhapatnam,11615,4.7
+h523,Taj Suites Jaipur,Jaipur,9116,4.0
+h524,Novotel Premium Kolkata,Kolkata,10342,3.8
+h525,Lemon Tree Grand Rajkot,Rajkot,9108,3.7
+h526,Lemon Tree Grand Darjeeling,Darjeeling,15143,3.2
+h527,Treebo Resort Coimbatore,Coimbatore,9314,3.7
+h528,Oberoi Premium Mysore,Mysore,18438,3.5
+h529,Taj Palace Darjeeling,Darjeeling,2251,4.5
+h530,Oyo Grand Shimla,Shimla,19750,4.5
+h531,Marriott Inn Bhubaneswar,Bhubaneswar,5545,4.2
+h532,Lemon Tree Inn Kolkata,Kolkata,14470,4.4
+h533,Marriott Palace Lucknow,Lucknow,11527,4.3
+h534,Marriott Premium Solapur,Solapur,11894,4.9
+h535,ITC Inn Mumbai,Mumbai,11224,4.5
+h536,Novotel Palace Salem,Salem,17656,4.8
+h537,Marriott Inn Haridwar,Haridwar,19527,4.1
+h538,Taj Suites Allahabad,Allahabad,16074,3.7
+h539,FabHotels Grand Kanpur,Kanpur,5674,3.8
+h540,Taj Boutique Mumbai,Mumbai,7978,3.3
+h541,Novotel Resort Amritsar,Amritsar,15180,4.5
+h542,Taj Suites Madurai,Madurai,15671,4.6
+h543,Novotel Inn Darjeeling,Darjeeling,19555,3.0
+h544,Marriott Palace Vadodara,Vadodara,4971,4.9
+h545,Radisson Palace Pune,Pune,16392,5.0
+h546,Novotel Palace Bhubaneswar,Bhubaneswar,17629,4.9
+h547,FabHotels Inn Coimbatore,Coimbatore,19419,3.4
+h548,Taj Resort Rajkot,Rajkot,19907,4.9
+h549,FabHotels Suites Manali,Manali,3120,3.9
+h550,Novotel Palace Bhubaneswar,Bhubaneswar,13908,4.8
+h551,Marriott Inn Jabalpur,Jabalpur,7327,4.6
+h552,FabHotels Premium Vijayawada,Vijayawada,14777,3.7
+h553,Marriott Boutique Gurgaon,Gurgaon,7988,4.9
+h554,Radisson Inn Amritsar,Amritsar,5469,4.4
+h555,Lemon Tree Inn Howrah,Howrah,5464,4.8
+h556,Lemon Tree Inn Meerut,Meerut,9362,5.0
+h557,Oberoi Premium Thiruvananthapuram,Thiruvananthapuram,14327,3.7
+h558,Treebo Premium Jabalpur,Jabalpur,8871,4.3
+h559,Radisson Inn Hyderabad,Hyderabad,3142,4.7
+h560,Treebo Palace Guwahati,Guwahati,2110,3.4
+h561,ITC Grand Aligarh,Aligarh,14766,4.6
+h562,FabHotels Grand Dhanbad,Dhanbad,10469,4.1
+h563,Novotel Premium Gangtok,Gangtok,19997,3.5
+h564,Taj Grand Salem,Salem,14787,3.8
+h565,Lemon Tree Suites Rishikesh,Rishikesh,11612,3.4
+h566,Marriott Resort Guwahati,Guwahati,17517,3.5
+h567,Oyo Grand Ahmedabad,Ahmedabad,18520,4.8
+h568,Radisson Suites Ghaziabad,Ghaziabad,6526,3.4
+h569,Radisson Inn Chandigarh,Chandigarh,6078,3.6
+h570,FabHotels Inn Kanpur,Kanpur,10598,3.1
+h571,Marriott Inn Meerut,Meerut,17374,4.3
+h572,Marriott Resort Goa,Goa,3223,3.7
+h573,Radisson Premium Meerut,Meerut,15018,3.6
+h574,ITC Inn Ghaziabad,Ghaziabad,1370,3.5
+h575,Lemon Tree Premium Aligarh,Aligarh,19414,4.5
+h576,Oyo Suites Chandigarh,Chandigarh,3146,4.5
+h577,Taj Boutique Guwahati,Guwahati,17860,4.2
+h578,Oyo Suites Varanasi,Varanasi,15190,3.3
+h579,Radisson Boutique Vijayawada,Vijayawada,19173,4.3
+h580,Novotel Inn Coimbatore,Coimbatore,19461,3.3
+h581,FabHotels Grand Ghaziabad,Ghaziabad,11413,4.5
+h582,Taj Boutique Hyderabad,Hyderabad,9028,3.6
+h583,Lemon Tree Premium Jalandhar,Jalandhar,14186,3.9
+h584,Oberoi Grand Mumbai,Mumbai,1050,4.6
+h585,Marriott Palace Dhanbad,Dhanbad,8957,3.4
+h586,FabHotels Premium Hyderabad,Hyderabad,19380,4.8
+h587,Radisson Inn Solapur,Solapur,18225,4.9
+h588,Taj Boutique Amritsar,Amritsar,12940,4.6
+h589,Radisson Premium Aligarh,Aligarh,14127,3.3
+h590,Oberoi Grand Gurgaon,Gurgaon,10731,4.7
+h591,Treebo Palace Amritsar,Amritsar,16429,4.2
+h592,Novotel Resort Ludhiana,Ludhiana,7744,3.2
+h593,Oyo Grand Jodhpur,Jodhpur,11628,3.4
+h594,Taj Boutique Bhubaneswar,Bhubaneswar,6198,4.5
+h595,Oberoi Inn Bangalore,Bangalore,3424,3.3
+h596,Marriott Grand Faridabad,Faridabad,3885,3.0
+h597,FabHotels Palace Dhanbad,Dhanbad,8980,4.2
+h598,Lemon Tree Suites Bhopal,Bhopal,15402,3.6
+h599,Marriott Palace Mumbai,Mumbai,14708,4.8
+h600,Oyo Premium Srinagar,Srinagar,14142,3.3
+h601,Lemon Tree Resort Kota,Kota,4998,3.4
+h602,Oberoi Inn Darjeeling,Darjeeling,12097,3.7
+h603,FabHotels Premium Vijayawada,Vijayawada,17114,3.2
+h604,Taj Suites Bhopal,Bhopal,4722,3.1
+h605,FabHotels Inn Aligarh,Aligarh,9827,3.5
+h606,Treebo Grand Aligarh,Aligarh,12670,4.6
+h607,Taj Palace Hyderabad,Hyderabad,9359,3.0
+h608,Lemon Tree Boutique Patna,Patna,15066,4.1
+h609,Taj Premium Varanasi,Varanasi,13933,4.9
+h610,Oberoi Suites Jalandhar,Jalandhar,7514,4.1
+h611,Radisson Suites Jodhpur,Jodhpur,9641,3.3
+h612,FabHotels Boutique Srinagar,Srinagar,11557,4.0
+h613,Oyo Inn Visakhapatnam,Visakhapatnam,9359,3.6
+h614,ITC Premium Ahmedabad,Ahmedabad,17164,3.5
+h615,Taj Premium Howrah,Howrah,9369,3.0
+h616,Novotel Palace Kanpur,Kanpur,10458,4.7
+h617,FabHotels Inn Kanpur,Kanpur,13562,3.8
+h618,Radisson Premium Howrah,Howrah,15125,4.3
+h619,Radisson Boutique Indore,Indore,17774,4.5
+h620,Novotel Resort Chandigarh,Chandigarh,9922,3.5
+h621,Novotel Boutique Indore,Indore,6030,5.0
+h622,Treebo Grand Kota,Kota,16644,4.4
+h623,Taj Resort Indore,Indore,7868,5.0
+h624,ITC Grand Faridabad,Faridabad,1236,3.6
+h625,Novotel Palace Visakhapatnam,Visakhapatnam,17687,3.9
+h626,Novotel Premium Kota,Kota,19135,3.9
+h627,Taj Suites Gwalior,Gwalior,15850,3.7
+h628,Taj Palace Gangtok,Gangtok,6540,4.0
+h629,Oberoi Suites Manali,Manali,7725,4.2
+h630,Radisson Inn Mumbai,Mumbai,1321,3.7
+h631,Oberoi Grand Thiruvananthapuram,Thiruvananthapuram,5628,4.0
+h632,Oberoi Resort Navi Mumbai,Navi Mumbai,11872,4.5
+h633,Novotel Grand Rajkot,Rajkot,17077,4.6
+h634,Novotel Grand Ranchi,Ranchi,16659,3.5
+h635,Oberoi Palace Chennai,Chennai,11349,3.6
+h636,Treebo Resort Vadodara,Vadodara,6299,3.3
+h637,Oyo Premium Bhubaneswar,Bhubaneswar,19133,5.0
+h638,Oberoi Palace Kochi,Kochi,16403,4.2
+h639,FabHotels Boutique Srinagar,Srinagar,11056,4.9
+h640,Novotel Inn Lucknow,Lucknow,4528,4.3
+h641,Lemon Tree Palace Chennai,Chennai,12051,3.1
+h642,ITC Inn Delhi,Delhi,1006,3.0
+h643,ITC Boutique Kochi,Kochi,6211,4.7
+h644,Radisson Premium Gangtok,Gangtok,14368,4.3
+h645,ITC Palace Manali,Manali,4246,4.2
+h646,Taj Premium Solapur,Solapur,16603,3.2
+h647,Oberoi Palace Gwalior,Gwalior,7015,3.6
+h648,Treebo Palace Dhanbad,Dhanbad,2422,4.9
+h649,Oyo Grand Aligarh,Aligarh,9122,4.4
+h650,FabHotels Boutique Raipur,Raipur,9427,3.2
+h651,Marriott Suites Darjeeling,Darjeeling,6866,4.6
+h652,Marriott Premium Manali,Manali,18238,4.8
+h653,Radisson Premium Manali,Manali,9952,4.8
+h654,ITC Premium Gurgaon,Gurgaon,2242,3.9
+h655,FabHotels Boutique Ranchi,Ranchi,15275,3.4
+h656,Novotel Premium Ranchi,Ranchi,17516,4.1
+h657,ITC Suites Raipur,Raipur,6632,4.1
+h658,Oyo Grand Amritsar,Amritsar,7626,4.7
+h659,Oyo Premium Meerut,Meerut,8198,4.1
+h660,FabHotels Suites Madurai,Madurai,15607,5.0
+h661,ITC Resort Rajkot,Rajkot,14538,3.4
+h662,Taj Resort Kanpur,Kanpur,19828,3.2
+h663,FabHotels Premium Srinagar,Srinagar,6537,3.1
+h664,ITC Inn Navi Mumbai,Navi Mumbai,19928,3.2
+h665,Taj Premium Raipur,Raipur,5052,4.2
+h666,Marriott Inn Bhopal,Bhopal,12741,5.0
+h667,Oberoi Suites Navi Mumbai,Navi Mumbai,9170,4.9
+h668,ITC Grand Mysore,Mysore,4302,4.5
+h669,ITC Grand Aligarh,Aligarh,2261,5.0
+h670,Radisson Boutique Gurgaon,Gurgaon,11205,3.4
+h671,FabHotels Palace Bhopal,Bhopal,4614,3.9
+h672,Lemon Tree Suites Faridabad,Faridabad,14651,4.7
+h673,Taj Inn Nashik,Nashik,5764,4.0
+h674,Taj Grand Rajkot,Rajkot,10277,3.8
+h675,Treebo Boutique Ahmedabad,Ahmedabad,4178,3.7
+h676,Treebo Palace Gurgaon,Gurgaon,12210,5.0
+h677,Radisson Palace Hyderabad,Hyderabad,13775,3.9
+h678,Oyo Palace Bhopal,Bhopal,2423,4.9
+h679,Treebo Resort Meerut,Meerut,2409,3.6
+h680,Treebo Grand Coimbatore,Coimbatore,14281,4.9
+h681,Novotel Boutique Darjeeling,Darjeeling,13578,3.9
+h682,ITC Suites Gwalior,Gwalior,19803,4.1
+h683,Novotel Palace Kochi,Kochi,7935,3.2
+h684,Lemon Tree Grand Pune,Pune,4165,4.1
+h685,ITC Premium Rajkot,Rajkot,5640,4.3
+h686,Oberoi Inn Chennai,Chennai,11103,3.9
+h687,Oberoi Resort Bhubaneswar,Bhubaneswar,4225,4.2
+h688,ITC Boutique Gwalior,Gwalior,14558,3.4
+h689,Marriott Suites Ludhiana,Ludhiana,12545,4.3
+h690,Novotel Grand Navi Mumbai,Navi Mumbai,14438,4.6
+h691,ITC Inn Aligarh,Aligarh,10643,3.1
+h692,Taj Resort Shimla,Shimla,2495,3.7
+h693,Oyo Palace Jabalpur,Jabalpur,8591,3.5
+h694,Oberoi Resort Meerut,Meerut,19651,3.4
+h695,Radisson Boutique Goa,Goa,16078,4.3
+h696,Novotel Premium Navi Mumbai,Navi Mumbai,7329,3.5
+h697,Oberoi Boutique Kota,Kota,3495,4.7
+h698,Radisson Grand Haridwar,Haridwar,3915,3.5
+h699,FabHotels Suites Kanpur,Kanpur,10210,3.0
+h700,FabHotels Palace Goa,Goa,16941,3.4
+h701,Oberoi Boutique Amritsar,Amritsar,12824,4.2
+h702,Radisson Palace Darjeeling,Darjeeling,14259,4.4
+h703,Lemon Tree Inn Jaipur,Jaipur,10376,4.9
+h704,Oyo Palace Nashik,Nashik,4790,3.6
+h705,Marriott Inn Navi Mumbai,Navi Mumbai,19940,3.7
+h706,Novotel Resort Howrah,Howrah,8631,4.6
+h707,FabHotels Boutique Ludhiana,Ludhiana,17566,4.5
+h708,FabHotels Grand Ghaziabad,Ghaziabad,1046,4.6
+h709,Novotel Grand Navi Mumbai,Navi Mumbai,6024,3.2
+h710,Oberoi Boutique Darjeeling,Darjeeling,1980,3.1
+h711,Marriott Boutique Haridwar,Haridwar,11807,3.9
+h712,Taj Boutique Raipur,Raipur,4258,3.8
+h713,Taj Grand Delhi,Delhi,11568,3.9
+h714,Marriott Suites Chennai,Chennai,10588,4.3
+h715,Oberoi Inn Bhubaneswar,Bhubaneswar,9262,4.2
+h716,Treebo Grand Visakhapatnam,Visakhapatnam,6625,3.0
+h717,Treebo Grand Ludhiana,Ludhiana,17227,3.0
+h718,Lemon Tree Resort Agra,Agra,9180,3.4
+h719,Radisson Premium Ghaziabad,Ghaziabad,11675,3.7
+h720,ITC Inn Chandigarh,Chandigarh,19991,4.0
+h721,Oyo Premium Solapur,Solapur,2542,4.0
+h722,Lemon Tree Suites Jalandhar,Jalandhar,9184,4.4
+h723,ITC Palace Howrah,Howrah,2330,3.6
+h724,ITC Grand Bangalore,Bangalore,19976,3.0
+h725,Taj Grand Gangtok,Gangtok,16740,3.4
+h726,Oyo Boutique Patna,Patna,12770,3.3
+h727,Lemon Tree Premium Nashik,Nashik,1078,3.2
+h728,Radisson Boutique Raipur,Raipur,3387,4.8
+h729,Novotel Grand Ludhiana,Ludhiana,4900,4.9
+h730,Radisson Palace Coimbatore,Coimbatore,18173,3.3
+h731,Oberoi Boutique Dhanbad,Dhanbad,15701,4.5
+h732,Treebo Inn Ahmedabad,Ahmedabad,14300,4.5
+h733,Novotel Suites Ahmedabad,Ahmedabad,12675,4.7
+h734,Lemon Tree Boutique Goa,Goa,12677,4.9
+h735,FabHotels Premium Navi Mumbai,Navi Mumbai,7443,3.6
+h736,FabHotels Grand Bangalore,Bangalore,14207,3.4
+h737,Lemon Tree Inn Howrah,Howrah,14341,3.4
+h738,Oberoi Resort Solapur,Solapur,2538,3.4
+h739,ITC Boutique Rajkot,Rajkot,18588,3.2
+h740,Oyo Grand Indore,Indore,12784,4.5
+h741,Oyo Premium Darjeeling,Darjeeling,19710,3.4
+h742,Marriott Boutique Howrah,Howrah,17038,3.8
+h743,Novotel Boutique Bhubaneswar,Bhubaneswar,13768,4.1
+h744,Lemon Tree Boutique Thane,Thane,18935,3.3
+h745,Taj Boutique Vijayawada,Vijayawada,5441,3.2
+h746,Radisson Boutique Goa,Goa,3914,4.9
+h747,Treebo Boutique Indore,Indore,4925,4.7
+h748,Radisson Inn Jaipur,Jaipur,8152,3.8
+h749,Marriott Inn Haridwar,Haridwar,16234,4.5
+h750,Treebo Inn Nashik,Nashik,6275,4.7
+h751,Novotel Palace Guwahati,Guwahati,19158,4.1
+h752,Taj Inn Dhanbad,Dhanbad,4864,3.4
+h753,Novotel Suites Bhubaneswar,Bhubaneswar,7741,5.0
+h754,Oberoi Suites Ahmedabad,Ahmedabad,6556,3.9
+h755,Oyo Grand Howrah,Howrah,6974,4.0
+h756,FabHotels Boutique Kanpur,Kanpur,2676,4.0
+h757,Novotel Premium Coimbatore,Coimbatore,17684,4.9
+h758,Oberoi Suites Jodhpur,Jodhpur,9307,4.0
+h759,Radisson Grand Goa,Goa,7351,3.0
+h760,Marriott Grand Indore,Indore,5512,4.6
+h761,Lemon Tree Resort Amritsar,Amritsar,6428,4.6
+h762,Marriott Suites Meerut,Meerut,14523,3.5
+h763,Radisson Boutique Ranchi,Ranchi,6476,4.7
+h764,Oberoi Palace Navi Mumbai,Navi Mumbai,14192,3.4
+h765,Marriott Resort Vadodara,Vadodara,9401,3.5
+h766,FabHotels Palace Aligarh,Aligarh,18752,4.3
+h767,Radisson Inn Thane,Thane,2244,4.8
+h768,Marriott Palace Kochi,Kochi,1222,4.5
+h769,Radisson Premium Ghaziabad,Ghaziabad,7814,3.1
+h770,Lemon Tree Premium Ludhiana,Ludhiana,3002,3.8
+h771,Marriott Resort Jabalpur,Jabalpur,15090,4.4
+h772,Treebo Resort Kochi,Kochi,13586,4.1
+h773,Radisson Suites Jalandhar,Jalandhar,17771,3.1
+h774,Treebo Palace Varanasi,Varanasi,18325,3.4
+h775,Oyo Boutique Jalandhar,Jalandhar,18795,4.9
+h776,Treebo Resort Haridwar,Haridwar,14648,3.6
+h777,Novotel Resort Navi Mumbai,Navi Mumbai,17253,4.6
+h778,Novotel Suites Bhubaneswar,Bhubaneswar,18380,4.2
+h779,Treebo Inn Dhanbad,Dhanbad,10601,4.4
+h780,Oyo Suites Raipur,Raipur,4891,4.1
+h781,Novotel Suites Kanpur,Kanpur,14221,3.4
+h782,ITC Grand Thane,Thane,18413,4.6
+h783,Oberoi Suites Kochi,Kochi,4473,4.5
+h784,Taj Palace Ahmedabad,Ahmedabad,16681,4.8
+h785,Oyo Grand Coimbatore,Coimbatore,4969,3.1
+h786,Radisson Suites Patna,Patna,10382,4.6
+h787,Marriott Premium Gwalior,Gwalior,8110,4.4
+h788,Taj Inn Coimbatore,Coimbatore,5700,3.9
+h789,FabHotels Boutique Aligarh,Aligarh,16001,3.2
+h790,ITC Resort Darjeeling,Darjeeling,13065,4.2
+h791,Treebo Suites Aligarh,Aligarh,8174,4.4
+h792,FabHotels Grand Thane,Thane,13965,4.4
+h793,Treebo Grand Gurgaon,Gurgaon,6229,4.9
+h794,Marriott Resort Jaipur,Jaipur,2857,3.7
+h795,Taj Premium Chennai,Chennai,3818,3.4
+h796,Oberoi Grand Aligarh,Aligarh,5655,3.4
+h797,FabHotels Inn Delhi,Delhi,11510,3.4
+h798,Taj Suites Thiruvananthapuram,Thiruvananthapuram,4038,4.6
+h799,Novotel Palace Darjeeling,Darjeeling,2937,4.3
+h800,ITC Premium Goa,Goa,13297,4.8
+h801,Novotel Suites Delhi,Delhi,2919,3.1
+h802,Novotel Resort Ahmedabad,Ahmedabad,16891,4.1
+h803,Treebo Palace Rishikesh,Rishikesh,9114,3.5
+h804,Taj Grand Coimbatore,Coimbatore,5576,3.3
+h805,Radisson Suites Patna,Patna,5603,4.7
+h806,FabHotels Premium Allahabad,Allahabad,8073,4.3
+h807,FabHotels Resort Jodhpur,Jodhpur,4751,3.3
+h808,Lemon Tree Premium Delhi,Delhi,18703,3.3
+h809,Taj Suites Thiruvananthapuram,Thiruvananthapuram,18373,4.9
+h810,Oberoi Boutique Manali,Manali,4108,4.5
+h811,Treebo Inn Vadodara,Vadodara,2043,3.8
+h812,Oberoi Palace Ahmedabad,Ahmedabad,6328,4.9
+h813,Taj Inn Pune,Pune,18953,4.4
+h814,Radisson Suites Goa,Goa,1195,4.4
+h815,ITC Resort Chennai,Chennai,9452,3.3
+h816,Oyo Resort Vijayawada,Vijayawada,4992,3.3
+h817,Taj Grand Aurangabad,Aurangabad,14402,4.3
+h818,Marriott Suites Raipur,Raipur,17055,4.1
+h819,Oyo Inn Gwalior,Gwalior,1327,3.2
+h820,FabHotels Boutique Hyderabad,Hyderabad,7425,3.4
+h821,Oberoi Boutique Ghaziabad,Ghaziabad,11748,4.1
+h822,FabHotels Boutique Allahabad,Allahabad,7350,4.7
+h823,ITC Suites Gangtok,Gangtok,5478,4.7
+h824,Novotel Premium Amritsar,Amritsar,11554,3.6
+h825,Marriott Palace Aligarh,Aligarh,16900,3.6
+h826,Lemon Tree Resort Lucknow,Lucknow,11090,3.8
+h827,Lemon Tree Inn Lucknow,Lucknow,13059,4.4
+h828,ITC Inn Indore,Indore,4564,4.9
+h829,Marriott Boutique Ahmedabad,Ahmedabad,11412,3.3
+h830,ITC Palace Ludhiana,Ludhiana,9342,4.7
+h831,Novotel Inn Vadodara,Vadodara,9392,4.0
+h832,Treebo Inn Nashik,Nashik,6652,3.9
+h833,Lemon Tree Suites Indore,Indore,18926,5.0
+h834,Novotel Palace Kochi,Kochi,13650,4.5
+h835,Marriott Inn Vijayawada,Vijayawada,16851,3.2
+h836,Novotel Inn Haridwar,Haridwar,7302,4.1
+h837,Radisson Suites Lucknow,Lucknow,8064,4.8
+h838,Oberoi Boutique Thiruvananthapuram,Thiruvananthapuram,19087,4.5
+h839,Oberoi Suites Haridwar,Haridwar,16873,4.3
+h840,Radisson Premium Ludhiana,Ludhiana,13810,3.1
+h841,FabHotels Palace Mysore,Mysore,6066,3.7
+h842,Marriott Premium Shimla,Shimla,9866,4.3
+h843,Lemon Tree Grand Aurangabad,Aurangabad,1383,3.2
+h844,Marriott Palace Goa,Goa,15976,3.9
+h845,Marriott Grand Mysore,Mysore,9625,4.2
+h846,Novotel Inn Darjeeling,Darjeeling,12653,3.5
+h847,FabHotels Premium Coimbatore,Coimbatore,12798,4.9
+h848,Marriott Premium Rajkot,Rajkot,3839,4.4
+h849,Oyo Boutique Haridwar,Haridwar,7619,4.8
+h850,Treebo Resort Nashik,Nashik,17343,4.3
+h851,FabHotels Boutique Meerut,Meerut,1540,4.4
+h852,Treebo Premium Vadodara,Vadodara,8332,3.1
+h853,Novotel Inn Coimbatore,Coimbatore,6588,3.3
+h854,Novotel Grand Ghaziabad,Ghaziabad,11400,4.7
+h855,Radisson Palace Gwalior,Gwalior,3071,3.5
+h856,FabHotels Suites Kolkata,Kolkata,15002,3.1
+h857,Oyo Inn Thane,Thane,4292,4.8
+h858,FabHotels Premium Mysore,Mysore,4726,3.9
+h859,Treebo Suites Varanasi,Varanasi,6601,4.6
+h860,Novotel Grand Haridwar,Haridwar,16315,4.6
+h861,Oyo Suites Nagpur,Nagpur,2967,4.7
+h862,Lemon Tree Boutique Aligarh,Aligarh,19913,3.9
+h863,Oyo Inn Srinagar,Srinagar,18621,4.2
+h864,Marriott Resort Nagpur,Nagpur,13803,4.4
+h865,ITC Suites Guwahati,Guwahati,12542,3.8
+h866,Lemon Tree Boutique Vadodara,Vadodara,7362,4.2
+h867,Oyo Resort Jaipur,Jaipur,11422,3.1
+h868,Novotel Boutique Kanpur,Kanpur,9188,3.2
+h869,FabHotels Suites Kochi,Kochi,11894,3.8
+h870,Oberoi Suites Gangtok,Gangtok,15882,3.7
+h871,Treebo Boutique Bangalore,Bangalore,8075,3.9
+h872,FabHotels Palace Aligarh,Aligarh,19043,4.7
+h873,Marriott Premium Aligarh,Aligarh,18086,4.4
+h874,Radisson Inn Haridwar,Haridwar,3672,4.1
+h875,Novotel Boutique Jabalpur,Jabalpur,9485,5.0
+h876,Lemon Tree Boutique Darjeeling,Darjeeling,4760,5.0
+h877,Oberoi Resort Goa,Goa,4259,3.1
+h878,Marriott Boutique Manali,Manali,6208,5.0
+h879,Treebo Resort Ranchi,Ranchi,10914,4.7
+h880,Oberoi Inn Manali,Manali,14350,3.8
+h881,Oyo Boutique Kota,Kota,3255,4.4
+h882,Marriott Grand Nagpur,Nagpur,12969,4.6
+h883,FabHotels Resort Bhubaneswar,Bhubaneswar,6299,3.4
+h884,FabHotels Premium Rajkot,Rajkot,6356,4.7
+h885,Lemon Tree Palace Coimbatore,Coimbatore,18508,3.5
+h886,Lemon Tree Grand Vijayawada,Vijayawada,1069,3.9
+h887,Novotel Boutique Solapur,Solapur,19953,4.8
+h888,Novotel Boutique Nagpur,Nagpur,16622,4.9
+h889,Oberoi Grand Jalandhar,Jalandhar,15639,3.7
+h890,ITC Boutique Vijayawada,Vijayawada,10830,3.2
+h891,Oberoi Inn Aligarh,Aligarh,6427,4.0
+h892,Taj Grand Ranchi,Ranchi,9940,3.2
+h893,Treebo Premium Kota,Kota,10555,3.9
+h894,Taj Boutique Mumbai,Mumbai,8956,4.0
+h895,Treebo Inn Thane,Thane,19805,4.9
+h896,Novotel Resort Chennai,Chennai,4470,4.0
+h897,FabHotels Palace Bhopal,Bhopal,14803,3.3
+h898,Treebo Premium Kolkata,Kolkata,9297,4.1
+h899,Oberoi Grand Chennai,Chennai,1809,4.0
+h900,Oyo Resort Ghaziabad,Ghaziabad,13338,3.3
+h901,Treebo Premium Kochi,Kochi,10507,3.7
+h902,ITC Inn Solapur,Solapur,5631,3.8
+h903,FabHotels Palace Gurgaon,Gurgaon,9095,3.2
+h904,Radisson Grand Manali,Manali,2819,4.4
+h905,Treebo Inn Kota,Kota,11321,4.6
+h906,Marriott Resort Hyderabad,Hyderabad,9798,4.6
+h907,Marriott Grand Jodhpur,Jodhpur,18418,3.2
+h908,Radisson Suites Raipur,Raipur,18829,4.5
+h909,Marriott Inn Patna,Patna,14819,3.2
+h910,Radisson Grand Guwahati,Guwahati,6732,4.8
+h911,ITC Suites Vadodara,Vadodara,8107,3.6
+h912,Radisson Suites Jaipur,Jaipur,18871,4.4
+h913,Treebo Boutique Nagpur,Nagpur,16633,3.2
+h914,Taj Premium Lucknow,Lucknow,5935,3.9
+h915,FabHotels Suites Mumbai,Mumbai,10290,4.5
+h916,Taj Suites Aligarh,Aligarh,7699,4.0
+h917,Marriott Resort Gurgaon,Gurgaon,8235,3.1
+h918,Marriott Inn Indore,Indore,8521,4.8
+h919,Oyo Inn Thane,Thane,18651,3.2
+h920,Oberoi Palace Jodhpur,Jodhpur,16520,5.0
+h921,Lemon Tree Grand Varanasi,Varanasi,3373,3.9
+h922,Treebo Boutique Goa,Goa,14591,3.3
+h923,Oberoi Grand Kochi,Kochi,1601,3.7
+h924,Oyo Boutique Navi Mumbai,Navi Mumbai,13108,3.2
+h925,Treebo Premium Jodhpur,Jodhpur,11855,4.7
+h926,Lemon Tree Premium Ghaziabad,Ghaziabad,1995,3.8
+h927,ITC Suites Chandigarh,Chandigarh,8561,3.6
+h928,Lemon Tree Grand Patna,Patna,14961,3.6
+h929,Treebo Grand Chandigarh,Chandigarh,9708,4.7
+h930,Oberoi Palace Ranchi,Ranchi,3644,4.4
+h931,Marriott Resort Aligarh,Aligarh,15179,3.3
+h932,Lemon Tree Boutique Jodhpur,Jodhpur,2165,4.0
+h933,Radisson Premium Rishikesh,Rishikesh,3088,4.8
+h934,FabHotels Inn Gangtok,Gangtok,5963,4.7
+h935,Radisson Resort Solapur,Solapur,4168,3.6
+h936,Lemon Tree Suites Aligarh,Aligarh,3989,3.2
+h937,Marriott Grand Salem,Salem,4241,4.9
+h938,Taj Inn Jalandhar,Jalandhar,4790,4.4
+h939,Taj Grand Pune,Pune,16499,4.4
+h940,Novotel Suites Ranchi,Ranchi,6563,3.2
+h941,Radisson Grand Jalandhar,Jalandhar,10426,4.7
+h942,ITC Grand Raipur,Raipur,10713,3.6
+h943,Radisson Premium Gangtok,Gangtok,3884,5.0
+h944,Oyo Boutique Delhi,Delhi,8678,3.9
+h945,Marriott Palace Navi Mumbai,Navi Mumbai,9646,3.1
+h946,Novotel Inn Patna,Patna,7859,3.8
+h947,ITC Palace Thane,Thane,12255,4.1
+h948,Lemon Tree Grand Dhanbad,Dhanbad,18318,3.8
+h949,Lemon Tree Resort Jodhpur,Jodhpur,11002,3.7
+h950,Novotel Inn Bhopal,Bhopal,12967,5.0
+h951,ITC Resort Bhubaneswar,Bhubaneswar,16701,4.8
+h952,Novotel Palace Aurangabad,Aurangabad,12466,4.2
+h953,Oberoi Resort Dhanbad,Dhanbad,7170,4.7
+h954,Lemon Tree Palace Gurgaon,Gurgaon,2234,4.7
+h955,ITC Boutique Hyderabad,Hyderabad,10857,3.3
+h956,Taj Resort Guwahati,Guwahati,18503,3.7
+h957,ITC Inn Haridwar,Haridwar,12731,5.0
+h958,Oyo Boutique Faridabad,Faridabad,11110,3.7
+h959,Novotel Inn Pune,Pune,11841,3.1
+h960,FabHotels Boutique Chennai,Chennai,18874,4.8
+h961,Oyo Premium Varanasi,Varanasi,16293,3.6
+h962,FabHotels Resort Hyderabad,Hyderabad,11196,3.6
+h963,Oyo Suites Shimla,Shimla,5120,4.6
+h964,Lemon Tree Grand Thiruvananthapuram,Thiruvananthapuram,15399,3.3
+h965,ITC Resort Chandigarh,Chandigarh,15146,4.6
+h966,Novotel Palace Bhubaneswar,Bhubaneswar,14816,4.6
+h967,ITC Grand Amritsar,Amritsar,15668,3.1
+h968,Taj Boutique Chennai,Chennai,10406,3.6
+h969,ITC Premium Ranchi,Ranchi,6681,4.6
+h970,FabHotels Resort Madurai,Madurai,1252,4.2
+h971,Marriott Palace Thane,Thane,7178,5.0
+h972,Novotel Boutique Aurangabad,Aurangabad,8782,3.9
+h973,Oyo Resort Ranchi,Ranchi,17056,3.3
+h974,Novotel Inn Bangalore,Bangalore,2155,3.1
+h975,FabHotels Suites Madurai,Madurai,14753,4.3
+h976,Novotel Palace Aligarh,Aligarh,13714,3.1
+h977,ITC Palace Pune,Pune,5431,4.7
+h978,Novotel Grand Chennai,Chennai,17266,4.9
+h979,Marriott Suites Jabalpur,Jabalpur,18993,4.6
+h980,Radisson Premium Kota,Kota,3031,4.8
+h981,Radisson Premium Vijayawada,Vijayawada,14404,3.6
+h982,Oyo Palace Coimbatore,Coimbatore,1833,4.5
+h983,Radisson Grand Ranchi,Ranchi,10175,3.7
+h984,FabHotels Palace Aurangabad,Aurangabad,11128,4.3
+h985,Treebo Suites Salem,Salem,18063,4.1
+h986,Novotel Inn Amritsar,Amritsar,12618,3.6
+h987,Oberoi Boutique Meerut,Meerut,17132,3.3
+h988,Marriott Boutique Kolkata,Kolkata,8240,4.5
+h989,FabHotels Premium Aurangabad,Aurangabad,19046,4.6
+h990,Novotel Premium Allahabad,Allahabad,6507,4.0
+h991,Oyo Resort Bhubaneswar,Bhubaneswar,13793,3.9
+h992,Marriott Resort Nashik,Nashik,9611,3.5
+h993,ITC Suites Pune,Pune,8087,5.0
+h994,Marriott Grand Manali,Manali,4611,4.1
+h995,Taj Inn Bhubaneswar,Bhubaneswar,13988,3.3
+h996,Lemon Tree Premium Nashik,Nashik,3598,5.0
+h997,Oberoi Palace Manali,Manali,7640,4.1
+h998,ITC Premium Ludhiana,Ludhiana,10704,4.0
+h999,Novotel Inn Raipur,Raipur,11754,4.5
+h1000,FabHotels Suites Patna,Patna,17199,3.8
+h1001,Taj Grand Mumbai,Mumbai,17421,3.1
+h1002,Oyo Palace Pune,Pune,14053,3.2
+h1003,Taj Premium Kanpur,Kanpur,2641,4.8
+h1004,Marriott Palace Jaipur,Jaipur,19199,4.3
+h1005,ITC Suites Bangalore,Bangalore,12815,4.1
+h1006,Oyo Grand Chandigarh,Chandigarh,7541,4.8
+h1007,Taj Suites Rishikesh,Rishikesh,16589,4.1
+h1008,Novotel Suites Bhubaneswar,Bhubaneswar,12793,3.6
+h1009,Novotel Resort Hyderabad,Hyderabad,2919,4.8
+h1010,Oberoi Palace Jaipur,Jaipur,12165,4.3
+h1011,ITC Suites Manali,Manali,14513,3.4
+h1012,Oyo Premium Meerut,Meerut,10882,3.2
+h1013,Radisson Premium Vijayawada,Vijayawada,3676,3.2
+h1014,ITC Resort Thiruvananthapuram,Thiruvananthapuram,2957,3.4
+h1015,Oyo Inn Chandigarh,Chandigarh,9990,3.5
+h1016,ITC Resort Thiruvananthapuram,Thiruvananthapuram,7351,4.9
+h1017,Marriott Inn Allahabad,Allahabad,3287,3.8
+h1018,Lemon Tree Resort Meerut,Meerut,7732,3.1
+h1019,Marriott Palace Nagpur,Nagpur,10825,4.5
+h1020,FabHotels Palace Vadodara,Vadodara,4743,4.3
+h1021,FabHotels Resort Mysore,Mysore,1762,4.3
+h1022,Taj Palace Salem,Salem,8569,4.1
+h1023,Taj Palace Nashik,Nashik,13560,4.0
+h1024,Novotel Resort Salem,Salem,2370,4.6
+h1025,Novotel Palace Chennai,Chennai,4813,4.9
+h1026,Treebo Boutique Jalandhar,Jalandhar,1795,3.7
+h1027,Taj Premium Gangtok,Gangtok,5460,3.5
+h1028,Marriott Suites Gangtok,Gangtok,7302,4.6
+h1029,Lemon Tree Inn Kochi,Kochi,10787,4.5
+h1030,Radisson Boutique Rajkot,Rajkot,15719,4.4
+h1031,Radisson Suites Amritsar,Amritsar,10490,4.4
+h1032,Treebo Suites Mumbai,Mumbai,19490,4.3
+h1033,Treebo Palace Rajkot,Rajkot,15888,4.0
+h1034,Marriott Premium Nashik,Nashik,19436,4.9
+h1035,Marriott Grand Coimbatore,Coimbatore,17181,4.0
+h1036,Radisson Resort Indore,Indore,15823,3.8
+h1037,Lemon Tree Grand Patna,Patna,9882,4.9
+h1038,ITC Inn Vadodara,Vadodara,6212,4.6
+h1039,Oberoi Resort Darjeeling,Darjeeling,12292,4.4
+h1040,Oberoi Inn Indore,Indore,1413,3.6
+h1041,Lemon Tree Inn Vijayawada,Vijayawada,8540,3.4
+h1042,Radisson Premium Patna,Patna,5398,4.2
+h1043,Marriott Boutique Solapur,Solapur,8708,4.3
+h1044,ITC Resort Dhanbad,Dhanbad,12209,4.6
+h1045,Taj Palace Solapur,Solapur,3490,4.4
+h1046,Oberoi Palace Mumbai,Mumbai,16753,3.9
+h1047,FabHotels Grand Goa,Goa,5734,4.0
+h1048,Treebo Boutique Rishikesh,Rishikesh,8819,3.2
+h1049,ITC Grand Kochi,Kochi,12092,4.1
+h1050,Lemon Tree Palace Nagpur,Nagpur,9239,3.3
+h1051,ITC Palace Meerut,Meerut,14286,4.0
+h1052,Marriott Inn Ghaziabad,Ghaziabad,19514,4.5
+h1053,Taj Grand Mumbai,Mumbai,14034,3.1
+h1054,Treebo Boutique Bhubaneswar,Bhubaneswar,6456,3.3
+h1055,ITC Palace Gangtok,Gangtok,1174,4.8
+h1056,Radisson Resort Meerut,Meerut,17799,4.8
+h1057,Marriott Boutique Navi Mumbai,Navi Mumbai,17694,3.1
+h1058,Oyo Boutique Ahmedabad,Ahmedabad,4161,4.1
+h1059,Taj Inn Varanasi,Varanasi,3717,3.8
+h1060,Treebo Suites Gurgaon,Gurgaon,7475,4.9
+h1061,Novotel Inn Jaipur,Jaipur,13205,3.8
+h1062,Radisson Grand Vadodara,Vadodara,16129,3.3
+h1063,Marriott Suites Jalandhar,Jalandhar,16845,4.2
+h1064,ITC Suites Salem,Salem,10462,4.0
+h1065,Radisson Boutique Meerut,Meerut,15778,3.7
+h1066,Oyo Suites Delhi,Delhi,9111,3.3
+h1067,Treebo Inn Haridwar,Haridwar,9445,3.9
+h1068,Novotel Premium Agra,Agra,13129,3.5
+h1069,Lemon Tree Boutique Aurangabad,Aurangabad,16187,3.4
+h1070,FabHotels Boutique Mysore,Mysore,14625,4.8
+h1071,Oyo Inn Salem,Salem,7070,4.6
+h1072,FabHotels Premium Rajkot,Rajkot,15805,4.5
+h1073,Novotel Inn Ranchi,Ranchi,18083,3.8
+h1074,Oberoi Inn Solapur,Solapur,9921,4.9
+h1075,Novotel Palace Rishikesh,Rishikesh,19284,3.6
+h1076,Lemon Tree Suites Howrah,Howrah,15814,3.7
+h1077,Lemon Tree Boutique Rishikesh,Rishikesh,10389,4.4
+h1078,ITC Premium Rishikesh,Rishikesh,18980,3.4
+h1079,Novotel Suites Amritsar,Amritsar,14463,4.2
+h1080,FabHotels Inn Shimla,Shimla,12708,3.8
+h1081,Novotel Palace Gangtok,Gangtok,2676,3.8
+h1082,Oberoi Premium Delhi,Delhi,6378,4.7
+h1083,Treebo Suites Vadodara,Vadodara,19543,3.5
+h1084,Oyo Grand Kota,Kota,18024,4.1
+h1085,Treebo Resort Lucknow,Lucknow,4472,5.0
+h1086,Treebo Palace Agra,Agra,1075,4.2
+h1087,ITC Boutique Jalandhar,Jalandhar,17481,3.8
+h1088,Radisson Grand Kolkata,Kolkata,1477,4.6
+h1089,Radisson Premium Meerut,Meerut,4096,3.9
+h1090,Marriott Resort Madurai,Madurai,9018,4.3
+h1091,Oberoi Suites Shimla,Shimla,7557,3.1
+h1092,Taj Boutique Jalandhar,Jalandhar,7419,4.7
+h1093,FabHotels Premium Varanasi,Varanasi,1764,4.0
+h1094,Radisson Suites Lucknow,Lucknow,16036,4.0
+h1095,Oyo Boutique Allahabad,Allahabad,5041,3.9
+h1096,Treebo Suites Agra,Agra,17265,3.6
+h1097,ITC Inn Haridwar,Haridwar,18847,3.9
+h1098,Radisson Premium Ghaziabad,Ghaziabad,12434,3.4
+h1099,Oberoi Resort Agra,Agra,5012,3.2
+h1100,Novotel Boutique Bhopal,Bhopal,13916,3.7
+h1101,Taj Boutique Jaipur,Jaipur,19405,4.1
+h1102,Radisson Boutique Vadodara,Vadodara,14317,3.8
+h1103,ITC Resort Jalandhar,Jalandhar,18061,4.5
+h1104,Lemon Tree Palace Vadodara,Vadodara,6413,4.5
+h1105,Novotel Premium Jalandhar,Jalandhar,11028,4.9
+h1106,Marriott Grand Thiruvananthapuram,Thiruvananthapuram,10721,3.7
+h1107,FabHotels Premium Aurangabad,Aurangabad,15648,3.6
+h1108,ITC Inn Ghaziabad,Ghaziabad,18914,3.7
+h1109,FabHotels Boutique Aligarh,Aligarh,10133,4.6
+h1110,Treebo Boutique Gangtok,Gangtok,2683,4.1
+h1111,ITC Palace Manali,Manali,13037,3.4
+h1112,Radisson Inn Dhanbad,Dhanbad,1213,4.6
+h1113,Taj Resort Kochi,Kochi,7900,3.5
+h1114,Treebo Inn Madurai,Madurai,2858,4.0
+h1115,Marriott Inn Aligarh,Aligarh,6652,3.6
+h1116,ITC Resort Raipur,Raipur,18441,4.3
+h1117,Oyo Grand Mysore,Mysore,5290,4.0
+h1118,Marriott Premium Kolkata,Kolkata,16556,3.9
+h1119,Oyo Grand Jaipur,Jaipur,2977,4.4
+h1120,Novotel Grand Amritsar,Amritsar,16345,3.9
+h1121,Treebo Boutique Amritsar,Amritsar,17013,4.3
+h1122,Taj Palace Rajkot,Rajkot,1075,4.5
+h1123,Oyo Grand Jalandhar,Jalandhar,1208,4.8
+h1124,Oyo Resort Kolkata,Kolkata,8917,3.2
+h1125,Radisson Premium Rishikesh,Rishikesh,18128,4.0
+h1126,Radisson Premium Bangalore,Bangalore,6377,3.6
+h1127,Lemon Tree Boutique Visakhapatnam,Visakhapatnam,14226,4.2
+h1128,Oyo Suites Ahmedabad,Ahmedabad,14936,4.5
+h1129,ITC Boutique Aligarh,Aligarh,9932,3.8
+h1130,FabHotels Palace Vijayawada,Vijayawada,11003,5.0
+h1131,Lemon Tree Grand Rajkot,Rajkot,3118,4.5
+h1132,ITC Premium Jabalpur,Jabalpur,14647,3.3
+h1133,Marriott Inn Solapur,Solapur,7219,4.5
+h1134,Novotel Inn Patna,Patna,9128,4.7
+h1135,ITC Resort Chennai,Chennai,17915,3.2
+h1136,Treebo Premium Solapur,Solapur,12807,3.9
+h1137,Lemon Tree Resort Ahmedabad,Ahmedabad,14831,4.0
+h1138,FabHotels Suites Jodhpur,Jodhpur,2337,3.8
+h1139,Taj Resort Ahmedabad,Ahmedabad,9560,5.0
+h1140,Radisson Resort Patna,Patna,15045,3.4
+h1141,Taj Boutique Varanasi,Varanasi,18336,3.4
+h1142,Novotel Inn Agra,Agra,15450,4.9
+h1143,Treebo Resort Gangtok,Gangtok,14666,4.8
+h1144,Oyo Suites Gwalior,Gwalior,17216,3.4
+h1145,Oyo Boutique Delhi,Delhi,7293,3.1
+h1146,Oyo Palace Lucknow,Lucknow,11320,4.3
+h1147,FabHotels Inn Ranchi,Ranchi,10724,4.9
+h1148,ITC Premium Nashik,Nashik,5501,4.8
+h1149,Oberoi Palace Srinagar,Srinagar,11120,4.3
+h1150,Radisson Resort Ludhiana,Ludhiana,5100,4.2
+h1151,Lemon Tree Resort Amritsar,Amritsar,10475,4.7
+h1152,ITC Premium Rishikesh,Rishikesh,17218,4.3
+h1153,Lemon Tree Boutique Aligarh,Aligarh,1920,3.5
+h1154,Novotel Grand Gurgaon,Gurgaon,10517,3.4
+h1155,Marriott Grand Bhubaneswar,Bhubaneswar,16526,4.9
+h1156,Marriott Premium Aurangabad,Aurangabad,6127,3.8
+h1157,Taj Premium Nagpur,Nagpur,1348,4.5
+h1158,Radisson Palace Jalandhar,Jalandhar,10590,4.8
+h1159,ITC Resort Dhanbad,Dhanbad,14994,3.1
+h1160,Oyo Grand Coimbatore,Coimbatore,10974,4.1
+h1161,Marriott Inn Visakhapatnam,Visakhapatnam,9357,4.4
+h1162,FabHotels Boutique Solapur,Solapur,18239,4.5
+h1163,Marriott Grand Gwalior,Gwalior,11622,4.5
+h1164,Novotel Suites Navi Mumbai,Navi Mumbai,2285,3.3
+h1165,Lemon Tree Resort Kanpur,Kanpur,6552,3.9
+h1166,Lemon Tree Boutique Madurai,Madurai,18645,3.7
+h1167,Novotel Inn Ahmedabad,Ahmedabad,1924,4.4
+h1168,FabHotels Grand Gurgaon,Gurgaon,4962,4.1
+h1169,Oyo Palace Madurai,Madurai,16498,4.4
+h1170,Oyo Resort Gwalior,Gwalior,11809,3.2
+h1171,Novotel Inn Mumbai,Mumbai,4502,3.8
+h1172,Marriott Premium Gwalior,Gwalior,13898,4.1
+h1173,ITC Inn Darjeeling,Darjeeling,19817,4.5
+h1174,Radisson Suites Navi Mumbai,Navi Mumbai,14326,3.3
+h1175,FabHotels Resort Patna,Patna,11949,4.3
+h1176,Novotel Inn Coimbatore,Coimbatore,5797,4.5
+h1177,Oyo Resort Jabalpur,Jabalpur,17655,4.5
+h1178,Novotel Suites Coimbatore,Coimbatore,14669,4.0
+h1179,Taj Suites Mysore,Mysore,14684,3.3
+h1180,Oberoi Inn Ludhiana,Ludhiana,4982,3.1
+h1181,Lemon Tree Premium Nashik,Nashik,2675,3.2
+h1182,Radisson Grand Jaipur,Jaipur,11037,3.1
+h1183,FabHotels Palace Varanasi,Varanasi,8967,3.4
+h1184,Taj Grand Haridwar,Haridwar,11452,3.4
+h1185,Marriott Inn Chennai,Chennai,7701,3.6
+h1186,Oyo Inn Vijayawada,Vijayawada,2314,3.3
+h1187,Oyo Boutique Coimbatore,Coimbatore,6877,3.7
+h1188,Treebo Resort Vadodara,Vadodara,5257,3.6
+h1189,Radisson Resort Howrah,Howrah,6048,4.1
+h1190,FabHotels Inn Amritsar,Amritsar,7737,3.6
+h1191,ITC Premium Ranchi,Ranchi,4639,4.2
+h1192,Lemon Tree Palace Aurangabad,Aurangabad,5765,4.3
+h1193,Lemon Tree Resort Allahabad,Allahabad,4856,4.6
+h1194,Radisson Resort Howrah,Howrah,7729,3.1
+h1195,ITC Boutique Aurangabad,Aurangabad,10193,4.2
+h1196,Oyo Premium Goa,Goa,18607,3.1
+h1197,Treebo Premium Hyderabad,Hyderabad,18300,3.3
+h1198,Novotel Suites Kanpur,Kanpur,5944,3.4
+h1199,ITC Boutique Gurgaon,Gurgaon,1552,3.5
+h1200,Radisson Resort Varanasi,Varanasi,5237,4.2
+h1201,ITC Resort Visakhapatnam,Visakhapatnam,10549,4.2
+h1202,Treebo Palace Goa,Goa,11763,4.5
+h1203,Taj Grand Haridwar,Haridwar,17990,4.5
+h1204,Lemon Tree Boutique Manali,Manali,5678,3.4
+h1205,Novotel Inn Kanpur,Kanpur,6996,4.1
+h1206,ITC Palace Gwalior,Gwalior,18785,3.0
+h1207,Radisson Premium Kochi,Kochi,8050,3.9
+h1208,Oberoi Palace Allahabad,Allahabad,5500,3.2
+h1209,ITC Boutique Vijayawada,Vijayawada,5156,3.1
+h1210,Lemon Tree Suites Salem,Salem,12199,4.2
+h1211,Oyo Suites Coimbatore,Coimbatore,6022,3.9
+h1212,Lemon Tree Palace Ranchi,Ranchi,17661,4.5
+h1213,Oyo Grand Nashik,Nashik,6222,4.3
+h1214,Oyo Premium Jodhpur,Jodhpur,8960,3.3
+h1215,ITC Palace Rajkot,Rajkot,9675,3.2
+h1216,Taj Inn Haridwar,Haridwar,17173,3.4
+h1217,Taj Boutique Aligarh,Aligarh,11241,3.0
+h1218,Oyo Resort Aurangabad,Aurangabad,5593,4.6
+h1219,Oyo Palace Jalandhar,Jalandhar,9349,4.9
+h1220,Taj Suites Jaipur,Jaipur,19363,4.3
+h1221,Radisson Inn Kolkata,Kolkata,8858,3.2
+h1222,Oyo Palace Dhanbad,Dhanbad,1371,4.5
+h1223,Oberoi Boutique Patna,Patna,4976,4.5
+h1224,FabHotels Palace Hyderabad,Hyderabad,6476,4.2
+h1225,Radisson Resort Ahmedabad,Ahmedabad,15912,4.9
+h1226,Marriott Premium Lucknow,Lucknow,15130,3.5
+h1227,FabHotels Boutique Coimbatore,Coimbatore,8428,5.0
+h1228,Marriott Palace Meerut,Meerut,8935,4.3
+h1229,Lemon Tree Premium Madurai,Madurai,16261,3.4
+h1230,Taj Resort Bangalore,Bangalore,6623,4.3
+h1231,Radisson Inn Dhanbad,Dhanbad,8179,4.5
+h1232,ITC Boutique Kanpur,Kanpur,2037,4.2
+h1233,Radisson Premium Ludhiana,Ludhiana,15769,4.1
+h1234,Lemon Tree Inn Agra,Agra,6932,3.7
+h1235,FabHotels Inn Bangalore,Bangalore,13299,4.1
+h1236,Oberoi Inn Solapur,Solapur,19141,4.9
+h1237,Marriott Premium Mysore,Mysore,14367,4.5
+h1238,FabHotels Suites Madurai,Madurai,12523,3.4
+h1239,Marriott Boutique Bangalore,Bangalore,2458,3.4
+h1240,Radisson Premium Jalandhar,Jalandhar,2466,3.5
+h1241,Marriott Premium Ghaziabad,Ghaziabad,16415,3.5
+h1242,ITC Boutique Manali,Manali,11162,4.2
+h1243,Radisson Premium Guwahati,Guwahati,13856,4.8
+h1244,Lemon Tree Suites Jabalpur,Jabalpur,4214,4.9
+h1245,Novotel Resort Patna,Patna,17431,3.1
+h1246,FabHotels Premium Kolkata,Kolkata,19502,3.8
+h1247,Treebo Premium Salem,Salem,17077,3.5
+h1248,Lemon Tree Suites Navi Mumbai,Navi Mumbai,16015,4.5
+h1249,Radisson Premium Allahabad,Allahabad,15647,3.4
+h1250,Oberoi Inn Thane,Thane,4480,3.7
+h1251,Lemon Tree Suites Howrah,Howrah,7276,3.0
+h1252,Marriott Resort Kota,Kota,10501,3.4
+h1253,Marriott Suites Kolkata,Kolkata,12053,3.4
+h1254,Novotel Suites Srinagar,Srinagar,2258,4.6
+h1255,FabHotels Premium Guwahati,Guwahati,15210,4.8
+h1256,FabHotels Grand Thiruvananthapuram,Thiruvananthapuram,3547,4.9
+h1257,Oberoi Resort Jaipur,Jaipur,11934,4.4
+h1258,Taj Grand Bangalore,Bangalore,15163,4.8
+h1259,Lemon Tree Resort Varanasi,Varanasi,14119,3.4
+h1260,Treebo Premium Jodhpur,Jodhpur,18164,3.6
+h1261,Oberoi Premium Rishikesh,Rishikesh,3280,4.2
+h1262,Taj Premium Patna,Patna,14433,3.5
+h1263,Taj Resort Goa,Goa,11707,4.4
+h1264,Lemon Tree Palace Shimla,Shimla,10181,3.2
+h1265,ITC Boutique Mysore,Mysore,3992,3.9
+h1266,Oberoi Premium Chennai,Chennai,5728,4.3
+h1267,Oyo Boutique Rishikesh,Rishikesh,19367,3.1
+h1268,ITC Grand Dhanbad,Dhanbad,17565,3.9
+h1269,Oyo Suites Vijayawada,Vijayawada,11960,4.9
+h1270,Marriott Suites Ahmedabad,Ahmedabad,12790,4.1
+h1271,Oyo Inn Jalandhar,Jalandhar,12251,4.2
+h1272,Taj Palace Kochi,Kochi,10431,4.8
+h1273,ITC Grand Visakhapatnam,Visakhapatnam,3398,3.3
+h1274,Taj Boutique Manali,Manali,19027,4.7
+h1275,Oyo Premium Shimla,Shimla,15430,3.2
+h1276,Lemon Tree Palace Howrah,Howrah,4603,3.9
+h1277,Radisson Boutique Kochi,Kochi,12765,3.1
+h1278,Lemon Tree Boutique Varanasi,Varanasi,13991,4.4
+h1279,Radisson Suites Navi Mumbai,Navi Mumbai,11853,4.6
+h1280,Treebo Resort Varanasi,Varanasi,5253,4.5
+h1281,Treebo Palace Aligarh,Aligarh,9238,4.2
+h1282,Oyo Premium Kolkata,Kolkata,16299,3.8
+h1283,Treebo Premium Srinagar,Srinagar,1826,3.1
+h1284,ITC Resort Kanpur,Kanpur,12958,3.8
+h1285,Marriott Boutique Rajkot,Rajkot,3755,4.3
+h1286,Oyo Grand Allahabad,Allahabad,2891,4.5
+h1287,Lemon Tree Premium Kolkata,Kolkata,14775,4.9
+h1288,Radisson Boutique Solapur,Solapur,15388,4.3
+h1289,ITC Boutique Bhopal,Bhopal,18887,3.0
+h1290,Lemon Tree Boutique Ranchi,Ranchi,14263,4.0
+h1291,ITC Resort Thiruvananthapuram,Thiruvananthapuram,13308,3.1
+h1292,Marriott Resort Gwalior,Gwalior,15250,3.8
+h1293,FabHotels Boutique Coimbatore,Coimbatore,7399,4.8
+h1294,Oberoi Resort Gwalior,Gwalior,12647,4.4
+h1295,Radisson Resort Rajkot,Rajkot,14730,3.3
+h1296,Oberoi Resort Navi Mumbai,Navi Mumbai,5992,3.1
+h1297,Oberoi Inn Aligarh,Aligarh,6948,3.1
+h1298,Taj Boutique Vadodara,Vadodara,11285,3.8
+h1299,Oberoi Inn Amritsar,Amritsar,15957,3.1
+h1300,ITC Grand Lucknow,Lucknow,10203,3.1
+h1301,FabHotels Boutique Madurai,Madurai,7516,3.8
+h1302,ITC Palace Shimla,Shimla,19679,3.5
+h1303,FabHotels Suites Jaipur,Jaipur,10131,4.1
+h1304,Radisson Resort Gwalior,Gwalior,11253,4.3
+h1305,Lemon Tree Boutique Bangalore,Bangalore,6851,4.7
+h1306,Oberoi Premium Guwahati,Guwahati,7531,4.4
+h1307,Novotel Palace Aligarh,Aligarh,11399,3.4
+h1308,Marriott Boutique Vadodara,Vadodara,16762,3.7
+h1309,ITC Boutique Coimbatore,Coimbatore,14955,3.1
+h1310,Lemon Tree Suites Pune,Pune,7604,4.3
+h1311,Lemon Tree Premium Jaipur,Jaipur,7862,3.4
+h1312,Treebo Inn Ghaziabad,Ghaziabad,11463,3.5
+h1313,FabHotels Suites Goa,Goa,6398,3.8
+h1314,Lemon Tree Suites Goa,Goa,14672,3.4
+h1315,Oyo Resort Bhubaneswar,Bhubaneswar,15382,5.0
+h1316,FabHotels Resort Faridabad,Faridabad,8460,3.8
+h1317,Taj Grand Bangalore,Bangalore,2097,3.4
+h1318,Oyo Palace Aurangabad,Aurangabad,18374,4.6
+h1319,Taj Inn Jalandhar,Jalandhar,15639,4.3
+h1320,Treebo Inn Coimbatore,Coimbatore,9994,3.6
+h1321,FabHotels Grand Rajkot,Rajkot,1064,4.4
+h1322,Treebo Suites Jabalpur,Jabalpur,15690,4.7
+h1323,Novotel Resort Visakhapatnam,Visakhapatnam,6504,3.2
+h1324,Oberoi Premium Aligarh,Aligarh,3810,4.5
+h1325,ITC Boutique Rishikesh,Rishikesh,19136,3.0
+h1326,Treebo Grand Bhopal,Bhopal,4732,4.0
+h1327,Taj Premium Jalandhar,Jalandhar,18310,4.1
+h1328,Treebo Inn Navi Mumbai,Navi Mumbai,4681,4.4
+h1329,FabHotels Premium Nagpur,Nagpur,3491,3.0
+h1330,Oyo Boutique Thane,Thane,16043,3.3
+h1331,Lemon Tree Grand Solapur,Solapur,5684,3.6
+h1332,Oyo Palace Meerut,Meerut,18022,3.4
+h1333,Marriott Resort Darjeeling,Darjeeling,5054,4.9
+h1334,Radisson Resort Aligarh,Aligarh,6260,4.2
+h1335,Novotel Resort Nagpur,Nagpur,8533,4.8
+h1336,FabHotels Premium Lucknow,Lucknow,12049,3.5
+h1337,Novotel Suites Vadodara,Vadodara,11373,3.3
+h1338,Oberoi Premium Srinagar,Srinagar,15904,3.5
+h1339,Marriott Suites Ranchi,Ranchi,6232,3.8
+h1340,Oberoi Inn Indore,Indore,5797,4.0
+h1341,FabHotels Premium Solapur,Solapur,15669,4.9
+h1342,Oberoi Suites Manali,Manali,13532,3.3
+h1343,FabHotels Boutique Nashik,Nashik,18067,3.7
+h1344,Taj Boutique Thiruvananthapuram,Thiruvananthapuram,11168,3.6
+h1345,Taj Inn Allahabad,Allahabad,19684,4.1
+h1346,Novotel Premium Solapur,Solapur,7030,4.2
+h1347,Taj Boutique Rajkot,Rajkot,17664,4.4
+h1348,Radisson Suites Bhopal,Bhopal,18788,4.3
+h1349,Oberoi Palace Kolkata,Kolkata,16050,3.4
+h1350,ITC Suites Jodhpur,Jodhpur,1605,3.4
+h1351,Treebo Premium Kota,Kota,13929,4.3
+h1352,Oyo Suites Rishikesh,Rishikesh,3069,4.7
+h1353,Radisson Resort Kanpur,Kanpur,4639,3.3
+h1354,Radisson Inn Darjeeling,Darjeeling,5835,3.7
+h1355,Oberoi Palace Visakhapatnam,Visakhapatnam,15210,4.1
+h1356,Treebo Grand Faridabad,Faridabad,6224,5.0
+h1357,Novotel Resort Aligarh,Aligarh,7462,4.4
+h1358,Taj Suites Jaipur,Jaipur,18176,3.5
+h1359,Lemon Tree Resort Gangtok,Gangtok,18964,4.1
+h1360,Oberoi Grand Kolkata,Kolkata,1882,4.6
+h1361,Taj Grand Kanpur,Kanpur,16225,3.4
+h1362,Taj Premium Srinagar,Srinagar,11433,3.5
+h1363,ITC Suites Dhanbad,Dhanbad,3725,3.1
+h1364,FabHotels Resort Goa,Goa,2280,4.7
+h1365,ITC Resort Kota,Kota,17105,4.4
+h1366,Novotel Palace Kochi,Kochi,19330,3.4
+h1367,FabHotels Boutique Rajkot,Rajkot,9403,4.3
+h1368,Marriott Grand Delhi,Delhi,6486,3.1
+h1369,ITC Palace Dhanbad,Dhanbad,15849,4.4
+h1370,ITC Grand Patna,Patna,4716,4.8
+h1371,Treebo Resort Solapur,Solapur,6951,4.4
+h1372,Oberoi Premium Bhubaneswar,Bhubaneswar,13148,3.2
+h1373,Oyo Palace Indore,Indore,18997,3.5
+h1374,Oyo Premium Pune,Pune,9092,3.8
+h1375,Oyo Palace Thane,Thane,17672,4.2
+h1376,Oyo Resort Amritsar,Amritsar,2971,4.6
+h1377,Taj Inn Pune,Pune,16415,3.7
+h1378,Lemon Tree Boutique Vadodara,Vadodara,18375,4.2
+h1379,Taj Inn Gurgaon,Gurgaon,11095,3.9
+h1380,Taj Inn Varanasi,Varanasi,7387,5.0
+h1381,Treebo Suites Gwalior,Gwalior,3072,4.9
+h1382,ITC Inn Allahabad,Allahabad,4159,4.0
+h1383,ITC Palace Bangalore,Bangalore,10407,3.1
+h1384,Oyo Boutique Kota,Kota,4216,4.7
+h1385,FabHotels Boutique Solapur,Solapur,6755,4.7
+h1386,FabHotels Premium Kolkata,Kolkata,17168,3.9
+h1387,Radisson Grand Mumbai,Mumbai,18218,4.7
+h1388,Oyo Palace Ranchi,Ranchi,3918,3.1
+h1389,Lemon Tree Suites Rajkot,Rajkot,8208,4.5
+h1390,Lemon Tree Grand Thiruvananthapuram,Thiruvananthapuram,9341,4.1
+h1391,Oyo Grand Mumbai,Mumbai,18031,4.8
+h1392,FabHotels Boutique Mysore,Mysore,2392,3.9
+h1393,Oberoi Inn Shimla,Shimla,6091,3.4
+h1394,Novotel Boutique Srinagar,Srinagar,8073,3.4
+h1395,Oyo Grand Thiruvananthapuram,Thiruvananthapuram,11393,3.8
+h1396,Radisson Boutique Howrah,Howrah,3520,4.4
+h1397,Marriott Premium Vijayawada,Vijayawada,7334,4.6
+h1398,ITC Suites Mysore,Mysore,1288,3.3
+h1399,Radisson Boutique Jabalpur,Jabalpur,10484,4.4
+h1400,Oyo Inn Aligarh,Aligarh,19426,3.4
+h1401,Novotel Resort Ahmedabad,Ahmedabad,2612,3.4
+h1402,Marriott Resort Thiruvananthapuram,Thiruvananthapuram,1752,3.7
+h1403,FabHotels Premium Rishikesh,Rishikesh,1900,4.9
+h1404,ITC Inn Howrah,Howrah,4892,3.5
+h1405,Marriott Grand Jaipur,Jaipur,16819,4.3
+h1406,Taj Premium Gwalior,Gwalior,1201,4.4
+h1407,FabHotels Resort Allahabad,Allahabad,15549,4.1
+h1408,Oberoi Grand Madurai,Madurai,4359,4.4
+h1409,Oyo Inn Mumbai,Mumbai,16796,3.9
+h1410,Taj Suites Coimbatore,Coimbatore,1422,3.4
+h1411,Treebo Palace Ahmedabad,Ahmedabad,18083,5.0
+h1412,Oyo Palace Vadodara,Vadodara,2003,4.2
+h1413,Oyo Suites Visakhapatnam,Visakhapatnam,1104,3.8
+h1414,Lemon Tree Resort Darjeeling,Darjeeling,15337,4.7
+h1415,Lemon Tree Palace Srinagar,Srinagar,15756,3.9
+h1416,Oyo Palace Darjeeling,Darjeeling,1842,3.1
+h1417,Novotel Palace Allahabad,Allahabad,19847,3.9
+h1418,Marriott Inn Manali,Manali,3445,4.4
+h1419,FabHotels Grand Vijayawada,Vijayawada,15342,4.5
+h1420,Treebo Suites Raipur,Raipur,11035,4.0
+h1421,Oyo Boutique Mumbai,Mumbai,17345,4.1
+h1422,Radisson Palace Amritsar,Amritsar,2299,4.8
+h1423,Marriott Suites Solapur,Solapur,15876,3.3
+h1424,Lemon Tree Suites Gangtok,Gangtok,3043,4.8
+h1425,Oyo Inn Dhanbad,Dhanbad,11959,3.9
+h1426,Taj Palace Agra,Agra,11241,4.5
+h1427,ITC Boutique Kota,Kota,4370,4.7
+h1428,Oyo Resort Ghaziabad,Ghaziabad,10249,3.6
+h1429,FabHotels Resort Bangalore,Bangalore,1188,4.4
+h1430,Oyo Grand Chandigarh,Chandigarh,1615,3.3
+h1431,Marriott Palace Darjeeling,Darjeeling,14134,4.1
+h1432,Lemon Tree Grand Goa,Goa,12939,4.9
+h1433,Treebo Resort Vadodara,Vadodara,8947,4.4
+h1434,Taj Resort Amritsar,Amritsar,5878,4.4
+h1435,Taj Resort Chandigarh,Chandigarh,13825,4.3
+h1436,Treebo Inn Srinagar,Srinagar,16534,4.8
+h1437,Oberoi Resort Patna,Patna,17417,4.1
+h1438,FabHotels Premium Thane,Thane,8296,4.6
+h1439,Novotel Resort Kochi,Kochi,11967,3.6
+h1440,Lemon Tree Suites Guwahati,Guwahati,10121,4.3
+h1441,ITC Inn Shimla,Shimla,11802,3.9
+h1442,Treebo Resort Thiruvananthapuram,Thiruvananthapuram,17530,4.1
+h1443,FabHotels Inn Ghaziabad,Ghaziabad,13654,4.6
+h1444,Treebo Boutique Ghaziabad,Ghaziabad,7693,4.5
+h1445,Oyo Inn Navi Mumbai,Navi Mumbai,6614,3.7
+h1446,Treebo Boutique Shimla,Shimla,18701,4.8
+h1447,Radisson Suites Patna,Patna,19229,4.1
+h1448,Oyo Suites Ranchi,Ranchi,10655,5.0
+h1449,Marriott Resort Gurgaon,Gurgaon,13901,4.2
+h1450,Treebo Palace Varanasi,Varanasi,19713,5.0
+h1451,Treebo Grand Jabalpur,Jabalpur,10480,3.8
+h1452,Lemon Tree Inn Patna,Patna,5434,3.1
+h1453,Lemon Tree Palace Kochi,Kochi,8203,4.5
+h1454,Lemon Tree Inn Navi Mumbai,Navi Mumbai,6960,3.3
+h1455,Marriott Resort Agra,Agra,2126,4.8
+h1456,ITC Resort Guwahati,Guwahati,3693,4.7
+h1457,Oyo Grand Raipur,Raipur,12097,3.5
+h1458,Treebo Premium Salem,Salem,18672,3.9
+h1459,Oyo Resort Thane,Thane,3538,3.7
+h1460,ITC Premium Srinagar,Srinagar,7550,4.5
+h1461,Taj Inn Chandigarh,Chandigarh,11017,3.7
+h1462,Oyo Grand Jabalpur,Jabalpur,3120,4.9
+h1463,Radisson Palace Thiruvananthapuram,Thiruvananthapuram,13771,3.7
+h1464,Treebo Suites Coimbatore,Coimbatore,17714,4.5
+h1465,Novotel Boutique Kota,Kota,14428,3.8
+h1466,Marriott Resort Vijayawada,Vijayawada,7526,4.5
+h1467,Novotel Suites Navi Mumbai,Navi Mumbai,16538,3.4
+h1468,Taj Inn Thiruvananthapuram,Thiruvananthapuram,13970,3.3
+h1469,Taj Resort Guwahati,Guwahati,17494,3.4
+h1470,Novotel Inn Howrah,Howrah,18643,3.9
+h1471,Taj Suites Indore,Indore,1019,4.3
+h1472,Oberoi Suites Faridabad,Faridabad,15305,3.3
+h1473,Treebo Boutique Nagpur,Nagpur,11017,3.3
+h1474,ITC Inn Darjeeling,Darjeeling,11857,4.0
+h1475,ITC Resort Kanpur,Kanpur,15486,4.8
+h1476,Marriott Palace Indore,Indore,19143,4.5
+h1477,Treebo Palace Mumbai,Mumbai,12690,3.5
+h1478,Oyo Palace Thane,Thane,10699,4.3
+h1479,Novotel Grand Bangalore,Bangalore,15804,4.7
+h1480,Radisson Resort Delhi,Delhi,17151,3.5
+h1481,Oberoi Suites Jodhpur,Jodhpur,6446,4.1
+h1482,Lemon Tree Resort Srinagar,Srinagar,16886,4.7
+h1483,FabHotels Resort Delhi,Delhi,5148,3.1
+h1484,Oyo Palace Aligarh,Aligarh,13287,3.7
+h1485,Taj Suites Thiruvananthapuram,Thiruvananthapuram,13757,3.6
+h1486,Taj Premium Solapur,Solapur,17084,3.1
+h1487,Treebo Palace Kolkata,Kolkata,13171,3.1
+h1488,Oberoi Resort Darjeeling,Darjeeling,11934,3.2
+h1489,FabHotels Premium Amritsar,Amritsar,16888,4.7
+h1490,Radisson Palace Manali,Manali,17997,3.3
+h1491,Oyo Palace Mysore,Mysore,10801,4.4
+h1492,Taj Inn Mysore,Mysore,2841,3.0
+h1493,ITC Grand Nagpur,Nagpur,14549,4.0
+h1494,FabHotels Resort Jabalpur,Jabalpur,5534,4.5
+h1495,Radisson Suites Shimla,Shimla,5205,4.2
+h1496,Oyo Resort Patna,Patna,12639,3.2
+h1497,FabHotels Premium Ahmedabad,Ahmedabad,11108,4.0
+h1498,Lemon Tree Boutique Aligarh,Aligarh,11243,4.9
+h1499,Radisson Suites Faridabad,Faridabad,16521,4.1

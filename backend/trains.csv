@@ -1,0 +1,1451 @@
+id,name,source,destination,date,departure_time,duration,price,status
+52074,Duronto Express,Pune,Gwalior,2026-02-25,01:15,28h 15m,1625,Available
+25257,Shatabdi Express,Kochi,Bhubaneswar,2026-02-25,18:30,22h 15m,802,Waitlist 74
+31748,Shatabdi Express,Goa,Ranchi,2026-02-25,13:00,17h 15m,2617,Waitlist 86
+54420,Vande Bharat,Delhi,Bangalore,2026-02-25,01:30,12h 15m,735,Available
+65165,Rajdhani Express,Ahmedabad,Vijayawada,2026-02-25,12:15,13h 15m,1121,Waitlist 78
+40326,Shatabdi Express,Delhi,Jaisalmer,2026-02-25,19:15,29h 15m,3721,Available
+62270,Garib Rath,Hyderabad,Madurai,2026-02-25,01:00,4h 15m,1491,Available
+19167,Duronto Express,Pune,Hyderabad,2026-02-25,17:45,4h 15m,1362,Available
+17720,Garib Rath,Surat,Pune,2026-02-25,18:45,14h 15m,3514,Waitlist 12
+73778,Sampark Kranti,Jaipur,Gangtok,2026-02-25,16:00,11h 15m,3629,Waitlist 72
+11980,Rajdhani Express,Ludhiana,Vijayawada,2026-02-25,09:00,19h 15m,1479,Available
+70769,Vande Bharat,Shimla,Mumbai,2026-02-25,20:15,9h 15m,3738,Waitlist 28
+70858,Sampark Kranti,Bhubaneswar,Trichy,2026-02-25,05:30,12h 15m,3153,Available
+99470,Garib Rath,Amritsar,Trichy,2026-02-25,12:15,20h 15m,1748,Waitlist 37
+86480,Garib Rath,Tirupati,Madurai,2026-02-25,07:15,20h 15m,3335,Waitlist 27
+93872,Garib Rath,Aurangabad,Hampi,2026-02-25,01:30,9h 15m,1649,Waitlist 95
+59531,Garib Rath,Hyderabad,Srinagar,2026-02-25,18:45,14h 15m,735,Available
+54343,Vande Bharat,Gwalior,Gangtok,2026-02-25,14:00,29h 15m,2837,Available
+10373,Rajdhani Express,Haridwar,Hampi,2026-02-25,03:30,17h 15m,2162,Waitlist 41
+88018,Rajdhani Express,Pune,Goa,2026-02-25,10:30,28h 15m,2486,Available
+37641,Sampark Kranti,Mangalore,Kolkata,2026-02-25,23:15,14h 15m,3172,Waitlist 10
+63293,Duronto Express,Port Blair,Nashik,2026-02-25,20:45,22h 15m,3732,Waitlist 87
+15161,Garib Rath,Guwahati,Kolkata,2026-02-25,17:00,16h 15m,3668,Available
+26252,Duronto Express,Kolkata,Rishikesh,2026-02-25,16:15,5h 15m,1646,Available
+14610,Shatabdi Express,Guwahati,Ludhiana,2026-02-25,19:00,30h 15m,2816,Available
+92322,Garib Rath,Udaipur,Srinagar,2026-02-25,08:15,16h 15m,1063,Available
+97778,Vande Bharat,Rishikesh,Dehradun,2026-02-25,03:15,29h 15m,2583,Waitlist 26
+48664,Duronto Express,Raipur,Gangtok,2026-02-25,14:00,23h 15m,1675,Available
+54767,Garib Rath,Jaisalmer,Agra,2026-02-25,14:00,22h 15m,3373,Waitlist 80
+39930,Shatabdi Express,Gangtok,Delhi,2026-02-25,17:00,13h 15m,980,Waitlist 92
+22253,Garib Rath,Varanasi,Chennai,2026-02-25,20:45,4h 15m,845,Available
+94880,Rajdhani Express,Mumbai,Ranchi,2026-02-25,01:00,30h 15m,3588,Waitlist 6
+62266,Vande Bharat,Mangalore,Jaisalmer,2026-02-25,11:45,12h 15m,425,Available
+10035,Rajdhani Express,Nashik,Hyderabad,2026-02-25,15:00,17h 15m,2963,Waitlist 72
+32849,Shatabdi Express,Bhopal,Srinagar,2026-02-25,16:15,24h 15m,744,Waitlist 27
+64614,Vande Bharat,Lucknow,Mangalore,2026-02-25,16:30,22h 15m,2726,Waitlist 26
+82096,Sampark Kranti,Delhi,Patna,2026-02-25,03:15,24h 15m,2486,Available
+36986,Rajdhani Express,Coimbatore,Manali,2026-02-25,21:15,9h 15m,2161,Waitlist 97
+14519,Duronto Express,Hyderabad,Shimla,2026-02-25,00:45,9h 15m,811,Available
+58129,Sampark Kranti,Port Blair,Rishikesh,2026-02-25,19:15,24h 15m,2652,Available
+39401,Shatabdi Express,Chennai,Haridwar,2026-02-25,19:00,18h 15m,3612,Available
+99787,Rajdhani Express,Jaisalmer,Rishikesh,2026-02-25,13:15,27h 15m,1270,Waitlist 96
+33476,Vande Bharat,Haridwar,Trichy,2026-02-25,16:15,27h 15m,3480,Available
+77506,Sampark Kranti,Udaipur,Coimbatore,2026-02-25,16:30,29h 15m,953,Available
+90711,Duronto Express,Mangalore,Indore,2026-02-25,01:00,24h 15m,455,Available
+15811,Rajdhani Express,Guwahati,Rishikesh,2026-02-25,04:30,5h 15m,3721,Waitlist 77
+26541,Shatabdi Express,Varanasi,Visakhapatnam,2026-02-25,12:30,28h 15m,1234,Available
+42608,Sampark Kranti,Srinagar,Mysore,2026-02-25,06:45,11h 15m,1995,Waitlist 79
+38480,Garib Rath,Coimbatore,Visakhapatnam,2026-02-25,06:30,10h 15m,391,Waitlist 37
+94496,Rajdhani Express,Lucknow,Hyderabad,2026-02-25,19:45,15h 15m,305,Waitlist 40
+65840,Vande Bharat,Darjeeling,Trichy,2026-02-26,03:15,16h 15m,3541,Available
+20398,Shatabdi Express,Udaipur,Tirupati,2026-02-26,13:30,25h 15m,1576,Available
+86406,Duronto Express,Dehradun,Visakhapatnam,2026-02-26,13:30,22h 15m,1406,Available
+91435,Vande Bharat,Udaipur,Delhi,2026-02-26,07:45,10h 15m,2477,Available
+26687,Rajdhani Express,Delhi,Dehradun,2026-02-26,07:00,23h 15m,2830,Available
+48918,Duronto Express,Chennai,Mumbai,2026-02-26,07:45,16h 15m,2482,Available
+90117,Sampark Kranti,Bhubaneswar,Manali,2026-02-26,04:45,17h 15m,3106,Waitlist 10
+83669,Vande Bharat,Port Blair,Dehradun,2026-02-26,00:45,20h 15m,3073,Available
+74349,Sampark Kranti,Hyderabad,Aurangabad,2026-02-26,09:30,20h 15m,562,Waitlist 49
+88033,Rajdhani Express,Chandigarh,Rishikesh,2026-02-26,21:45,10h 15m,791,Waitlist 32
+57999,Garib Rath,Haridwar,Nagpur,2026-02-26,07:30,9h 15m,1734,Available
+47120,Duronto Express,Nagpur,Indore,2026-02-26,19:15,7h 15m,1500,Available
+49411,Duronto Express,Ahmedabad,Udaipur,2026-02-26,02:00,19h 15m,3534,Waitlist 7
+35051,Shatabdi Express,Ahmedabad,Jaisalmer,2026-02-26,20:00,18h 15m,2074,Waitlist 23
+99055,Rajdhani Express,Varanasi,Visakhapatnam,2026-02-26,19:45,18h 15m,2933,Waitlist 93
+47603,Rajdhani Express,Visakhapatnam,Raipur,2026-02-26,06:15,21h 15m,1267,Waitlist 43
+89733,Garib Rath,Vadodara,Raipur,2026-02-26,05:45,19h 15m,2659,Waitlist 98
+32007,Duronto Express,Gangtok,Vadodara,2026-02-26,05:45,17h 15m,1906,Available
+96136,Garib Rath,Jodhpur,Coimbatore,2026-02-26,01:30,9h 15m,2292,Waitlist 24
+72910,Garib Rath,Jaisalmer,Rishikesh,2026-02-26,11:15,24h 15m,1178,Available
+82944,Shatabdi Express,Nagpur,Thiruvananthapuram,2026-02-26,21:00,22h 15m,663,Available
+59302,Vande Bharat,Kochi,Udaipur,2026-02-26,20:00,22h 15m,1843,Available
+79672,Vande Bharat,Surat,Chennai,2026-02-26,02:15,18h 15m,1974,Waitlist 72
+42306,Shatabdi Express,Tirupati,Patna,2026-02-26,01:30,27h 15m,1892,Waitlist 8
+92398,Shatabdi Express,Guwahati,Udaipur,2026-02-26,08:15,12h 15m,1297,Waitlist 68
+32088,Vande Bharat,Mangalore,Jodhpur,2026-02-26,10:00,7h 15m,2934,Waitlist 41
+36478,Shatabdi Express,Dehradun,Rishikesh,2026-02-26,02:15,12h 15m,3007,Waitlist 41
+13977,Shatabdi Express,Udaipur,Surat,2026-02-26,02:30,6h 15m,3077,Waitlist 94
+23346,Garib Rath,Bhubaneswar,Manali,2026-02-26,17:30,23h 15m,2697,Waitlist 47
+28557,Duronto Express,Tirupati,Mangalore,2026-02-26,15:45,30h 15m,1742,Waitlist 53
+50519,Duronto Express,Manali,Patna,2026-02-26,19:15,22h 15m,3035,Available
+89830,Vande Bharat,Hampi,Indore,2026-02-26,22:15,18h 15m,545,Waitlist 12
+55863,Shatabdi Express,Amritsar,Ranchi,2026-02-26,22:00,6h 15m,1760,Waitlist 45
+47260,Rajdhani Express,Darjeeling,Jaisalmer,2026-02-26,09:15,23h 15m,989,Available
+33025,Shatabdi Express,Aurangabad,Kochi,2026-02-26,14:15,28h 15m,2961,Waitlist 96
+63235,Vande Bharat,Madurai,Chennai,2026-02-26,13:45,7h 15m,2381,Waitlist 71
+17772,Duronto Express,Ludhiana,Manali,2026-02-26,02:45,13h 15m,466,Waitlist 78
+21055,Sampark Kranti,Gangtok,Srinagar,2026-02-26,14:45,19h 15m,3786,Waitlist 24
+20729,Garib Rath,Bangalore,Port Blair,2026-02-26,11:30,18h 15m,3342,Waitlist 66
+92619,Sampark Kranti,Dehradun,Raipur,2026-02-26,19:00,19h 15m,300,Available
+16531,Rajdhani Express,Agra,Trichy,2026-02-26,04:15,12h 15m,477,Available
+12162,Garib Rath,Nagpur,Jaipur,2026-02-26,20:15,21h 15m,1059,Waitlist 1
+94854,Sampark Kranti,Goa,Nashik,2026-02-26,22:00,9h 15m,876,Waitlist 9
+28582,Shatabdi Express,Surat,Darjeeling,2026-02-26,12:45,17h 15m,1012,Waitlist 17
+60405,Vande Bharat,Udaipur,Dehradun,2026-02-26,17:00,23h 15m,689,Waitlist 28
+62095,Rajdhani Express,Guwahati,Bangalore,2026-02-26,12:00,20h 15m,3942,Waitlist 33
+80702,Vande Bharat,Darjeeling,Bhubaneswar,2026-02-26,23:30,6h 15m,1982,Available
+65197,Duronto Express,Surat,Mangalore,2026-02-26,15:00,22h 15m,2074,Waitlist 61
+99102,Garib Rath,Ranchi,Agra,2026-02-26,04:00,29h 15m,3905,Waitlist 85
+34435,Sampark Kranti,Thiruvananthapuram,Darjeeling,2026-02-26,05:30,11h 15m,2148,Available
+67031,Duronto Express,Guwahati,Darjeeling,2026-02-27,21:00,16h 15m,1517,Available
+26381,Duronto Express,Jodhpur,Chandigarh,2026-02-27,22:15,12h 15m,467,Waitlist 91
+31818,Garib Rath,Thiruvananthapuram,Lucknow,2026-02-27,16:00,21h 15m,768,Available
+97826,Duronto Express,Ludhiana,Kozhikode,2026-02-27,13:45,19h 15m,970,Available
+19408,Vande Bharat,Goa,Mumbai,2026-02-27,21:45,18h 15m,1725,Waitlist 83
+83035,Sampark Kranti,Raipur,Jaipur,2026-02-27,16:45,19h 15m,1230,Waitlist 31
+61269,Vande Bharat,Port Blair,Haridwar,2026-02-27,09:45,20h 15m,3310,Waitlist 7
+62455,Vande Bharat,Raipur,Manali,2026-02-27,21:30,13h 15m,3289,Waitlist 43
+26540,Garib Rath,Agra,Chandigarh,2026-02-27,18:30,24h 15m,3005,Available
+15966,Sampark Kranti,Kozhikode,Raipur,2026-02-27,07:45,22h 15m,2123,Available
+73434,Vande Bharat,Mangalore,Ranchi,2026-02-27,07:30,17h 15m,3794,Waitlist 58
+24777,Shatabdi Express,Rishikesh,Visakhapatnam,2026-02-27,03:45,7h 15m,2940,Available
+59231,Duronto Express,Agra,Mangalore,2026-02-27,11:30,12h 15m,3442,Waitlist 21
+35349,Vande Bharat,Aurangabad,Manali,2026-02-27,12:45,4h 15m,2175,Waitlist 96
+37531,Shatabdi Express,Thiruvananthapuram,Pune,2026-02-27,11:30,6h 15m,1075,Waitlist 61
+51502,Sampark Kranti,Gwalior,Varanasi,2026-02-27,10:45,10h 15m,2455,Available
+49972,Duronto Express,Mumbai,Guwahati,2026-02-27,20:30,6h 15m,2044,Available
+64295,Vande Bharat,Aurangabad,Surat,2026-02-27,12:15,30h 15m,1480,Available
+14948,Garib Rath,Visakhapatnam,Haridwar,2026-02-27,17:45,22h 15m,3321,Waitlist 26
+74059,Vande Bharat,Raipur,Guwahati,2026-02-27,22:30,17h 15m,468,Available
+40614,Vande Bharat,Aurangabad,Udaipur,2026-02-27,15:45,14h 15m,3640,Available
+16210,Rajdhani Express,Kozhikode,Vadodara,2026-02-27,09:30,27h 15m,3077,Available
+82088,Duronto Express,Pune,Hampi,2026-02-27,17:00,24h 15m,501,Waitlist 76
+77742,Vande Bharat,Manali,Bhopal,2026-02-27,19:00,15h 15m,3291,Available
+39560,Shatabdi Express,Visakhapatnam,Mysore,2026-02-27,23:15,29h 15m,846,Waitlist 99
+12492,Duronto Express,Vadodara,Varanasi,2026-02-27,05:00,22h 15m,2842,Available
+46051,Rajdhani Express,Patna,Hampi,2026-02-27,10:30,9h 15m,2325,Waitlist 34
+24732,Garib Rath,Guwahati,Gwalior,2026-02-27,12:30,20h 15m,2875,Waitlist 4
+76634,Rajdhani Express,Hyderabad,Udaipur,2026-02-27,01:45,20h 15m,2581,Available
+86931,Vande Bharat,Nagpur,Coimbatore,2026-02-27,15:00,17h 15m,3927,Available
+72702,Garib Rath,Thiruvananthapuram,Manali,2026-02-27,02:30,28h 15m,2856,Waitlist 24
+34334,Duronto Express,Kolkata,Madurai,2026-02-27,22:00,7h 15m,2622,Waitlist 60
+10830,Shatabdi Express,Tirupati,Dehradun,2026-02-27,09:45,16h 15m,873,Waitlist 67
+62956,Vande Bharat,Chandigarh,Trichy,2026-02-27,15:30,20h 15m,2218,Waitlist 18
+91850,Duronto Express,Thiruvananthapuram,Vijayawada,2026-02-27,10:15,15h 15m,2871,Waitlist 77
+42399,Duronto Express,Goa,Agra,2026-02-27,17:45,10h 15m,3869,Waitlist 62
+30915,Garib Rath,Bhopal,Kochi,2026-02-27,12:00,26h 15m,2172,Waitlist 3
+48497,Shatabdi Express,Bangalore,Gwalior,2026-02-27,02:30,18h 15m,563,Waitlist 86
+84214,Vande Bharat,Indore,Udaipur,2026-02-27,11:45,15h 15m,664,Available
+43050,Garib Rath,Varanasi,Manali,2026-02-27,14:30,14h 15m,3399,Available
+24722,Garib Rath,Delhi,Aurangabad,2026-02-27,05:15,26h 15m,3367,Waitlist 90
+73879,Shatabdi Express,Tirupati,Trichy,2026-02-27,21:00,12h 15m,2621,Waitlist 65
+30436,Shatabdi Express,Indore,Aurangabad,2026-02-27,06:45,20h 15m,1615,Available
+86921,Garib Rath,Vijayawada,Agra,2026-02-27,10:15,11h 15m,1428,Waitlist 21
+90969,Rajdhani Express,Manali,Bhopal,2026-02-27,15:00,4h 15m,1951,Waitlist 2
+34346,Garib Rath,Bangalore,Hampi,2026-02-27,04:00,4h 15m,1897,Waitlist 26
+37535,Duronto Express,Port Blair,Surat,2026-02-27,14:30,25h 15m,3851,Waitlist 8
+64374,Shatabdi Express,Gangtok,Surat,2026-02-27,06:30,23h 15m,1564,Available
+41398,Garib Rath,Vijayawada,Hampi,2026-02-27,15:15,14h 15m,3270,Available
+45038,Shatabdi Express,Surat,Kolkata,2026-02-27,09:15,30h 15m,740,Waitlist 15
+31694,Rajdhani Express,Darjeeling,Manali,2026-02-28,06:45,14h 15m,828,Waitlist 16
+54927,Shatabdi Express,Ludhiana,Agra,2026-02-28,19:45,13h 15m,3014,Available
+85425,Vande Bharat,Haridwar,Indore,2026-02-28,22:15,12h 15m,3028,Waitlist 29
+89554,Duronto Express,Visakhapatnam,Coimbatore,2026-02-28,20:45,15h 15m,2354,Available
+15618,Vande Bharat,Hampi,Bangalore,2026-02-28,12:30,27h 15m,753,Waitlist 98
+12127,Rajdhani Express,Pune,Varanasi,2026-02-28,09:30,8h 15m,3014,Waitlist 45
+10918,Rajdhani Express,Mangalore,Hampi,2026-02-28,19:15,29h 15m,1827,Available
+10271,Shatabdi Express,Agra,Hyderabad,2026-02-28,07:30,6h 15m,1027,Waitlist 59
+39960,Garib Rath,Darjeeling,Dehradun,2026-02-28,04:00,11h 15m,2281,Waitlist 100
+45932,Shatabdi Express,Rishikesh,Gangtok,2026-02-28,14:00,26h 15m,2753,Waitlist 82
+92283,Duronto Express,Jaipur,Manali,2026-02-28,23:00,25h 15m,3225,Waitlist 77
+27531,Rajdhani Express,Guwahati,Gwalior,2026-02-28,21:00,23h 15m,825,Available
+74622,Rajdhani Express,Hampi,Darjeeling,2026-02-28,18:15,7h 15m,2063,Waitlist 57
+42842,Garib Rath,Hampi,Vadodara,2026-02-28,23:45,5h 15m,1340,Waitlist 35
+32826,Rajdhani Express,Tirupati,Chandigarh,2026-02-28,07:00,25h 15m,3411,Available
+14064,Rajdhani Express,Darjeeling,Raipur,2026-02-28,04:45,25h 15m,3282,Waitlist 59
+32280,Vande Bharat,Kozhikode,Goa,2026-02-28,23:45,8h 15m,1031,Waitlist 61
+74210,Duronto Express,Mangalore,Vijayawada,2026-02-28,00:45,19h 15m,963,Waitlist 48
+67534,Shatabdi Express,Guwahati,Hyderabad,2026-02-28,17:15,10h 15m,970,Waitlist 30
+18408,Rajdhani Express,Indore,Jaipur,2026-02-28,10:00,13h 15m,1161,Available
+47764,Shatabdi Express,Mysore,Delhi,2026-02-28,19:15,11h 15m,986,Available
+37705,Garib Rath,Delhi,Gwalior,2026-02-28,13:15,29h 15m,2612,Waitlist 78
+60878,Sampark Kranti,Raipur,Chennai,2026-02-28,16:00,13h 15m,1050,Available
+60817,Shatabdi Express,Lucknow,Surat,2026-02-28,07:00,10h 15m,409,Waitlist 76
+35533,Garib Rath,Nashik,Mangalore,2026-02-28,09:00,29h 15m,686,Available
+74282,Sampark Kranti,Visakhapatnam,Ludhiana,2026-02-28,05:30,15h 15m,2959,Waitlist 97
+28720,Rajdhani Express,Shimla,Goa,2026-02-28,16:15,21h 15m,3407,Available
+65758,Duronto Express,Rishikesh,Kozhikode,2026-02-28,19:30,23h 15m,756,Available
+51729,Duronto Express,Delhi,Nagpur,2026-02-28,06:00,14h 15m,2788,Available
+27766,Shatabdi Express,Bhubaneswar,Dehradun,2026-02-28,06:30,21h 15m,1569,Waitlist 54
+65504,Shatabdi Express,Hyderabad,Agra,2026-02-28,16:00,21h 15m,532,Waitlist 76
+58683,Rajdhani Express,Surat,Tirupati,2026-02-28,09:30,15h 15m,3825,Waitlist 94
+68292,Shatabdi Express,Mysore,Shimla,2026-02-28,17:00,16h 15m,1171,Waitlist 10
+85745,Vande Bharat,Delhi,Indore,2026-02-28,13:00,16h 15m,1658,Available
+75140,Shatabdi Express,Mysore,Ahmedabad,2026-02-28,08:45,7h 15m,1090,Available
+76301,Duronto Express,Raipur,Darjeeling,2026-02-28,13:15,19h 15m,799,Waitlist 12
+54489,Rajdhani Express,Chennai,Kozhikode,2026-02-28,07:30,23h 15m,3818,Available
+98860,Rajdhani Express,Vadodara,Hampi,2026-02-28,08:00,16h 15m,1156,Available
+29582,Rajdhani Express,Indore,Jaipur,2026-02-28,03:45,15h 15m,3511,Waitlist 88
+58671,Vande Bharat,Bangalore,Nashik,2026-02-28,21:45,6h 15m,3448,Waitlist 99
+83383,Garib Rath,Vadodara,Jodhpur,2026-02-28,19:15,21h 15m,2028,Waitlist 38
+47061,Duronto Express,Mangalore,Kolkata,2026-02-28,21:00,14h 15m,1825,Available
+19199,Rajdhani Express,Tirupati,Jaisalmer,2026-02-28,09:00,23h 15m,2987,Waitlist 74
+83259,Shatabdi Express,Thiruvananthapuram,Bhopal,2026-02-28,17:45,16h 15m,3463,Waitlist 61
+14474,Rajdhani Express,Indore,Delhi,2026-02-28,09:45,23h 15m,2992,Available
+97350,Garib Rath,Tirupati,Ludhiana,2026-02-28,07:30,6h 15m,1386,Waitlist 72
+33387,Sampark Kranti,Jaisalmer,Kozhikode,2026-02-28,08:15,25h 15m,2834,Available
+59518,Garib Rath,Bangalore,Thiruvananthapuram,2026-02-28,16:00,8h 15m,2989,Available
+19299,Shatabdi Express,Nagpur,Bhopal,2026-02-28,19:00,24h 15m,3972,Waitlist 63
+24839,Sampark Kranti,Bangalore,Indore,2026-02-28,09:45,18h 15m,1906,Waitlist 21
+32944,Sampark Kranti,Shimla,Jaipur,2026-03-01,16:15,8h 15m,1422,Available
+85076,Vande Bharat,Pune,Gwalior,2026-03-01,13:00,23h 15m,1612,Available
+28252,Garib Rath,Srinagar,Rishikesh,2026-03-01,15:30,15h 15m,835,Available
+71635,Garib Rath,Bhopal,Vadodara,2026-03-01,03:30,23h 15m,517,Available
+37125,Garib Rath,Mysore,Agra,2026-03-01,11:00,13h 15m,1915,Available
+71500,Vande Bharat,Bhubaneswar,Jaisalmer,2026-03-01,00:30,14h 15m,3657,Waitlist 49
+40406,Vande Bharat,Gwalior,Vadodara,2026-03-01,21:30,14h 15m,3761,Available
+15467,Rajdhani Express,Hampi,Coimbatore,2026-03-01,00:30,20h 15m,3886,Waitlist 61
+46672,Rajdhani Express,Kolkata,Coimbatore,2026-03-01,01:00,16h 15m,3051,Available
+55322,Vande Bharat,Gwalior,Mysore,2026-03-01,13:15,15h 15m,1037,Waitlist 95
+99442,Rajdhani Express,Coimbatore,Manali,2026-03-01,08:30,5h 15m,3558,Waitlist 17
+85849,Garib Rath,Udaipur,Nashik,2026-03-01,03:15,19h 15m,1876,Waitlist 2
+98176,Garib Rath,Mumbai,Delhi,2026-03-01,17:30,29h 15m,2172,Waitlist 86
+40880,Garib Rath,Bhopal,Amritsar,2026-03-01,02:45,16h 15m,1234,Waitlist 82
+31694,Rajdhani Express,Lucknow,Bhubaneswar,2026-03-01,10:15,11h 15m,480,Available
+86121,Vande Bharat,Kochi,Pune,2026-03-01,00:15,29h 15m,1883,Waitlist 24
+88053,Sampark Kranti,Bangalore,Kolkata,2026-03-01,04:30,11h 15m,2444,Available
+59578,Shatabdi Express,Vijayawada,Bhopal,2026-03-01,10:30,30h 15m,3339,Available
+62529,Garib Rath,Chandigarh,Mumbai,2026-03-01,05:15,17h 15m,4000,Available
+77635,Shatabdi Express,Goa,Vijayawada,2026-03-01,01:30,7h 15m,3583,Waitlist 64
+20711,Vande Bharat,Darjeeling,Shimla,2026-03-01,15:00,11h 15m,1093,Waitlist 25
+15138,Rajdhani Express,Vijayawada,Bangalore,2026-03-01,23:00,18h 15m,899,Waitlist 61
+31766,Shatabdi Express,Vijayawada,Mangalore,2026-03-01,00:45,17h 15m,1235,Waitlist 34
+85519,Duronto Express,Kozhikode,Ludhiana,2026-03-01,04:30,28h 15m,2110,Waitlist 39
+24334,Rajdhani Express,Chandigarh,Tirupati,2026-03-01,17:15,8h 15m,986,Waitlist 93
+86479,Shatabdi Express,Guwahati,Bhopal,2026-03-01,17:30,23h 15m,1388,Waitlist 39
+58361,Vande Bharat,Trichy,Mumbai,2026-03-01,00:45,29h 15m,1381,Waitlist 29
+27674,Duronto Express,Ranchi,Port Blair,2026-03-01,12:15,23h 15m,1413,Available
+56202,Vande Bharat,Indore,Tirupati,2026-03-01,00:15,23h 15m,2695,Available
+28675,Garib Rath,Port Blair,Raipur,2026-03-01,17:30,17h 15m,2333,Available
+24603,Vande Bharat,Gangtok,Bangalore,2026-03-01,07:00,23h 15m,1219,Waitlist 50
+41262,Garib Rath,Amritsar,Trichy,2026-03-01,00:45,15h 15m,3601,Waitlist 96
+13091,Vande Bharat,Aurangabad,Pune,2026-03-01,10:15,11h 15m,3745,Available
+33655,Vande Bharat,Dehradun,Lucknow,2026-03-01,22:45,15h 15m,1960,Waitlist 62
+83927,Duronto Express,Gangtok,Srinagar,2026-03-01,01:45,6h 15m,2610,Waitlist 93
+33928,Shatabdi Express,Bhopal,Kochi,2026-03-01,08:30,27h 15m,1665,Waitlist 63
+33817,Duronto Express,Shimla,Gangtok,2026-03-01,21:45,11h 15m,2345,Available
+27117,Duronto Express,Jaipur,Kozhikode,2026-03-01,18:00,11h 15m,2556,Waitlist 88
+60853,Rajdhani Express,Agra,Madurai,2026-03-01,07:00,19h 15m,1936,Waitlist 66
+80870,Garib Rath,Ranchi,Coimbatore,2026-03-01,15:30,29h 15m,684,Waitlist 90
+77752,Vande Bharat,Port Blair,Raipur,2026-03-01,00:30,11h 15m,444,Waitlist 91
+79890,Shatabdi Express,Port Blair,Jodhpur,2026-03-01,23:15,7h 15m,2027,Available
+11907,Duronto Express,Ludhiana,Mumbai,2026-03-01,04:00,25h 15m,2635,Waitlist 3
+19677,Garib Rath,Haridwar,Jodhpur,2026-03-01,01:15,14h 15m,2652,Waitlist 91
+23972,Vande Bharat,Patna,Jaipur,2026-03-01,10:45,15h 15m,821,Available
+90741,Garib Rath,Rishikesh,Jaisalmer,2026-03-01,07:15,4h 15m,1526,Available
+18625,Duronto Express,Varanasi,Vijayawada,2026-03-01,10:00,8h 15m,991,Available
+81071,Rajdhani Express,Goa,Darjeeling,2026-03-01,20:30,29h 15m,3948,Available
+97423,Shatabdi Express,Indore,Gwalior,2026-03-01,23:45,6h 15m,1489,Available
+24851,Duronto Express,Kolkata,Agra,2026-03-01,21:30,27h 15m,2048,Available
+62228,Duronto Express,Kolkata,Dehradun,2026-03-02,13:00,20h 15m,1761,Waitlist 41
+15159,Rajdhani Express,Raipur,Nagpur,2026-03-02,12:45,8h 15m,3846,Available
+97882,Shatabdi Express,Kozhikode,Delhi,2026-03-02,16:00,13h 15m,3463,Waitlist 84
+30366,Vande Bharat,Hampi,Mangalore,2026-03-02,18:15,4h 15m,2554,Waitlist 92
+72513,Duronto Express,Nagpur,Kozhikode,2026-03-02,07:30,11h 15m,2208,Waitlist 73
+33424,Vande Bharat,Darjeeling,Amritsar,2026-03-02,19:15,16h 15m,1705,Waitlist 87
+91867,Vande Bharat,Patna,Nagpur,2026-03-02,07:45,12h 15m,1589,Waitlist 82
+53244,Rajdhani Express,Rishikesh,Raipur,2026-03-02,21:00,23h 15m,1865,Available
+43249,Shatabdi Express,Chennai,Jodhpur,2026-03-02,14:45,7h 15m,3626,Waitlist 21
+73236,Rajdhani Express,Darjeeling,Srinagar,2026-03-02,04:45,20h 15m,2502,Waitlist 75
+37857,Rajdhani Express,Indore,Gwalior,2026-03-02,04:15,20h 15m,2967,Available
+99176,Duronto Express,Jaipur,Agra,2026-03-02,13:30,7h 15m,3645,Available
+10079,Sampark Kranti,Lucknow,Delhi,2026-03-02,09:15,4h 15m,2157,Available
+12360,Shatabdi Express,Thiruvananthapuram,Bangalore,2026-03-02,17:00,12h 15m,439,Waitlist 55
+67330,Shatabdi Express,Trichy,Chennai,2026-03-02,00:30,19h 15m,3163,Waitlist 57
+12161,Shatabdi Express,Lucknow,Agra,2026-03-02,10:45,29h 15m,468,Waitlist 33
+94023,Garib Rath,Visakhapatnam,Gwalior,2026-03-02,14:00,15h 15m,782,Available
+80199,Vande Bharat,Bhubaneswar,Gwalior,2026-03-02,05:45,26h 15m,3791,Waitlist 46
+11232,Garib Rath,Mysore,Bhopal,2026-03-02,04:00,18h 15m,2378,Available
+37178,Shatabdi Express,Tirupati,Trichy,2026-03-02,02:45,24h 15m,2708,Available
+66786,Garib Rath,Goa,Gangtok,2026-03-02,11:15,17h 15m,1853,Waitlist 47
+44873,Garib Rath,Tirupati,Pune,2026-03-02,14:45,21h 15m,1484,Waitlist 71
+70448,Garib Rath,Tirupati,Thiruvananthapuram,2026-03-02,08:00,24h 15m,3514,Waitlist 72
+90948,Duronto Express,Kozhikode,Udaipur,2026-03-02,15:00,10h 15m,1464,Available
+81941,Vande Bharat,Thiruvananthapuram,Pune,2026-03-02,13:30,8h 15m,1335,Available
+51222,Rajdhani Express,Mangalore,Aurangabad,2026-03-02,11:45,28h 15m,2215,Waitlist 71
+85393,Sampark Kranti,Chennai,Port Blair,2026-03-02,01:15,16h 15m,2068,Waitlist 33
+60246,Rajdhani Express,Chennai,Lucknow,2026-03-02,07:30,9h 15m,1060,Waitlist 49
+24009,Duronto Express,Pune,Agra,2026-03-02,18:00,7h 15m,1148,Waitlist 92
+19346,Garib Rath,Mumbai,Nagpur,2026-03-02,12:15,9h 15m,1419,Available
+85750,Garib Rath,Visakhapatnam,Hyderabad,2026-03-02,00:30,30h 15m,2335,Waitlist 49
+44463,Shatabdi Express,Amritsar,Chennai,2026-03-02,00:00,16h 15m,3817,Available
+10138,Rajdhani Express,Mangalore,Vadodara,2026-03-02,16:15,26h 15m,2174,Available
+87420,Rajdhani Express,Jodhpur,Vijayawada,2026-03-02,10:00,26h 15m,2667,Waitlist 2
+28055,Garib Rath,Darjeeling,Kozhikode,2026-03-02,04:45,16h 15m,455,Waitlist 78
+79091,Rajdhani Express,Lucknow,Kozhikode,2026-03-02,18:45,23h 15m,2930,Waitlist 52
+52651,Vande Bharat,Manali,Rishikesh,2026-03-02,21:45,15h 15m,488,Waitlist 40
+88065,Shatabdi Express,Darjeeling,Patna,2026-03-02,15:00,19h 15m,3062,Waitlist 53
+37394,Rajdhani Express,Gangtok,Nashik,2026-03-02,22:45,16h 15m,3141,Waitlist 77
+41966,Vande Bharat,Pune,Rishikesh,2026-03-02,01:15,25h 15m,2221,Waitlist 52
+30235,Rajdhani Express,Patna,Visakhapatnam,2026-03-02,14:00,23h 15m,3685,Waitlist 73
+59949,Sampark Kranti,Nagpur,Kolkata,2026-03-02,09:45,9h 15m,763,Available
+64385,Rajdhani Express,Dehradun,Ahmedabad,2026-03-02,05:15,17h 15m,2304,Waitlist 87
+56449,Shatabdi Express,Bhopal,Hyderabad,2026-03-02,08:15,21h 15m,2321,Available
+23261,Garib Rath,Haridwar,Hampi,2026-03-02,03:30,11h 15m,3208,Available
+91740,Vande Bharat,Surat,Hyderabad,2026-03-02,09:15,5h 15m,3859,Available
+54310,Vande Bharat,Ludhiana,Darjeeling,2026-03-02,12:30,16h 15m,2678,Available
+38148,Vande Bharat,Vadodara,Madurai,2026-03-02,18:00,18h 15m,3801,Available
+88588,Sampark Kranti,Gangtok,Kochi,2026-03-02,18:00,13h 15m,1131,Waitlist 40
+43563,Sampark Kranti,Jaipur,Bhubaneswar,2026-03-02,16:30,19h 15m,3547,Waitlist 86
+49342,Rajdhani Express,Jaipur,Lucknow,2026-03-03,22:15,14h 15m,3633,Available
+19899,Sampark Kranti,Aurangabad,Goa,2026-03-03,07:00,13h 15m,2768,Available
+66642,Rajdhani Express,Surat,Mangalore,2026-03-03,04:00,13h 15m,2466,Waitlist 11
+65171,Shatabdi Express,Hampi,Thiruvananthapuram,2026-03-03,14:15,15h 15m,3096,Available
+49793,Rajdhani Express,Guwahati,Tirupati,2026-03-03,18:15,30h 15m,708,Waitlist 97
+60585,Duronto Express,Vadodara,Gangtok,2026-03-03,13:45,24h 15m,2844,Available
+88011,Sampark Kranti,Bhopal,Vijayawada,2026-03-03,04:00,26h 15m,830,Waitlist 38
+66576,Sampark Kranti,Indore,Trichy,2026-03-03,22:00,10h 15m,2579,Waitlist 72
+34358,Shatabdi Express,Jodhpur,Nagpur,2026-03-03,22:00,12h 15m,873,Waitlist 57
+17502,Sampark Kranti,Chandigarh,Ahmedabad,2026-03-03,21:45,26h 15m,397,Available
+28433,Sampark Kranti,Kochi,Ludhiana,2026-03-03,09:15,17h 15m,1276,Waitlist 21
+16848,Shatabdi Express,Thiruvananthapuram,Guwahati,2026-03-03,06:15,16h 15m,2208,Waitlist 93
+90094,Sampark Kranti,Nagpur,Jodhpur,2026-03-03,05:00,30h 15m,1176,Waitlist 100
+30000,Duronto Express,Srinagar,Jodhpur,2026-03-03,04:15,5h 15m,3629,Available
+82122,Rajdhani Express,Madurai,Tirupati,2026-03-03,18:15,8h 15m,489,Available
+68145,Duronto Express,Gwalior,Vijayawada,2026-03-03,10:15,30h 15m,3876,Available
+39814,Rajdhani Express,Agra,Vijayawada,2026-03-03,04:30,19h 15m,3241,Available
+82568,Garib Rath,Surat,Ranchi,2026-03-03,11:30,19h 15m,486,Available
+53628,Garib Rath,Haridwar,Ranchi,2026-03-03,15:15,20h 15m,1816,Available
+39816,Rajdhani Express,Shimla,Nagpur,2026-03-03,19:00,12h 15m,799,Waitlist 3
+46819,Shatabdi Express,Jodhpur,Bhubaneswar,2026-03-03,04:45,23h 15m,1624,Available
+15519,Shatabdi Express,Haridwar,Jaipur,2026-03-03,01:00,30h 15m,3750,Waitlist 55
+78251,Shatabdi Express,Bhopal,Vadodara,2026-03-03,01:45,10h 15m,1400,Waitlist 44
+51990,Rajdhani Express,Ranchi,Mangalore,2026-03-03,15:30,10h 15m,3429,Available
+96417,Shatabdi Express,Dehradun,Kochi,2026-03-03,23:15,25h 15m,463,Waitlist 93
+68266,Duronto Express,Jaipur,Udaipur,2026-03-03,19:45,4h 15m,3773,Waitlist 70
+68761,Shatabdi Express,Raipur,Kochi,2026-03-03,22:30,18h 15m,3634,Available
+87588,Garib Rath,Delhi,Varanasi,2026-03-03,19:00,15h 15m,3590,Waitlist 28
+42891,Garib Rath,Kozhikode,Goa,2026-03-03,08:45,20h 15m,423,Available
+86545,Sampark Kranti,Rishikesh,Haridwar,2026-03-03,20:00,7h 15m,1886,Available
+70196,Sampark Kranti,Delhi,Ahmedabad,2026-03-03,21:45,21h 15m,426,Available
+73926,Shatabdi Express,Trichy,Patna,2026-03-03,05:30,30h 15m,3732,Available
+49176,Shatabdi Express,Bhopal,Shimla,2026-03-03,07:30,13h 15m,1474,Waitlist 46
+10066,Duronto Express,Pune,Gangtok,2026-03-03,09:15,13h 15m,2958,Available
+53563,Vande Bharat,Chandigarh,Aurangabad,2026-03-03,06:15,12h 15m,379,Waitlist 30
+20912,Vande Bharat,Jodhpur,Coimbatore,2026-03-03,23:30,12h 15m,2370,Available
+89417,Garib Rath,Madurai,Goa,2026-03-03,20:30,30h 15m,2586,Waitlist 32
+92668,Rajdhani Express,Shimla,Srinagar,2026-03-03,03:30,21h 15m,2247,Waitlist 27
+58542,Duronto Express,Madurai,Chandigarh,2026-03-03,02:15,9h 15m,2106,Available
+10328,Shatabdi Express,Jaisalmer,Guwahati,2026-03-03,09:15,11h 15m,479,Waitlist 71
+15069,Sampark Kranti,Amritsar,Patna,2026-03-03,09:15,6h 15m,1788,Available
+62780,Vande Bharat,Chennai,Mangalore,2026-03-03,06:15,12h 15m,2145,Waitlist 25
+69020,Sampark Kranti,Bhopal,Aurangabad,2026-03-03,08:15,23h 15m,3095,Waitlist 88
+40960,Sampark Kranti,Tirupati,Darjeeling,2026-03-03,05:45,16h 15m,2394,Available
+54763,Rajdhani Express,Varanasi,Agra,2026-03-03,17:45,13h 15m,1116,Available
+89265,Sampark Kranti,Amritsar,Manali,2026-03-03,00:00,20h 15m,3641,Available
+31860,Vande Bharat,Pune,Mangalore,2026-03-03,16:45,6h 15m,2693,Available
+84140,Duronto Express,Shimla,Darjeeling,2026-03-03,17:30,14h 15m,627,Waitlist 2
+18257,Shatabdi Express,Lucknow,Chennai,2026-03-03,11:00,25h 15m,3067,Waitlist 20
+16086,Garib Rath,Jaisalmer,Goa,2026-03-03,13:00,15h 15m,3397,Waitlist 28
+18696,Sampark Kranti,Amritsar,Goa,2026-03-04,12:15,7h 15m,3238,Available
+36737,Garib Rath,Vijayawada,Varanasi,2026-03-04,10:15,12h 15m,3926,Available
+60283,Garib Rath,Surat,Goa,2026-03-04,16:15,12h 15m,2164,Waitlist 94
+98073,Vande Bharat,Nashik,Mysore,2026-03-04,18:45,6h 15m,1291,Waitlist 5
+66409,Shatabdi Express,Mysore,Lucknow,2026-03-04,18:30,24h 15m,2202,Waitlist 37
+81651,Rajdhani Express,Lucknow,Gangtok,2026-03-04,13:30,5h 15m,3845,Available
+99524,Sampark Kranti,Vijayawada,Ranchi,2026-03-04,00:15,24h 15m,3764,Available
+74107,Shatabdi Express,Tirupati,Kochi,2026-03-04,21:00,10h 15m,3896,Waitlist 37
+39872,Sampark Kranti,Manali,Darjeeling,2026-03-04,17:45,16h 15m,3468,Waitlist 33
+78031,Sampark Kranti,Bhopal,Raipur,2026-03-04,08:00,19h 15m,1324,Available
+76402,Garib Rath,Chandigarh,Port Blair,2026-03-04,00:00,19h 15m,2676,Available
+27899,Vande Bharat,Guwahati,Patna,2026-03-04,02:45,9h 15m,3151,Waitlist 46
+60242,Garib Rath,Agra,Jodhpur,2026-03-04,05:00,7h 15m,1748,Available
+84162,Shatabdi Express,Kochi,Amritsar,2026-03-04,13:30,10h 15m,3021,Waitlist 95
+65847,Vande Bharat,Dehradun,Patna,2026-03-04,17:30,10h 15m,3352,Available
+54968,Garib Rath,Gwalior,Ahmedabad,2026-03-04,17:15,5h 15m,3738,Waitlist 78
+22752,Sampark Kranti,Goa,Delhi,2026-03-04,01:30,23h 15m,1022,Available
+83099,Rajdhani Express,Agra,Hyderabad,2026-03-04,18:15,27h 15m,1294,Waitlist 84
+51245,Sampark Kranti,Madurai,Kolkata,2026-03-04,00:00,4h 15m,1789,Waitlist 61
+67563,Shatabdi Express,Coimbatore,Tirupati,2026-03-04,12:30,18h 15m,2213,Available
+43106,Vande Bharat,Thiruvananthapuram,Coimbatore,2026-03-04,18:45,4h 15m,1923,Waitlist 15
+39205,Sampark Kranti,Shimla,Chennai,2026-03-04,23:00,5h 15m,3209,Available
+98740,Garib Rath,Gwalior,Hampi,2026-03-04,04:30,22h 15m,846,Waitlist 22
+17014,Vande Bharat,Patna,Jodhpur,2026-03-04,23:30,22h 15m,379,Waitlist 74
+90398,Garib Rath,Jodhpur,Nagpur,2026-03-04,14:45,15h 15m,3768,Available
+86525,Shatabdi Express,Ahmedabad,Chennai,2026-03-04,01:30,20h 15m,2154,Waitlist 25
+46370,Garib Rath,Kolkata,Patna,2026-03-04,16:15,10h 15m,3795,Waitlist 56
+16973,Rajdhani Express,Madurai,Nagpur,2026-03-04,23:45,16h 15m,1415,Waitlist 45
+34792,Rajdhani Express,Gwalior,Ranchi,2026-03-04,09:00,15h 15m,707,Available
+61565,Duronto Express,Bangalore,Shimla,2026-03-04,02:15,19h 15m,1932,Waitlist 85
+18563,Sampark Kranti,Darjeeling,Mangalore,2026-03-04,08:30,5h 15m,3113,Waitlist 90
+24045,Vande Bharat,Pune,Goa,2026-03-04,20:30,26h 15m,610,Available
+99136,Vande Bharat,Dehradun,Gwalior,2026-03-04,10:45,27h 15m,585,Available
+20605,Shatabdi Express,Nagpur,Haridwar,2026-03-04,08:45,30h 15m,328,Waitlist 32
+82186,Sampark Kranti,Port Blair,Vijayawada,2026-03-04,09:30,12h 15m,980,Waitlist 32
+75856,Duronto Express,Bhopal,Bhubaneswar,2026-03-04,17:30,26h 15m,2618,Waitlist 93
+36062,Duronto Express,Hyderabad,Kochi,2026-03-04,13:15,5h 15m,1809,Available
+68929,Rajdhani Express,Madurai,Chennai,2026-03-04,05:15,29h 15m,2247,Waitlist 49
+97254,Duronto Express,Raipur,Indore,2026-03-04,22:15,14h 15m,3382,Available
+38096,Rajdhani Express,Goa,Coimbatore,2026-03-04,06:30,11h 15m,917,Available
+93642,Garib Rath,Srinagar,Ludhiana,2026-03-04,21:15,17h 15m,497,Waitlist 94
+11546,Garib Rath,Gangtok,Agra,2026-03-04,17:45,21h 15m,3715,Waitlist 55
+47604,Garib Rath,Vijayawada,Trichy,2026-03-04,20:15,30h 15m,1672,Available
+99334,Duronto Express,Agra,Gwalior,2026-03-04,13:45,7h 15m,531,Available
+87818,Vande Bharat,Ahmedabad,Vadodara,2026-03-04,10:30,18h 15m,2652,Available
+33170,Rajdhani Express,Varanasi,Kolkata,2026-03-04,21:00,28h 15m,608,Waitlist 65
+55732,Garib Rath,Haridwar,Bangalore,2026-03-04,09:45,26h 15m,1202,Available
+76373,Garib Rath,Mysore,Thiruvananthapuram,2026-03-04,15:15,20h 15m,2440,Waitlist 29
+21591,Shatabdi Express,Trichy,Hyderabad,2026-03-04,18:45,6h 15m,3247,Waitlist 64
+22671,Vande Bharat,Hampi,Goa,2026-03-04,11:30,22h 15m,1616,Available
+72207,Rajdhani Express,Trichy,Dehradun,2026-03-05,02:30,20h 15m,912,Waitlist 75
+32941,Shatabdi Express,Raipur,Lucknow,2026-03-05,23:00,6h 15m,2201,Available
+64664,Rajdhani Express,Thiruvananthapuram,Chennai,2026-03-05,09:45,23h 15m,2477,Available
+84690,Sampark Kranti,Kochi,Manali,2026-03-05,10:45,24h 15m,2821,Waitlist 24
+18627,Sampark Kranti,Hyderabad,Aurangabad,2026-03-05,03:45,25h 15m,1238,Available
+79065,Shatabdi Express,Patna,Goa,2026-03-05,23:45,16h 15m,618,Waitlist 33
+68634,Sampark Kranti,Surat,Kochi,2026-03-05,03:45,30h 15m,965,Available
+69257,Shatabdi Express,Goa,Jodhpur,2026-03-05,11:00,21h 15m,712,Available
+19023,Shatabdi Express,Manali,Rishikesh,2026-03-05,22:45,13h 15m,2405,Waitlist 19
+13899,Sampark Kranti,Amritsar,Guwahati,2026-03-05,08:30,29h 15m,3681,Waitlist 49
+46172,Shatabdi Express,Dehradun,Goa,2026-03-05,12:00,18h 15m,1053,Available
+84668,Vande Bharat,Bhubaneswar,Raipur,2026-03-05,03:00,5h 15m,798,Available
+78655,Rajdhani Express,Dehradun,Jaipur,2026-03-05,04:45,19h 15m,2184,Waitlist 26
+42883,Shatabdi Express,Madurai,Tirupati,2026-03-05,11:30,20h 15m,1978,Waitlist 27
+47625,Duronto Express,Visakhapatnam,Madurai,2026-03-05,11:00,30h 15m,3463,Waitlist 68
+59506,Sampark Kranti,Pune,Nagpur,2026-03-05,15:15,13h 15m,1710,Available
+62556,Vande Bharat,Gangtok,Aurangabad,2026-03-05,14:15,7h 15m,3014,Waitlist 67
+96718,Rajdhani Express,Ranchi,Mangalore,2026-03-05,19:15,7h 15m,3728,Waitlist 13
+69013,Duronto Express,Hyderabad,Bangalore,2026-03-05,16:30,18h 15m,3595,Available
+93569,Shatabdi Express,Mangalore,Nagpur,2026-03-05,04:15,15h 15m,612,Available
+81258,Garib Rath,Kochi,Visakhapatnam,2026-03-05,22:15,7h 15m,3516,Available
+48481,Duronto Express,Nashik,Ranchi,2026-03-05,13:00,14h 15m,3234,Available
+29802,Shatabdi Express,Lucknow,Raipur,2026-03-05,20:15,20h 15m,446,Waitlist 1
+94791,Vande Bharat,Kozhikode,Chandigarh,2026-03-05,22:00,16h 15m,3554,Available
+93732,Rajdhani Express,Raipur,Indore,2026-03-05,06:45,8h 15m,1696,Available
+37256,Rajdhani Express,Hyderabad,Trichy,2026-03-05,10:15,20h 15m,3144,Available
+55267,Shatabdi Express,Jaipur,Visakhapatnam,2026-03-05,11:15,4h 15m,1257,Available
+40315,Shatabdi Express,Darjeeling,Coimbatore,2026-03-05,18:00,30h 15m,800,Waitlist 90
+28620,Rajdhani Express,Chennai,Trichy,2026-03-05,22:15,10h 15m,530,Available
+73906,Rajdhani Express,Jaipur,Rishikesh,2026-03-05,09:00,9h 15m,2051,Available
+52643,Shatabdi Express,Kochi,Kozhikode,2026-03-05,14:00,5h 15m,1584,Available
+88410,Shatabdi Express,Ludhiana,Goa,2026-03-05,01:45,27h 15m,434,Waitlist 8
+75324,Garib Rath,Kolkata,Agra,2026-03-05,20:15,11h 15m,3325,Waitlist 25
+41428,Sampark Kranti,Tirupati,Varanasi,2026-03-05,14:15,14h 15m,403,Waitlist 52
+35597,Rajdhani Express,Rishikesh,Aurangabad,2026-03-05,17:30,21h 15m,910,Available
+64448,Sampark Kranti,Varanasi,Amritsar,2026-03-05,12:00,13h 15m,1951,Available
+23784,Garib Rath,Ranchi,Raipur,2026-03-05,21:00,16h 15m,2900,Waitlist 84
+74239,Sampark Kranti,Mumbai,Aurangabad,2026-03-05,02:00,27h 15m,769,Available
+61758,Garib Rath,Haridwar,Raipur,2026-03-05,07:00,4h 15m,1328,Waitlist 83
+83967,Sampark Kranti,Chennai,Rishikesh,2026-03-05,21:00,16h 15m,1559,Available
+97395,Garib Rath,Bhubaneswar,Patna,2026-03-05,21:00,28h 15m,3056,Available
+39499,Shatabdi Express,Haridwar,Delhi,2026-03-05,11:15,27h 15m,3784,Waitlist 29
+45259,Duronto Express,Delhi,Amritsar,2026-03-05,09:15,20h 15m,1332,Waitlist 82
+26036,Rajdhani Express,Surat,Jodhpur,2026-03-05,01:30,22h 15m,1382,Waitlist 23
+11997,Duronto Express,Nagpur,Pune,2026-03-05,02:00,25h 15m,983,Waitlist 54
+31966,Shatabdi Express,Kochi,Rishikesh,2026-03-05,22:30,7h 15m,2427,Available
+64239,Duronto Express,Amritsar,Delhi,2026-03-05,18:30,7h 15m,2927,Waitlist 25
+39965,Sampark Kranti,Mumbai,Indore,2026-03-05,13:15,29h 15m,801,Available
+79077,Rajdhani Express,Darjeeling,Goa,2026-03-05,04:30,13h 15m,3076,Available
+28972,Rajdhani Express,Trichy,Patna,2026-03-05,11:15,8h 15m,3749,Available
+35540,Duronto Express,Vijayawada,Mysore,2026-03-06,12:30,10h 15m,3251,Waitlist 58
+36820,Duronto Express,Gangtok,Dehradun,2026-03-06,15:15,7h 15m,2847,Waitlist 4
+26929,Rajdhani Express,Ranchi,Dehradun,2026-03-06,18:15,23h 15m,2036,Waitlist 93
+41252,Shatabdi Express,Kozhikode,Guwahati,2026-03-06,17:00,5h 15m,2735,Available
+55926,Garib Rath,Hyderabad,Tirupati,2026-03-06,18:45,17h 15m,657,Available
+23730,Shatabdi Express,Ahmedabad,Patna,2026-03-06,07:00,20h 15m,1785,Waitlist 33
+11465,Vande Bharat,Mysore,Indore,2026-03-06,09:30,11h 15m,1035,Available
+39374,Rajdhani Express,Lucknow,Kochi,2026-03-06,15:15,7h 15m,3728,Waitlist 93
+21824,Rajdhani Express,Madurai,Kolkata,2026-03-06,21:30,8h 15m,1024,Available
+34916,Sampark Kranti,Bhopal,Jaipur,2026-03-06,07:45,20h 15m,1094,Waitlist 48
+11369,Garib Rath,Port Blair,Gangtok,2026-03-06,13:30,4h 15m,2491,Available
+22500,Vande Bharat,Surat,Aurangabad,2026-03-06,12:45,13h 15m,2609,Waitlist 24
+57519,Duronto Express,Kolkata,Goa,2026-03-06,19:15,12h 15m,3628,Available
+17102,Rajdhani Express,Nashik,Thiruvananthapuram,2026-03-06,01:00,5h 15m,1449,Available
+28115,Rajdhani Express,Manali,Mangalore,2026-03-06,21:00,5h 15m,2983,Available
+97143,Shatabdi Express,Bhubaneswar,Gangtok,2026-03-06,02:45,29h 15m,1996,Waitlist 11
+80175,Garib Rath,Surat,Indore,2026-03-06,10:30,27h 15m,3703,Waitlist 25
+19690,Vande Bharat,Agra,Madurai,2026-03-06,08:15,7h 15m,1509,Available
+22520,Sampark Kranti,Mangalore,Vadodara,2026-03-06,08:15,5h 15m,2369,Waitlist 26
+48924,Rajdhani Express,Vadodara,Hyderabad,2026-03-06,00:30,17h 15m,3335,Available
+92157,Garib Rath,Jodhpur,Kolkata,2026-03-06,04:00,8h 15m,2150,Waitlist 1
+27850,Duronto Express,Indore,Jaisalmer,2026-03-06,09:15,8h 15m,2961,Waitlist 24
+72975,Shatabdi Express,Shimla,Jodhpur,2026-03-06,18:30,7h 15m,1861,Available
+93996,Vande Bharat,Mumbai,Guwahati,2026-03-06,03:00,11h 15m,3344,Waitlist 24
+82349,Duronto Express,Ranchi,Gwalior,2026-03-06,16:30,28h 15m,2158,Available
+60227,Sampark Kranti,Amritsar,Agra,2026-03-06,19:00,27h 15m,3139,Waitlist 95
+96597,Duronto Express,Bhubaneswar,Goa,2026-03-06,02:45,23h 15m,2429,Available
+14561,Sampark Kranti,Pune,Kolkata,2026-03-06,21:15,23h 15m,1642,Available
+11654,Rajdhani Express,Nashik,Chandigarh,2026-03-06,05:30,4h 15m,3426,Waitlist 56
+46059,Shatabdi Express,Bhopal,Visakhapatnam,2026-03-06,22:00,27h 15m,2240,Waitlist 96
+25337,Sampark Kranti,Hyderabad,Gangtok,2026-03-06,12:00,28h 15m,3247,Available
+12010,Rajdhani Express,Manali,Guwahati,2026-03-06,18:45,23h 15m,521,Available
+58772,Vande Bharat,Shimla,Indore,2026-03-06,20:15,10h 15m,1853,Waitlist 77
+73820,Garib Rath,Agra,Ranchi,2026-03-06,12:30,12h 15m,1840,Waitlist 72
+46720,Rajdhani Express,Kozhikode,Kochi,2026-03-06,10:45,11h 15m,500,Waitlist 31
+16599,Vande Bharat,Chandigarh,Amritsar,2026-03-06,20:30,17h 15m,3172,Available
+58531,Shatabdi Express,Jaisalmer,Shimla,2026-03-06,09:30,20h 15m,2299,Waitlist 25
+95637,Vande Bharat,Mangalore,Kochi,2026-03-06,03:45,5h 15m,743,Available
+68328,Shatabdi Express,Kochi,Ranchi,2026-03-06,16:15,20h 15m,3285,Available
+43369,Garib Rath,Gwalior,Chandigarh,2026-03-06,14:00,13h 15m,2691,Waitlist 19
+64583,Vande Bharat,Kozhikode,Raipur,2026-03-06,05:15,9h 15m,921,Available
+97429,Shatabdi Express,Vijayawada,Tirupati,2026-03-06,15:15,12h 15m,3378,Available
+31633,Vande Bharat,Jaisalmer,Indore,2026-03-06,01:30,7h 15m,3605,Waitlist 77
+95658,Rajdhani Express,Srinagar,Bhopal,2026-03-06,12:00,27h 15m,3671,Waitlist 11
+25968,Duronto Express,Gwalior,Manali,2026-03-06,20:45,26h 15m,1043,Waitlist 48
+19936,Garib Rath,Nagpur,Coimbatore,2026-03-06,20:15,30h 15m,2612,Available
+96143,Garib Rath,Udaipur,Kolkata,2026-03-06,16:15,21h 15m,3629,Available
+18609,Garib Rath,Gangtok,Ludhiana,2026-03-06,10:00,12h 15m,3948,Available
+40179,Garib Rath,Thiruvananthapuram,Shimla,2026-03-06,01:45,7h 15m,1362,Waitlist 51
+77396,Rajdhani Express,Visakhapatnam,Darjeeling,2026-03-06,10:00,21h 15m,2307,Waitlist 28
+58633,Rajdhani Express,Mysore,Rishikesh,2026-03-07,18:30,13h 15m,2259,Available
+55171,Sampark Kranti,Chandigarh,Mumbai,2026-03-07,10:00,19h 15m,783,Available
+62613,Rajdhani Express,Jodhpur,Bhopal,2026-03-07,17:15,18h 15m,3966,Available
+60793,Garib Rath,Chennai,Manali,2026-03-07,13:15,16h 15m,3168,Available
+90068,Sampark Kranti,Jodhpur,Kolkata,2026-03-07,06:15,13h 15m,3921,Waitlist 52
+55599,Rajdhani Express,Madurai,Hyderabad,2026-03-07,08:15,10h 15m,538,Waitlist 18
+96809,Shatabdi Express,Haridwar,Nashik,2026-03-07,15:30,6h 15m,1429,Waitlist 48
+59710,Duronto Express,Manali,Bhubaneswar,2026-03-07,06:15,29h 15m,946,Waitlist 35
+26837,Duronto Express,Manali,Nashik,2026-03-07,11:15,13h 15m,3259,Available
+79774,Garib Rath,Surat,Gwalior,2026-03-07,23:30,13h 15m,1899,Waitlist 42
+47106,Duronto Express,Mangalore,Gangtok,2026-03-07,02:45,4h 15m,3949,Waitlist 95
+18416,Vande Bharat,Vadodara,Dehradun,2026-03-07,23:00,29h 15m,1590,Available
+65526,Duronto Express,Darjeeling,Aurangabad,2026-03-07,21:15,5h 15m,2321,Available
+77456,Sampark Kranti,Manali,Madurai,2026-03-07,06:00,13h 15m,3566,Waitlist 78
+33116,Rajdhani Express,Varanasi,Pune,2026-03-07,09:00,4h 15m,2790,Available
+31647,Vande Bharat,Raipur,Agra,2026-03-07,14:15,12h 15m,396,Waitlist 49
+36421,Vande Bharat,Coimbatore,Mumbai,2026-03-07,02:30,4h 15m,991,Waitlist 74
+55702,Shatabdi Express,Nagpur,Vadodara,2026-03-07,05:00,10h 15m,1373,Available
+37251,Garib Rath,Nashik,Goa,2026-03-07,17:00,25h 15m,3460,Waitlist 70
+54607,Garib Rath,Delhi,Gangtok,2026-03-07,20:30,25h 15m,2290,Available
+86069,Garib Rath,Ludhiana,Mangalore,2026-03-07,05:15,20h 15m,1439,Waitlist 58
+48458,Garib Rath,Raipur,Kolkata,2026-03-07,12:45,10h 15m,2731,Available
+21017,Garib Rath,Visakhapatnam,Rishikesh,2026-03-07,16:00,8h 15m,2800,Waitlist 8
+27347,Shatabdi Express,Kolkata,Ludhiana,2026-03-07,04:15,28h 15m,3063,Available
+41235,Shatabdi Express,Coimbatore,Gangtok,2026-03-07,18:15,20h 15m,2595,Waitlist 37
+48530,Sampark Kranti,Pune,Rishikesh,2026-03-07,20:15,30h 15m,870,Available
+94725,Garib Rath,Vadodara,Nagpur,2026-03-07,12:45,27h 15m,2023,Available
+85999,Vande Bharat,Tirupati,Coimbatore,2026-03-07,23:00,10h 15m,815,Available
+71953,Duronto Express,Raipur,Ranchi,2026-03-07,13:15,25h 15m,1397,Available
+92224,Vande Bharat,Delhi,Trichy,2026-03-07,04:45,23h 15m,1785,Waitlist 42
+80965,Duronto Express,Ranchi,Lucknow,2026-03-07,18:15,16h 15m,984,Available
+31098,Garib Rath,Hampi,Nashik,2026-03-07,02:30,16h 15m,3484,Available
+36781,Vande Bharat,Darjeeling,Indore,2026-03-07,06:30,23h 15m,1409,Waitlist 82
+20572,Duronto Express,Kochi,Ranchi,2026-03-07,01:30,12h 15m,1584,Available
+55743,Garib Rath,Darjeeling,Jodhpur,2026-03-07,02:00,23h 15m,3861,Waitlist 5
+93083,Duronto Express,Ahmedabad,Jaipur,2026-03-07,03:30,5h 15m,2171,Waitlist 47
+79273,Sampark Kranti,Indore,Madurai,2026-03-07,07:30,18h 15m,1216,Available
+78946,Vande Bharat,Patna,Chennai,2026-03-07,18:15,18h 15m,2385,Waitlist 95
+85533,Garib Rath,Hampi,Port Blair,2026-03-07,03:45,30h 15m,714,Available
+89437,Vande Bharat,Guwahati,Haridwar,2026-03-07,12:00,25h 15m,2503,Waitlist 24
+78955,Sampark Kranti,Visakhapatnam,Ranchi,2026-03-07,04:30,24h 15m,2848,Available
+27871,Garib Rath,Rishikesh,Port Blair,2026-03-07,11:30,9h 15m,2141,Waitlist 42
+95516,Rajdhani Express,Tirupati,Surat,2026-03-07,00:15,26h 15m,2976,Waitlist 44
+96460,Rajdhani Express,Vijayawada,Madurai,2026-03-07,07:30,5h 15m,1757,Available
+95832,Duronto Express,Gangtok,Jaisalmer,2026-03-07,00:30,7h 15m,3977,Available
+25655,Garib Rath,Haridwar,Bangalore,2026-03-07,03:30,5h 15m,2555,Available
+62305,Duronto Express,Mangalore,Vijayawada,2026-03-07,18:30,14h 15m,2179,Available
+97285,Garib Rath,Aurangabad,Indore,2026-03-07,07:45,25h 15m,685,Waitlist 68
+45748,Rajdhani Express,Haridwar,Hyderabad,2026-03-07,14:30,23h 15m,1725,Waitlist 8
+94216,Shatabdi Express,Mangalore,Surat,2026-03-07,00:00,26h 15m,1440,Available
+43918,Shatabdi Express,Gwalior,Kochi,2026-03-08,01:45,24h 15m,3433,Available
+20551,Duronto Express,Trichy,Mysore,2026-03-08,11:15,5h 15m,2599,Available
+97509,Vande Bharat,Trichy,Jodhpur,2026-03-08,02:15,17h 15m,1813,Waitlist 17
+30384,Garib Rath,Nagpur,Kochi,2026-03-08,20:15,15h 15m,3586,Waitlist 99
+33716,Rajdhani Express,Haridwar,Srinagar,2026-03-08,14:00,25h 15m,3007,Available
+40621,Duronto Express,Amritsar,Srinagar,2026-03-08,23:30,12h 15m,1444,Available
+62645,Sampark Kranti,Jodhpur,Coimbatore,2026-03-08,05:30,21h 15m,3915,Available
+74499,Rajdhani Express,Jaisalmer,Port Blair,2026-03-08,02:15,12h 15m,2499,Available
+88261,Duronto Express,Kochi,Kozhikode,2026-03-08,17:15,6h 15m,1817,Available
+95657,Rajdhani Express,Raipur,Ludhiana,2026-03-08,22:30,17h 15m,2385,Waitlist 34
+93131,Duronto Express,Haridwar,Vijayawada,2026-03-08,19:45,28h 15m,2524,Waitlist 52
+75641,Garib Rath,Coimbatore,Varanasi,2026-03-08,18:15,4h 15m,2472,Available
+16227,Garib Rath,Gwalior,Bangalore,2026-03-08,12:30,10h 15m,3565,Waitlist 10
+62371,Shatabdi Express,Coimbatore,Visakhapatnam,2026-03-08,14:15,9h 15m,610,Available
+70730,Duronto Express,Jaipur,Darjeeling,2026-03-08,20:45,5h 15m,1027,Available
+45884,Rajdhani Express,Mangalore,Ahmedabad,2026-03-08,10:00,19h 15m,2305,Available
+61743,Garib Rath,Mumbai,Vadodara,2026-03-08,13:30,19h 15m,3261,Waitlist 4
+71448,Duronto Express,Dehradun,Indore,2026-03-08,02:30,10h 15m,3662,Available
+94311,Sampark Kranti,Patna,Hyderabad,2026-03-08,21:30,26h 15m,3835,Waitlist 21
+51707,Shatabdi Express,Visakhapatnam,Jodhpur,2026-03-08,18:45,19h 15m,460,Available
+94460,Shatabdi Express,Hampi,Guwahati,2026-03-08,00:45,11h 15m,1489,Waitlist 43
+71101,Vande Bharat,Vadodara,Coimbatore,2026-03-08,06:00,14h 15m,583,Waitlist 31
+65418,Duronto Express,Hyderabad,Kolkata,2026-03-08,09:15,27h 15m,1359,Available
+86997,Duronto Express,Chandigarh,Thiruvananthapuram,2026-03-08,16:30,6h 15m,1905,Available
+35295,Rajdhani Express,Aurangabad,Bangalore,2026-03-08,12:30,9h 15m,882,Waitlist 66
+79954,Rajdhani Express,Chandigarh,Srinagar,2026-03-08,19:30,14h 15m,842,Available
+85868,Shatabdi Express,Amritsar,Thiruvananthapuram,2026-03-08,09:00,6h 15m,930,Waitlist 49
+26972,Vande Bharat,Coimbatore,Jodhpur,2026-03-08,09:30,25h 15m,1764,Available
+26955,Duronto Express,Varanasi,Manali,2026-03-08,18:00,8h 15m,3140,Available
+44241,Rajdhani Express,Bangalore,Indore,2026-03-08,19:30,21h 15m,598,Waitlist 13
+43290,Rajdhani Express,Gangtok,Vijayawada,2026-03-08,08:45,10h 15m,3225,Available
+26941,Duronto Express,Shimla,Bangalore,2026-03-08,17:45,15h 15m,3164,Available
+71664,Duronto Express,Srinagar,Guwahati,2026-03-08,14:00,13h 15m,3031,Waitlist 77
+10718,Shatabdi Express,Guwahati,Mysore,2026-03-08,07:30,30h 15m,971,Available
+73767,Garib Rath,Goa,Tirupati,2026-03-08,15:00,30h 15m,1831,Available
+15517,Rajdhani Express,Raipur,Darjeeling,2026-03-08,00:45,27h 15m,2970,Available
+11183,Vande Bharat,Visakhapatnam,Madurai,2026-03-08,10:30,10h 15m,3912,Waitlist 81
+12894,Shatabdi Express,Chennai,Patna,2026-03-08,15:00,5h 15m,2135,Available
+31682,Rajdhani Express,Bhopal,Shimla,2026-03-08,15:00,10h 15m,643,Waitlist 95
+39989,Garib Rath,Rishikesh,Ludhiana,2026-03-08,22:15,16h 15m,2107,Available
+54142,Shatabdi Express,Jaisalmer,Raipur,2026-03-08,17:00,26h 15m,2353,Waitlist 33
+35770,Vande Bharat,Goa,Nashik,2026-03-08,14:30,11h 15m,3575,Available
+19129,Shatabdi Express,Guwahati,Hampi,2026-03-08,08:15,26h 15m,3817,Available
+92858,Duronto Express,Dehradun,Tirupati,2026-03-08,20:15,22h 15m,2414,Available
+62964,Sampark Kranti,Madurai,Gwalior,2026-03-08,11:15,5h 15m,1407,Waitlist 4
+68370,Duronto Express,Visakhapatnam,Amritsar,2026-03-08,17:30,15h 15m,2390,Available
+39435,Garib Rath,Visakhapatnam,Mysore,2026-03-08,14:30,17h 15m,701,Waitlist 31
+69914,Duronto Express,Dehradun,Mangalore,2026-03-08,21:00,18h 15m,2200,Available
+16322,Rajdhani Express,Hampi,Jaipur,2026-03-08,11:15,13h 15m,645,Available
+16527,Garib Rath,Jodhpur,Udaipur,2026-03-08,09:00,18h 15m,710,Waitlist 51
+59893,Sampark Kranti,Goa,Trichy,2026-03-09,17:45,28h 15m,1398,Waitlist 94
+27363,Garib Rath,Mysore,Hampi,2026-03-09,05:45,26h 15m,2263,Waitlist 29
+39252,Shatabdi Express,Manali,Visakhapatnam,2026-03-09,18:30,8h 15m,2540,Available
+93200,Garib Rath,Vadodara,Madurai,2026-03-09,18:00,20h 15m,2061,Waitlist 73
+84903,Sampark Kranti,Mysore,Mumbai,2026-03-09,17:15,22h 15m,2204,Available
+14258,Rajdhani Express,Chandigarh,Ludhiana,2026-03-09,21:45,16h 15m,2591,Waitlist 51
+36300,Rajdhani Express,Mumbai,Jodhpur,2026-03-09,20:30,14h 15m,393,Available
+77798,Garib Rath,Pune,Gwalior,2026-03-09,10:00,7h 15m,2488,Waitlist 59
+26212,Sampark Kranti,Manali,Haridwar,2026-03-09,07:00,30h 15m,2708,Waitlist 8
+80496,Shatabdi Express,Ranchi,Ludhiana,2026-03-09,22:00,7h 15m,3926,Available
+56459,Vande Bharat,Bangalore,Indore,2026-03-09,09:30,10h 15m,2457,Waitlist 66
+38473,Sampark Kranti,Bhubaneswar,Bhopal,2026-03-09,01:00,6h 15m,891,Waitlist 45
+49221,Shatabdi Express,Varanasi,Jaisalmer,2026-03-09,09:30,23h 15m,776,Waitlist 90
+55521,Rajdhani Express,Gangtok,Nashik,2026-03-09,16:15,21h 15m,320,Waitlist 48
+81321,Shatabdi Express,Varanasi,Bangalore,2026-03-09,22:00,22h 15m,2260,Available
+72842,Garib Rath,Thiruvananthapuram,Pune,2026-03-09,18:15,18h 15m,2802,Waitlist 40
+14078,Sampark Kranti,Jaipur,Rishikesh,2026-03-09,05:45,5h 15m,3749,Waitlist 24
+84489,Vande Bharat,Vijayawada,Ranchi,2026-03-09,18:45,15h 15m,3314,Waitlist 89
+75616,Vande Bharat,Nagpur,Visakhapatnam,2026-03-09,20:15,10h 15m,468,Waitlist 51
+98267,Rajdhani Express,Vadodara,Mysore,2026-03-09,20:15,30h 15m,1308,Available
+76876,Shatabdi Express,Nagpur,Varanasi,2026-03-09,23:00,12h 15m,2153,Available
+13498,Shatabdi Express,Bangalore,Hampi,2026-03-09,18:30,28h 15m,392,Available
+45575,Rajdhani Express,Indore,Bhubaneswar,2026-03-09,16:45,5h 15m,2422,Available
+56559,Vande Bharat,Chennai,Shimla,2026-03-09,20:15,8h 15m,3519,Available
+86668,Sampark Kranti,Goa,Jaipur,2026-03-09,07:45,22h 15m,3106,Available
+89508,Shatabdi Express,Darjeeling,Indore,2026-03-09,14:00,25h 15m,1586,Waitlist 62
+39368,Shatabdi Express,Aurangabad,Goa,2026-03-09,05:15,30h 15m,2277,Waitlist 58
+70963,Shatabdi Express,Hyderabad,Ludhiana,2026-03-09,09:15,13h 15m,2302,Available
+92308,Duronto Express,Nashik,Varanasi,2026-03-09,02:15,15h 15m,1828,Waitlist 97
+26779,Duronto Express,Delhi,Trichy,2026-03-09,02:30,6h 15m,1884,Available
+50683,Rajdhani Express,Mumbai,Nashik,2026-03-09,20:30,10h 15m,3673,Available
+37909,Duronto Express,Lucknow,Manali,2026-03-09,21:15,4h 15m,2758,Waitlist 13
+74150,Duronto Express,Gwalior,Tirupati,2026-03-09,04:15,29h 15m,395,Waitlist 15
+21540,Shatabdi Express,Ludhiana,Bhopal,2026-03-09,07:45,5h 15m,2613,Available
+85512,Vande Bharat,Aurangabad,Port Blair,2026-03-09,02:30,5h 15m,2180,Available
+87960,Duronto Express,Shimla,Gangtok,2026-03-09,20:45,9h 15m,3493,Waitlist 9
+14045,Shatabdi Express,Chennai,Trichy,2026-03-09,04:45,11h 15m,989,Waitlist 53
+61577,Sampark Kranti,Ahmedabad,Manali,2026-03-09,14:45,19h 15m,1819,Available
+56144,Sampark Kranti,Trichy,Dehradun,2026-03-09,14:30,7h 15m,1283,Waitlist 77
+13719,Duronto Express,Gangtok,Trichy,2026-03-09,19:15,16h 15m,2467,Waitlist 90
+73838,Sampark Kranti,Kolkata,Ludhiana,2026-03-09,20:00,19h 15m,1008,Waitlist 6
+21105,Rajdhani Express,Pune,Hyderabad,2026-03-09,00:45,14h 15m,2945,Waitlist 55
+75618,Duronto Express,Nashik,Dehradun,2026-03-09,07:15,5h 15m,3878,Available
+92664,Shatabdi Express,Gangtok,Varanasi,2026-03-09,09:45,18h 15m,1410,Available
+25356,Garib Rath,Bhopal,Gangtok,2026-03-09,04:15,5h 15m,800,Available
+79728,Rajdhani Express,Rishikesh,Hyderabad,2026-03-09,00:30,22h 15m,2496,Waitlist 34
+37030,Garib Rath,Jaipur,Vadodara,2026-03-09,12:30,28h 15m,456,Waitlist 41
+75327,Rajdhani Express,Mumbai,Port Blair,2026-03-09,04:00,27h 15m,528,Available
+33520,Duronto Express,Gangtok,Coimbatore,2026-03-09,03:15,12h 15m,1469,Available
+40462,Vande Bharat,Trichy,Jaisalmer,2026-03-09,09:30,24h 15m,2457,Waitlist 79
+28693,Sampark Kranti,Pune,Vadodara,2026-03-10,15:00,19h 15m,907,Waitlist 29
+17567,Vande Bharat,Nagpur,Port Blair,2026-03-10,04:15,5h 15m,1900,Available
+54229,Rajdhani Express,Mysore,Darjeeling,2026-03-10,07:15,17h 15m,2950,Waitlist 90
+34993,Vande Bharat,Madurai,Vadodara,2026-03-10,12:00,20h 15m,3755,Available
+16550,Garib Rath,Vadodara,Chennai,2026-03-10,17:45,20h 15m,527,Waitlist 18
+77946,Garib Rath,Gangtok,Goa,2026-03-10,21:45,28h 15m,977,Waitlist 86
+31519,Garib Rath,Surat,Bhubaneswar,2026-03-10,10:45,27h 15m,1595,Waitlist 83
+37590,Vande Bharat,Goa,Mangalore,2026-03-10,05:15,15h 15m,2554,Available
+49034,Shatabdi Express,Nagpur,Shimla,2026-03-10,15:15,6h 15m,1169,Available
+95352,Duronto Express,Raipur,Ludhiana,2026-03-10,21:30,26h 15m,2994,Available
+58434,Garib Rath,Ranchi,Amritsar,2026-03-10,18:45,14h 15m,1905,Available
+48318,Vande Bharat,Varanasi,Chandigarh,2026-03-10,05:45,17h 15m,1294,Available
+74419,Rajdhani Express,Coimbatore,Hyderabad,2026-03-10,21:30,9h 15m,1196,Waitlist 79
+11846,Duronto Express,Jaipur,Kolkata,2026-03-10,23:15,12h 15m,2806,Available
+37285,Duronto Express,Nashik,Mangalore,2026-03-10,10:00,27h 15m,3427,Available
+26591,Vande Bharat,Hyderabad,Lucknow,2026-03-10,08:45,20h 15m,572,Available
+92398,Rajdhani Express,Shimla,Jaisalmer,2026-03-10,02:30,7h 15m,3039,Waitlist 21
+53481,Garib Rath,Lucknow,Delhi,2026-03-10,23:15,30h 15m,3064,Waitlist 22
+85313,Vande Bharat,Kozhikode,Bhopal,2026-03-10,09:45,20h 15m,2180,Waitlist 43
+66591,Garib Rath,Jodhpur,Tirupati,2026-03-10,19:30,24h 15m,1945,Available
+78240,Duronto Express,Mumbai,Shimla,2026-03-10,02:00,25h 15m,3618,Available
+58120,Garib Rath,Bangalore,Chennai,2026-03-10,03:45,29h 15m,2510,Waitlist 92
+97334,Shatabdi Express,Pune,Bhopal,2026-03-10,07:15,23h 15m,1867,Waitlist 8
+12561,Garib Rath,Chennai,Mumbai,2026-03-10,10:45,7h 15m,2344,Waitlist 75
+10590,Vande Bharat,Dehradun,Coimbatore,2026-03-10,10:45,9h 15m,2885,Available
+45786,Rajdhani Express,Madurai,Nashik,2026-03-10,08:45,12h 15m,3414,Waitlist 24
+59770,Garib Rath,Delhi,Coimbatore,2026-03-10,16:30,19h 15m,843,Waitlist 83
+62508,Duronto Express,Mysore,Nagpur,2026-03-10,10:00,29h 15m,441,Waitlist 72
+61685,Vande Bharat,Goa,Chennai,2026-03-10,10:45,4h 15m,3286,Available
+39605,Duronto Express,Kochi,Aurangabad,2026-03-10,15:00,14h 15m,1597,Waitlist 23
+69275,Sampark Kranti,Dehradun,Kozhikode,2026-03-10,17:45,23h 15m,986,Available
+25584,Rajdhani Express,Indore,Bangalore,2026-03-10,16:45,18h 15m,3788,Available
+15885,Shatabdi Express,Ludhiana,Varanasi,2026-03-10,21:00,30h 15m,2695,Waitlist 79
+98195,Vande Bharat,Mumbai,Chennai,2026-03-10,04:15,11h 15m,1536,Waitlist 43
+58200,Rajdhani Express,Rishikesh,Raipur,2026-03-10,11:45,10h 15m,2788,Available
+45740,Vande Bharat,Varanasi,Mysore,2026-03-10,19:15,11h 15m,1213,Waitlist 50
+68122,Garib Rath,Goa,Rishikesh,2026-03-10,10:00,10h 15m,2070,Available
+38139,Rajdhani Express,Chennai,Chandigarh,2026-03-10,01:00,9h 15m,2277,Available
+46751,Rajdhani Express,Ranchi,Pune,2026-03-10,03:45,21h 15m,3906,Available
+21675,Sampark Kranti,Jaisalmer,Dehradun,2026-03-10,05:00,15h 15m,1275,Waitlist 80
+29574,Shatabdi Express,Nagpur,Madurai,2026-03-10,05:45,5h 15m,1899,Available
+58562,Duronto Express,Gangtok,Coimbatore,2026-03-10,21:00,24h 15m,2111,Waitlist 51
+49349,Vande Bharat,Tirupati,Nagpur,2026-03-10,14:15,8h 15m,2457,Available
+69117,Vande Bharat,Bhubaneswar,Agra,2026-03-10,22:45,4h 15m,3268,Waitlist 52
+33568,Shatabdi Express,Srinagar,Udaipur,2026-03-10,03:00,14h 15m,3311,Waitlist 49
+90461,Rajdhani Express,Pune,Darjeeling,2026-03-10,20:45,9h 15m,3201,Available
+75855,Garib Rath,Patna,Pune,2026-03-10,14:00,14h 15m,3155,Available
+40723,Garib Rath,Vadodara,Mangalore,2026-03-10,04:00,26h 15m,474,Waitlist 15
+97858,Duronto Express,Pune,Guwahati,2026-03-10,08:30,11h 15m,3045,Waitlist 76
+86527,Shatabdi Express,Pune,Jodhpur,2026-03-10,07:30,8h 15m,2689,Waitlist 76
+47156,Vande Bharat,Mumbai,Surat,2026-03-11,14:00,10h 15m,3583,Available
+28681,Sampark Kranti,Pune,Dehradun,2026-03-11,11:30,11h 15m,3099,Waitlist 62
+83654,Shatabdi Express,Delhi,Surat,2026-03-11,07:00,9h 15m,3179,Waitlist 77
+37283,Duronto Express,Ludhiana,Ranchi,2026-03-11,10:30,5h 15m,2968,Waitlist 90
+56886,Vande Bharat,Mangalore,Guwahati,2026-03-11,13:45,20h 15m,3474,Available
+84828,Rajdhani Express,Visakhapatnam,Aurangabad,2026-03-11,05:30,16h 15m,3592,Available
+77729,Duronto Express,Mangalore,Manali,2026-03-11,15:00,8h 15m,944,Waitlist 21
+22312,Sampark Kranti,Ahmedabad,Kochi,2026-03-11,08:45,8h 15m,2817,Waitlist 48
+61678,Sampark Kranti,Bangalore,Mangalore,2026-03-11,17:30,5h 15m,3977,Waitlist 83
+44836,Sampark Kranti,Dehradun,Visakhapatnam,2026-03-11,06:00,20h 15m,1268,Available
+28846,Sampark Kranti,Raipur,Tirupati,2026-03-11,18:00,12h 15m,1559,Available
+90242,Sampark Kranti,Port Blair,Patna,2026-03-11,03:45,11h 15m,1115,Available
+39926,Duronto Express,Gwalior,Dehradun,2026-03-11,15:00,7h 15m,2277,Waitlist 36
+72814,Shatabdi Express,Vadodara,Delhi,2026-03-11,14:30,20h 15m,2857,Available
+96173,Garib Rath,Vadodara,Ahmedabad,2026-03-11,02:30,29h 15m,614,Waitlist 56
+47687,Shatabdi Express,Kochi,Darjeeling,2026-03-11,19:15,12h 15m,1188,Waitlist 4
+40679,Rajdhani Express,Vijayawada,Guwahati,2026-03-11,22:15,14h 15m,3999,Available
+19009,Garib Rath,Ahmedabad,Vadodara,2026-03-11,18:45,16h 15m,971,Available
+69484,Duronto Express,Thiruvananthapuram,Haridwar,2026-03-11,19:15,27h 15m,1705,Waitlist 88
+26767,Duronto Express,Delhi,Dehradun,2026-03-11,03:00,21h 15m,3033,Waitlist 44
+95709,Sampark Kranti,Shimla,Srinagar,2026-03-11,04:45,6h 15m,2295,Waitlist 90
+11896,Duronto Express,Mumbai,Mysore,2026-03-11,03:30,24h 15m,1586,Waitlist 62
+36911,Vande Bharat,Pune,Ranchi,2026-03-11,13:45,16h 15m,2941,Waitlist 41
+80035,Sampark Kranti,Port Blair,Raipur,2026-03-11,00:00,27h 15m,3241,Waitlist 6
+37896,Sampark Kranti,Raipur,Amritsar,2026-03-11,04:15,18h 15m,864,Waitlist 99
+55088,Vande Bharat,Rishikesh,Mangalore,2026-03-11,12:45,20h 15m,2079,Waitlist 82
+24209,Vande Bharat,Nashik,Surat,2026-03-11,23:00,20h 15m,1686,Waitlist 55
+56419,Vande Bharat,Ahmedabad,Mangalore,2026-03-11,15:45,14h 15m,1843,Waitlist 76
+20455,Duronto Express,Bhopal,Shimla,2026-03-11,05:45,6h 15m,660,Available
+58834,Garib Rath,Chennai,Raipur,2026-03-11,21:30,13h 15m,2149,Available
+28721,Rajdhani Express,Ranchi,Visakhapatnam,2026-03-11,22:45,18h 15m,1098,Available
+58824,Vande Bharat,Bangalore,Visakhapatnam,2026-03-11,16:00,11h 15m,3432,Available
+81151,Garib Rath,Ahmedabad,Agra,2026-03-11,12:30,27h 15m,505,Available
+90849,Rajdhani Express,Jodhpur,Shimla,2026-03-11,19:45,29h 15m,770,Available
+55236,Shatabdi Express,Mumbai,Rishikesh,2026-03-11,03:30,16h 15m,2301,Waitlist 25
+15628,Sampark Kranti,Haridwar,Patna,2026-03-11,17:15,13h 15m,945,Available
+10589,Garib Rath,Gangtok,Shimla,2026-03-11,02:15,27h 15m,3960,Available
+51302,Shatabdi Express,Ranchi,Lucknow,2026-03-11,20:45,8h 15m,2370,Waitlist 33
+60395,Rajdhani Express,Mangalore,Surat,2026-03-11,05:45,21h 15m,3628,Available
+75206,Shatabdi Express,Aurangabad,Delhi,2026-03-11,21:45,20h 15m,3257,Waitlist 5
+44261,Duronto Express,Mysore,Raipur,2026-03-11,02:15,20h 15m,318,Available
+96251,Duronto Express,Thiruvananthapuram,Agra,2026-03-11,07:15,25h 15m,1265,Waitlist 98
+56558,Vande Bharat,Gwalior,Goa,2026-03-11,05:00,6h 15m,1441,Waitlist 5
+23983,Duronto Express,Visakhapatnam,Delhi,2026-03-11,12:30,18h 15m,2416,Waitlist 79
+94808,Duronto Express,Bhubaneswar,Agra,2026-03-11,05:15,29h 15m,2100,Available
+52774,Sampark Kranti,Rishikesh,Mysore,2026-03-11,13:45,5h 15m,3080,Available
+96766,Rajdhani Express,Amritsar,Rishikesh,2026-03-11,16:00,25h 15m,2878,Waitlist 53
+76838,Duronto Express,Gwalior,Amritsar,2026-03-11,13:45,28h 15m,1516,Available
+85525,Duronto Express,Ahmedabad,Jaisalmer,2026-03-11,02:45,8h 15m,3386,Available
+66142,Rajdhani Express,Hyderabad,Ahmedabad,2026-03-11,03:00,27h 15m,2659,Available
+47018,Vande Bharat,Gangtok,Mumbai,2026-03-12,10:45,11h 15m,1079,Available
+12169,Rajdhani Express,Jaipur,Manali,2026-03-12,19:00,29h 15m,821,Waitlist 4
+59800,Duronto Express,Hyderabad,Nashik,2026-03-12,15:30,13h 15m,3391,Waitlist 2
+79450,Vande Bharat,Visakhapatnam,Manali,2026-03-12,03:00,4h 15m,1547,Waitlist 52
+18932,Vande Bharat,Jodhpur,Chandigarh,2026-03-12,19:00,14h 15m,3094,Available
+65073,Rajdhani Express,Darjeeling,Indore,2026-03-12,01:00,12h 15m,2448,Waitlist 56
+61023,Garib Rath,Jaisalmer,Tirupati,2026-03-12,15:30,29h 15m,3946,Waitlist 27
+23428,Duronto Express,Hyderabad,Surat,2026-03-12,00:45,4h 15m,2061,Waitlist 84
+84970,Vande Bharat,Coimbatore,Haridwar,2026-03-12,18:15,16h 15m,3955,Waitlist 78
+42124,Sampark Kranti,Mysore,Vadodara,2026-03-12,02:00,29h 15m,2475,Available
+86066,Garib Rath,Mangalore,Thiruvananthapuram,2026-03-12,14:45,4h 15m,3478,Available
+71820,Garib Rath,Shimla,Coimbatore,2026-03-12,07:45,18h 15m,1692,Waitlist 93
+19388,Rajdhani Express,Aurangabad,Haridwar,2026-03-12,04:45,22h 15m,3155,Available
+40306,Sampark Kranti,Pune,Kozhikode,2026-03-12,15:15,18h 15m,3356,Waitlist 2
+58796,Vande Bharat,Nashik,Guwahati,2026-03-12,16:45,18h 15m,3523,Waitlist 10
+18001,Rajdhani Express,Varanasi,Jaisalmer,2026-03-12,13:45,30h 15m,3677,Available
+44409,Vande Bharat,Trichy,Pune,2026-03-12,18:45,28h 15m,2937,Waitlist 51
+11588,Rajdhani Express,Delhi,Coimbatore,2026-03-12,19:45,22h 15m,548,Available
+62665,Vande Bharat,Jodhpur,Srinagar,2026-03-12,04:15,28h 15m,1175,Available
+25613,Vande Bharat,Jaipur,Guwahati,2026-03-12,15:30,9h 15m,543,Waitlist 12
+81555,Shatabdi Express,Surat,Goa,2026-03-12,19:45,8h 15m,3014,Available
+90452,Rajdhani Express,Nashik,Agra,2026-03-12,22:00,29h 15m,3440,Available
+90918,Garib Rath,Darjeeling,Shimla,2026-03-12,11:45,5h 15m,413,Waitlist 9
+37392,Duronto Express,Aurangabad,Delhi,2026-03-12,04:15,25h 15m,597,Available
+86532,Duronto Express,Patna,Manali,2026-03-12,16:30,24h 15m,2378,Waitlist 18
+55574,Rajdhani Express,Bangalore,Jaipur,2026-03-12,23:45,6h 15m,3310,Available
+67567,Sampark Kranti,Kolkata,Shimla,2026-03-12,04:00,8h 15m,1619,Waitlist 44
+46881,Rajdhani Express,Thiruvananthapuram,Trichy,2026-03-12,02:15,24h 15m,469,Waitlist 45
+94382,Vande Bharat,Agra,Chandigarh,2026-03-12,04:30,24h 15m,3181,Available
+41809,Shatabdi Express,Mumbai,Surat,2026-03-12,23:00,21h 15m,967,Available
+72500,Duronto Express,Jaisalmer,Shimla,2026-03-12,17:45,9h 15m,654,Waitlist 80
+84745,Garib Rath,Visakhapatnam,Ludhiana,2026-03-12,16:45,18h 15m,2027,Waitlist 30
+73240,Shatabdi Express,Madurai,Pune,2026-03-12,06:30,22h 15m,546,Available
+17117,Rajdhani Express,Vijayawada,Manali,2026-03-12,15:15,28h 15m,2115,Waitlist 88
+20453,Duronto Express,Pune,Ludhiana,2026-03-12,15:45,9h 15m,2108,Available
+80624,Rajdhani Express,Visakhapatnam,Lucknow,2026-03-12,13:15,16h 15m,3649,Available
+63659,Sampark Kranti,Coimbatore,Mysore,2026-03-12,04:30,11h 15m,1881,Available
+93697,Sampark Kranti,Agra,Mysore,2026-03-12,05:00,30h 15m,2941,Waitlist 32
+40637,Duronto Express,Gangtok,Nashik,2026-03-12,16:45,26h 15m,2212,Available
+84984,Vande Bharat,Gangtok,Mumbai,2026-03-12,18:00,22h 15m,3558,Waitlist 24
+59135,Rajdhani Express,Port Blair,Raipur,2026-03-12,16:30,26h 15m,2393,Available
+55482,Duronto Express,Amritsar,Tirupati,2026-03-12,14:45,4h 15m,1156,Available
+34772,Shatabdi Express,Nagpur,Nashik,2026-03-12,20:30,17h 15m,1009,Available
+66947,Shatabdi Express,Kochi,Indore,2026-03-12,14:45,30h 15m,3190,Waitlist 41
+66065,Garib Rath,Ahmedabad,Thiruvananthapuram,2026-03-12,02:00,30h 15m,2372,Available
+85605,Duronto Express,Bangalore,Gwalior,2026-03-12,08:15,19h 15m,1951,Available
+64658,Duronto Express,Patna,Tirupati,2026-03-12,15:00,25h 15m,3108,Available
+95616,Rajdhani Express,Jaisalmer,Ranchi,2026-03-12,15:30,30h 15m,1815,Available
+93664,Sampark Kranti,Jaisalmer,Agra,2026-03-12,16:15,11h 15m,1724,Available
+93706,Duronto Express,Vadodara,Bangalore,2026-03-12,07:30,16h 15m,2170,Waitlist 19
+71583,Rajdhani Express,Nashik,Mysore,2026-03-13,01:15,17h 15m,689,Available
+49507,Shatabdi Express,Jaisalmer,Pune,2026-03-13,09:00,13h 15m,3287,Available
+74613,Sampark Kranti,Amritsar,Raipur,2026-03-13,20:45,28h 15m,3768,Waitlist 18
+42551,Sampark Kranti,Bangalore,Madurai,2026-03-13,08:45,26h 15m,3668,Available
+47539,Rajdhani Express,Tirupati,Goa,2026-03-13,08:15,17h 15m,763,Available
+40213,Rajdhani Express,Bhopal,Shimla,2026-03-13,12:15,12h 15m,1014,Available
+90306,Shatabdi Express,Vadodara,Hyderabad,2026-03-13,08:45,28h 15m,1199,Available
+46225,Shatabdi Express,Jodhpur,Nashik,2026-03-13,09:15,5h 15m,3532,Waitlist 33
+63666,Shatabdi Express,Manali,Nashik,2026-03-13,22:30,24h 15m,2402,Available
+85757,Sampark Kranti,Ludhiana,Jodhpur,2026-03-13,22:45,16h 15m,914,Available
+47919,Vande Bharat,Surat,Dehradun,2026-03-13,18:45,13h 15m,1759,Waitlist 39
+14235,Garib Rath,Kozhikode,Bhubaneswar,2026-03-13,19:45,21h 15m,3074,Available
+24193,Shatabdi Express,Gangtok,Port Blair,2026-03-13,10:30,26h 15m,479,Available
+78674,Rajdhani Express,Nagpur,Agra,2026-03-13,16:00,26h 15m,391,Waitlist 40
+10373,Rajdhani Express,Tirupati,Bhubaneswar,2026-03-13,09:00,30h 15m,1938,Available
+50984,Sampark Kranti,Jodhpur,Mysore,2026-03-13,02:30,5h 15m,544,Available
+70755,Sampark Kranti,Surat,Goa,2026-03-13,20:00,26h 15m,1100,Available
+77306,Vande Bharat,Hampi,Aurangabad,2026-03-13,01:00,10h 15m,1466,Waitlist 5
+47578,Shatabdi Express,Ahmedabad,Madurai,2026-03-13,04:15,8h 15m,1639,Waitlist 57
+22451,Duronto Express,Nagpur,Kozhikode,2026-03-13,21:00,26h 15m,3552,Available
+61426,Duronto Express,Bhubaneswar,Thiruvananthapuram,2026-03-13,00:00,4h 15m,1341,Available
+65455,Rajdhani Express,Bhubaneswar,Chennai,2026-03-13,01:15,28h 15m,1940,Available
+35714,Vande Bharat,Tirupati,Hampi,2026-03-13,00:00,8h 15m,2891,Available
+63355,Shatabdi Express,Kolkata,Thiruvananthapuram,2026-03-13,23:00,22h 15m,3327,Available
+25562,Shatabdi Express,Dehradun,Darjeeling,2026-03-13,09:30,28h 15m,3477,Available
+33550,Shatabdi Express,Hyderabad,Kolkata,2026-03-13,05:30,26h 15m,3792,Waitlist 79
+76567,Shatabdi Express,Jaisalmer,Chandigarh,2026-03-13,17:45,28h 15m,3248,Waitlist 19
+73670,Garib Rath,Visakhapatnam,Udaipur,2026-03-13,15:15,24h 15m,1272,Available
+56977,Garib Rath,Dehradun,Vijayawada,2026-03-13,09:45,9h 15m,2757,Available
+64930,Shatabdi Express,Ludhiana,Mangalore,2026-03-13,16:15,5h 15m,1824,Waitlist 11
+19066,Garib Rath,Mangalore,Ludhiana,2026-03-13,04:45,5h 15m,3368,Waitlist 71
+38175,Rajdhani Express,Bhopal,Chandigarh,2026-03-13,08:30,7h 15m,2677,Waitlist 97
+62082,Shatabdi Express,Amritsar,Ahmedabad,2026-03-13,08:00,24h 15m,2993,Available
+28447,Rajdhani Express,Coimbatore,Kozhikode,2026-03-13,00:30,18h 15m,3119,Waitlist 87
+10146,Vande Bharat,Rishikesh,Varanasi,2026-03-13,19:15,16h 15m,1197,Available
+39655,Shatabdi Express,Ahmedabad,Jaipur,2026-03-13,17:30,6h 15m,2993,Waitlist 68
+31389,Garib Rath,Agra,Delhi,2026-03-13,00:15,12h 15m,2887,Available
+39551,Garib Rath,Trichy,Madurai,2026-03-13,20:00,25h 15m,757,Available
+22033,Garib Rath,Jodhpur,Mysore,2026-03-13,19:15,24h 15m,982,Waitlist 76
+29008,Duronto Express,Ranchi,Trichy,2026-03-13,02:00,28h 15m,1634,Waitlist 99
+70710,Shatabdi Express,Indore,Nagpur,2026-03-13,01:30,26h 15m,603,Waitlist 94
+37348,Vande Bharat,Trichy,Thiruvananthapuram,2026-03-13,14:15,9h 15m,3811,Available
+35316,Rajdhani Express,Delhi,Lucknow,2026-03-13,21:15,8h 15m,3723,Available
+89701,Vande Bharat,Darjeeling,Hyderabad,2026-03-13,23:30,13h 15m,1215,Waitlist 76
+13587,Sampark Kranti,Chandigarh,Ahmedabad,2026-03-13,19:30,17h 15m,2633,Waitlist 61
+46584,Garib Rath,Patna,Lucknow,2026-03-13,07:30,16h 15m,1366,Waitlist 94
+44193,Shatabdi Express,Manali,Mysore,2026-03-13,21:15,25h 15m,770,Waitlist 40
+86680,Rajdhani Express,Kolkata,Delhi,2026-03-13,04:30,28h 15m,1950,Waitlist 63
+12775,Rajdhani Express,Indore,Chandigarh,2026-03-13,20:15,29h 15m,2216,Available
+96810,Vande Bharat,Vadodara,Mysore,2026-03-13,07:30,16h 15m,2897,Waitlist 90
+58545,Sampark Kranti,Mangalore,Aurangabad,2026-03-14,12:15,11h 15m,724,Available
+69119,Vande Bharat,Jaisalmer,Chandigarh,2026-03-14,01:45,23h 15m,2053,Waitlist 62
+68017,Rajdhani Express,Bangalore,Guwahati,2026-03-14,20:00,22h 15m,1950,Waitlist 28
+51512,Vande Bharat,Shimla,Chennai,2026-03-14,03:30,13h 15m,1578,Waitlist 45
+52078,Vande Bharat,Hampi,Gangtok,2026-03-14,23:15,20h 15m,1787,Waitlist 64
+45885,Shatabdi Express,Indore,Coimbatore,2026-03-14,06:15,27h 15m,2842,Available
+40978,Vande Bharat,Mumbai,Bangalore,2026-03-14,08:00,27h 15m,407,Waitlist 61
+95855,Vande Bharat,Srinagar,Bhopal,2026-03-14,13:45,10h 15m,3990,Available
+82765,Vande Bharat,Kozhikode,Chandigarh,2026-03-14,23:00,29h 15m,461,Available
+92323,Rajdhani Express,Jaisalmer,Shimla,2026-03-14,18:15,10h 15m,2496,Available
+87678,Sampark Kranti,Ahmedabad,Mysore,2026-03-14,20:30,19h 15m,1815,Available
+31270,Rajdhani Express,Madurai,Vijayawada,2026-03-14,09:15,20h 15m,3154,Waitlist 57
+25537,Duronto Express,Aurangabad,Haridwar,2026-03-14,05:15,19h 15m,3954,Waitlist 93
+70076,Garib Rath,Bhopal,Visakhapatnam,2026-03-14,01:15,29h 15m,3545,Waitlist 56
+31438,Sampark Kranti,Darjeeling,Manali,2026-03-14,10:00,13h 15m,1951,Waitlist 2
+17290,Garib Rath,Kozhikode,Nashik,2026-03-14,12:30,28h 15m,3337,Waitlist 40
+20122,Rajdhani Express,Vijayawada,Aurangabad,2026-03-14,13:30,4h 15m,3067,Available
+24808,Shatabdi Express,Hyderabad,Dehradun,2026-03-14,17:45,9h 15m,1318,Available
+62404,Duronto Express,Darjeeling,Amritsar,2026-03-14,11:45,14h 15m,789,Waitlist 98
+95610,Rajdhani Express,Mumbai,Kochi,2026-03-14,11:00,14h 15m,1547,Waitlist 45
+91265,Sampark Kranti,Ludhiana,Jaipur,2026-03-14,04:15,15h 15m,364,Waitlist 91
+15899,Duronto Express,Mumbai,Nashik,2026-03-14,11:45,22h 15m,1932,Available
+85728,Sampark Kranti,Nashik,Amritsar,2026-03-14,04:00,7h 15m,1320,Waitlist 20
+36730,Garib Rath,Jaipur,Rishikesh,2026-03-14,23:15,6h 15m,1849,Available
+74300,Sampark Kranti,Thiruvananthapuram,Ranchi,2026-03-14,23:00,29h 15m,1046,Waitlist 49
+77863,Shatabdi Express,Trichy,Jaisalmer,2026-03-14,10:00,28h 15m,2388,Waitlist 54
+41699,Shatabdi Express,Hyderabad,Darjeeling,2026-03-14,21:00,23h 15m,2036,Available
+17357,Rajdhani Express,Shimla,Darjeeling,2026-03-14,20:00,19h 15m,3647,Available
+55200,Duronto Express,Madurai,Thiruvananthapuram,2026-03-14,11:00,26h 15m,1377,Waitlist 60
+91471,Rajdhani Express,Indore,Bangalore,2026-03-14,23:00,23h 15m,3594,Waitlist 79
+59045,Garib Rath,Indore,Trichy,2026-03-14,07:15,16h 15m,2947,Available
+77780,Garib Rath,Chennai,Mysore,2026-03-14,00:45,15h 15m,2379,Available
+47453,Rajdhani Express,Hampi,Pune,2026-03-14,01:45,24h 15m,2017,Available
+78995,Sampark Kranti,Ranchi,Trichy,2026-03-14,06:00,27h 15m,1890,Waitlist 44
+93058,Rajdhani Express,Hyderabad,Mumbai,2026-03-14,20:00,4h 15m,3951,Waitlist 61
+80069,Garib Rath,Agra,Lucknow,2026-03-14,04:45,18h 15m,331,Available
+34055,Shatabdi Express,Bhopal,Raipur,2026-03-14,20:15,23h 15m,700,Available
+50719,Shatabdi Express,Vijayawada,Udaipur,2026-03-14,17:00,9h 15m,536,Waitlist 76
+55835,Garib Rath,Amritsar,Goa,2026-03-14,05:30,30h 15m,2572,Available
+65025,Shatabdi Express,Goa,Agra,2026-03-14,06:30,7h 15m,2926,Available
+59983,Rajdhani Express,Nashik,Haridwar,2026-03-14,05:15,22h 15m,3199,Waitlist 96
+79205,Duronto Express,Patna,Hyderabad,2026-03-14,20:30,21h 15m,1346,Available
+34540,Duronto Express,Bhopal,Hampi,2026-03-14,23:15,7h 15m,2201,Waitlist 73
+94055,Rajdhani Express,Mumbai,Gangtok,2026-03-14,01:30,30h 15m,2663,Available
+40900,Duronto Express,Ludhiana,Bhopal,2026-03-14,07:45,23h 15m,1476,Waitlist 49
+36134,Garib Rath,Nagpur,Raipur,2026-03-14,18:15,28h 15m,3024,Waitlist 74
+70294,Duronto Express,Ludhiana,Aurangabad,2026-03-14,16:30,30h 15m,740,Available
+87897,Rajdhani Express,Bhopal,Varanasi,2026-03-14,00:15,6h 15m,3848,Waitlist 3
+72748,Vande Bharat,Vadodara,Ahmedabad,2026-03-14,03:45,9h 15m,2303,Waitlist 48
+96347,Garib Rath,Darjeeling,Aurangabad,2026-03-14,22:30,22h 15m,1048,Waitlist 58
+54639,Sampark Kranti,Aurangabad,Goa,2026-03-15,05:15,29h 15m,3835,Waitlist 38
+38049,Rajdhani Express,Agra,Shimla,2026-03-15,09:45,10h 15m,3420,Available
+14772,Garib Rath,Gwalior,Chandigarh,2026-03-15,11:15,24h 15m,1868,Waitlist 55
+51567,Rajdhani Express,Varanasi,Dehradun,2026-03-15,18:15,25h 15m,3021,Waitlist 55
+29683,Shatabdi Express,Mumbai,Rishikesh,2026-03-15,15:45,21h 15m,1443,Available
+10560,Rajdhani Express,Vadodara,Surat,2026-03-15,05:45,9h 15m,1737,Waitlist 49
+98189,Duronto Express,Gwalior,Coimbatore,2026-03-15,10:15,18h 15m,770,Waitlist 91
+59705,Duronto Express,Srinagar,Haridwar,2026-03-15,19:30,20h 15m,2784,Waitlist 42
+69207,Vande Bharat,Guwahati,Goa,2026-03-15,05:45,8h 15m,2361,Waitlist 84
+15150,Garib Rath,Goa,Mysore,2026-03-15,13:15,9h 15m,1665,Available
+93903,Vande Bharat,Surat,Coimbatore,2026-03-15,09:00,30h 15m,2919,Available
+61422,Sampark Kranti,Surat,Nashik,2026-03-15,19:15,24h 15m,332,Available
+96152,Duronto Express,Mumbai,Rishikesh,2026-03-15,14:15,9h 15m,1145,Waitlist 76
+99323,Rajdhani Express,Jaisalmer,Dehradun,2026-03-15,02:00,16h 15m,3523,Waitlist 60
+66844,Rajdhani Express,Lucknow,Jodhpur,2026-03-15,10:45,30h 15m,1548,Available
+24237,Shatabdi Express,Dehradun,Vijayawada,2026-03-15,11:00,8h 15m,2094,Waitlist 85
+46161,Garib Rath,Delhi,Pune,2026-03-15,06:15,16h 15m,2011,Waitlist 1
+32006,Shatabdi Express,Lucknow,Kochi,2026-03-15,03:30,18h 15m,2382,Waitlist 49
+44449,Shatabdi Express,Trichy,Darjeeling,2026-03-15,06:45,22h 15m,1832,Waitlist 39
+21030,Vande Bharat,Kolkata,Chennai,2026-03-15,04:45,6h 15m,2428,Waitlist 42
+29887,Garib Rath,Udaipur,Madurai,2026-03-15,06:30,7h 15m,3447,Available
+91797,Rajdhani Express,Goa,Manali,2026-03-15,10:45,5h 15m,1867,Available
+98141,Vande Bharat,Bangalore,Delhi,2026-03-15,03:45,13h 15m,493,Available
+39247,Vande Bharat,Nagpur,Thiruvananthapuram,2026-03-15,05:45,21h 15m,2551,Waitlist 40
+69612,Sampark Kranti,Vijayawada,Lucknow,2026-03-15,03:00,17h 15m,522,Waitlist 11
+25360,Vande Bharat,Ranchi,Ahmedabad,2026-03-15,07:45,13h 15m,1011,Waitlist 21
+99810,Sampark Kranti,Jaisalmer,Nagpur,2026-03-15,08:00,25h 15m,1163,Available
+62696,Vande Bharat,Coimbatore,Srinagar,2026-03-15,11:45,25h 15m,2069,Waitlist 56
+83417,Rajdhani Express,Vijayawada,Thiruvananthapuram,2026-03-15,23:30,18h 15m,538,Available
+97609,Vande Bharat,Bangalore,Raipur,2026-03-15,09:15,20h 15m,2783,Available
+61728,Duronto Express,Manali,Ludhiana,2026-03-15,14:30,5h 15m,3245,Available
+58946,Sampark Kranti,Kolkata,Pune,2026-03-15,18:15,18h 15m,959,Waitlist 88
+45744,Vande Bharat,Tirupati,Hampi,2026-03-15,18:30,25h 15m,1332,Waitlist 33
+49393,Shatabdi Express,Nagpur,Mysore,2026-03-15,23:15,11h 15m,2454,Waitlist 23
+18370,Vande Bharat,Srinagar,Bangalore,2026-03-15,16:00,18h 15m,3681,Waitlist 19
+79410,Duronto Express,Darjeeling,Aurangabad,2026-03-15,19:30,27h 15m,574,Available
+74681,Duronto Express,Darjeeling,Hyderabad,2026-03-15,23:45,21h 15m,1538,Available
+38791,Vande Bharat,Lucknow,Delhi,2026-03-15,18:45,29h 15m,2105,Available
+24685,Duronto Express,Visakhapatnam,Jaisalmer,2026-03-15,01:00,7h 15m,2025,Waitlist 90
+44275,Garib Rath,Dehradun,Srinagar,2026-03-15,00:15,27h 15m,3192,Available
+75454,Rajdhani Express,Agra,Coimbatore,2026-03-15,23:00,14h 15m,3231,Waitlist 48
+33535,Shatabdi Express,Bhopal,Hampi,2026-03-15,00:30,25h 15m,3839,Available
+45425,Garib Rath,Surat,Varanasi,2026-03-15,10:45,11h 15m,2658,Waitlist 22
+92599,Sampark Kranti,Agra,Shimla,2026-03-15,02:30,15h 15m,632,Waitlist 88
+60959,Duronto Express,Trichy,Agra,2026-03-15,07:15,17h 15m,2749,Available
+97074,Duronto Express,Indore,Hampi,2026-03-15,00:30,11h 15m,2967,Waitlist 31
+86275,Vande Bharat,Hyderabad,Varanasi,2026-03-15,05:45,13h 15m,2488,Waitlist 55
+23650,Vande Bharat,Visakhapatnam,Jaipur,2026-03-15,05:45,10h 15m,977,Waitlist 9
+45006,Shatabdi Express,Ranchi,Gwalior,2026-03-15,08:00,30h 15m,3435,Waitlist 29
+50274,Garib Rath,Aurangabad,Tirupati,2026-03-15,02:45,8h 15m,747,Waitlist 16
+67625,Rajdhani Express,Kochi,Nagpur,2026-03-16,18:00,30h 15m,989,Waitlist 36
+73879,Duronto Express,Mumbai,Ahmedabad,2026-03-16,13:30,28h 15m,1228,Available
+50566,Sampark Kranti,Bhubaneswar,Lucknow,2026-03-16,07:00,19h 15m,2473,Available
+49601,Sampark Kranti,Chennai,Mumbai,2026-03-16,23:00,24h 15m,1199,Available
+71257,Vande Bharat,Agra,Chandigarh,2026-03-16,07:15,26h 15m,2952,Waitlist 35
+30415,Sampark Kranti,Bangalore,Chandigarh,2026-03-16,04:15,20h 15m,1341,Available
+81984,Shatabdi Express,Gwalior,Kozhikode,2026-03-16,07:00,30h 15m,3539,Available
+87233,Sampark Kranti,Mumbai,Hampi,2026-03-16,20:15,5h 15m,3244,Waitlist 55
+29568,Shatabdi Express,Mumbai,Aurangabad,2026-03-16,13:30,30h 15m,3032,Available
+11549,Rajdhani Express,Dehradun,Raipur,2026-03-16,19:00,20h 15m,3484,Waitlist 35
+24314,Shatabdi Express,Aurangabad,Vadodara,2026-03-16,05:30,19h 15m,473,Waitlist 16
+67250,Duronto Express,Mysore,Bhubaneswar,2026-03-16,03:00,15h 15m,860,Waitlist 77
+47764,Vande Bharat,Kozhikode,Rishikesh,2026-03-16,07:00,13h 15m,2326,Waitlist 26
+96913,Garib Rath,Dehradun,Mumbai,2026-03-16,08:00,24h 15m,876,Waitlist 80
+47631,Sampark Kranti,Nashik,Kozhikode,2026-03-16,05:00,29h 15m,3874,Waitlist 60
+46432,Vande Bharat,Ludhiana,Gangtok,2026-03-16,04:30,18h 15m,561,Available
+80600,Shatabdi Express,Hampi,Bangalore,2026-03-16,08:15,12h 15m,3449,Available
+51594,Rajdhani Express,Kozhikode,Gwalior,2026-03-16,16:45,8h 15m,1930,Waitlist 4
+17120,Shatabdi Express,Ranchi,Dehradun,2026-03-16,10:15,30h 15m,798,Waitlist 58
+87948,Vande Bharat,Goa,Mysore,2026-03-16,23:45,29h 15m,2149,Waitlist 3
+17100,Rajdhani Express,Kozhikode,Pune,2026-03-16,19:15,21h 15m,2651,Waitlist 7
+58654,Garib Rath,Mumbai,Srinagar,2026-03-16,19:45,18h 15m,2293,Available
+96840,Vande Bharat,Hyderabad,Ludhiana,2026-03-16,02:30,10h 15m,3426,Available
+12083,Rajdhani Express,Udaipur,Pune,2026-03-16,17:00,17h 15m,2806,Available
+56073,Duronto Express,Agra,Chennai,2026-03-16,15:15,8h 15m,2067,Waitlist 8
+92981,Rajdhani Express,Madurai,Bhubaneswar,2026-03-16,07:00,16h 15m,1385,Available
+78762,Vande Bharat,Kozhikode,Tirupati,2026-03-16,01:45,28h 15m,461,Available
+46616,Shatabdi Express,Goa,Nagpur,2026-03-16,19:00,21h 15m,2987,Available
+15188,Garib Rath,Ludhiana,Jodhpur,2026-03-16,10:15,18h 15m,3663,Waitlist 44
+94190,Garib Rath,Ahmedabad,Rishikesh,2026-03-16,14:15,30h 15m,3737,Available
+59133,Rajdhani Express,Manali,Amritsar,2026-03-16,21:15,29h 15m,1983,Available
+38637,Vande Bharat,Delhi,Surat,2026-03-16,14:00,27h 15m,968,Available
+11431,Duronto Express,Hyderabad,Visakhapatnam,2026-03-16,16:00,19h 15m,974,Waitlist 93
+71444,Garib Rath,Kochi,Mangalore,2026-03-16,04:45,26h 15m,370,Waitlist 95
+58174,Shatabdi Express,Ahmedabad,Delhi,2026-03-16,15:00,13h 15m,3468,Available
+53152,Duronto Express,Kochi,Coimbatore,2026-03-16,12:00,12h 15m,2683,Available
+42480,Duronto Express,Kozhikode,Patna,2026-03-16,20:30,21h 15m,2511,Available
+73724,Vande Bharat,Thiruvananthapuram,Vadodara,2026-03-16,04:30,18h 15m,1266,Waitlist 45
+52699,Shatabdi Express,Varanasi,Mysore,2026-03-16,20:15,11h 15m,3874,Waitlist 59
+78077,Shatabdi Express,Visakhapatnam,Chandigarh,2026-03-16,02:30,20h 15m,2880,Waitlist 68
+99858,Garib Rath,Mumbai,Delhi,2026-03-16,11:45,5h 15m,1988,Waitlist 31
+27281,Sampark Kranti,Tirupati,Jaipur,2026-03-16,10:15,24h 15m,2000,Waitlist 66
+54665,Vande Bharat,Mumbai,Visakhapatnam,2026-03-16,10:15,29h 15m,2721,Waitlist 6
+17914,Shatabdi Express,Coimbatore,Srinagar,2026-03-16,12:00,18h 15m,1135,Available
+81520,Duronto Express,Indore,Rishikesh,2026-03-16,11:45,11h 15m,2487,Waitlist 30
+35673,Rajdhani Express,Amritsar,Agra,2026-03-16,00:15,25h 15m,2595,Available
+84299,Rajdhani Express,Ranchi,Guwahati,2026-03-16,04:45,13h 15m,2608,Available
+17881,Duronto Express,Gwalior,Guwahati,2026-03-16,08:00,10h 15m,3106,Available
+12247,Rajdhani Express,Amritsar,Varanasi,2026-03-16,08:00,21h 15m,1832,Waitlist 93
+34455,Vande Bharat,Port Blair,Vadodara,2026-03-16,01:00,28h 15m,3261,Available
+72415,Shatabdi Express,Guwahati,Manali,2026-03-17,01:30,10h 15m,3921,Available
+83311,Sampark Kranti,Mumbai,Guwahati,2026-03-17,11:00,17h 15m,2801,Available
+40481,Sampark Kranti,Mangalore,Lucknow,2026-03-17,14:45,28h 15m,1119,Waitlist 48
+34146,Shatabdi Express,Kozhikode,Dehradun,2026-03-17,21:45,22h 15m,1983,Available
+29541,Rajdhani Express,Visakhapatnam,Guwahati,2026-03-17,04:15,30h 15m,3854,Waitlist 81
+44032,Vande Bharat,Hyderabad,Udaipur,2026-03-17,18:00,18h 15m,3921,Waitlist 53
+85428,Shatabdi Express,Thiruvananthapuram,Darjeeling,2026-03-17,10:00,13h 15m,1499,Available
+77195,Duronto Express,Kozhikode,Mysore,2026-03-17,10:30,26h 15m,1449,Waitlist 31
+61070,Vande Bharat,Pune,Bangalore,2026-03-17,05:00,21h 15m,894,Waitlist 56
+94218,Garib Rath,Darjeeling,Gangtok,2026-03-17,15:45,29h 15m,1909,Waitlist 33
+68982,Duronto Express,Delhi,Kolkata,2026-03-17,16:45,28h 15m,3267,Available
+19709,Shatabdi Express,Tirupati,Guwahati,2026-03-17,16:30,29h 15m,3927,Waitlist 25
+85355,Rajdhani Express,Visakhapatnam,Nagpur,2026-03-17,13:45,11h 15m,2328,Available
+85741,Shatabdi Express,Pune,Indore,2026-03-17,06:30,20h 15m,1533,Available
+93621,Duronto Express,Bhubaneswar,Kochi,2026-03-17,22:15,17h 15m,2870,Available
+96681,Duronto Express,Lucknow,Indore,2026-03-17,10:30,25h 15m,1209,Waitlist 25
+79984,Rajdhani Express,Vijayawada,Jaisalmer,2026-03-17,14:00,23h 15m,442,Waitlist 70
+76068,Sampark Kranti,Srinagar,Chennai,2026-03-17,03:15,5h 15m,2325,Available
+63143,Duronto Express,Nagpur,Patna,2026-03-17,10:15,16h 15m,3430,Available
+54506,Rajdhani Express,Kozhikode,Darjeeling,2026-03-17,04:30,15h 15m,2581,Available
+45151,Shatabdi Express,Nashik,Rishikesh,2026-03-17,23:30,26h 15m,3271,Waitlist 54
+35620,Shatabdi Express,Jaipur,Udaipur,2026-03-17,11:45,29h 15m,1150,Available
+83151,Rajdhani Express,Delhi,Lucknow,2026-03-17,22:45,15h 15m,3826,Waitlist 56
+50101,Garib Rath,Chandigarh,Raipur,2026-03-17,15:30,13h 15m,3587,Waitlist 63
+71891,Rajdhani Express,Patna,Jaipur,2026-03-17,15:45,23h 15m,2569,Available
+53941,Duronto Express,Patna,Surat,2026-03-17,22:00,21h 15m,437,Waitlist 51
+67527,Sampark Kranti,Goa,Agra,2026-03-17,10:45,7h 15m,2527,Waitlist 23
+37280,Vande Bharat,Srinagar,Udaipur,2026-03-17,02:00,12h 15m,3189,Available
+82375,Garib Rath,Bangalore,Thiruvananthapuram,2026-03-17,15:30,24h 15m,1208,Waitlist 1
+12928,Duronto Express,Manali,Nagpur,2026-03-17,20:00,15h 15m,3758,Available
+96342,Rajdhani Express,Jaipur,Ahmedabad,2026-03-17,10:00,25h 15m,3523,Available
+50578,Sampark Kranti,Thiruvananthapuram,Haridwar,2026-03-17,22:00,13h 15m,491,Available
+29548,Sampark Kranti,Tirupati,Visakhapatnam,2026-03-17,08:15,28h 15m,1294,Available
+69221,Duronto Express,Vijayawada,Nashik,2026-03-17,14:30,19h 15m,1649,Available
+19808,Duronto Express,Kochi,Ludhiana,2026-03-17,14:00,19h 15m,2273,Available
+74904,Garib Rath,Hampi,Hyderabad,2026-03-17,23:15,12h 15m,3749,Available
+63576,Shatabdi Express,Udaipur,Srinagar,2026-03-17,09:45,18h 15m,719,Waitlist 69
+68191,Rajdhani Express,Kochi,Mysore,2026-03-17,02:45,27h 15m,2314,Available
+63476,Shatabdi Express,Kolkata,Darjeeling,2026-03-17,00:15,21h 15m,2861,Waitlist 61
+28391,Rajdhani Express,Gangtok,Chandigarh,2026-03-17,07:45,29h 15m,3541,Waitlist 3
+63700,Vande Bharat,Haridwar,Nagpur,2026-03-17,21:00,7h 15m,668,Waitlist 15
+82627,Vande Bharat,Manali,Visakhapatnam,2026-03-17,08:30,24h 15m,2758,Waitlist 79
+68226,Garib Rath,Raipur,Tirupati,2026-03-17,19:45,25h 15m,3973,Available
+63240,Shatabdi Express,Port Blair,Amritsar,2026-03-17,15:45,14h 15m,1483,Waitlist 39
+64114,Shatabdi Express,Madurai,Shimla,2026-03-17,06:00,6h 15m,3709,Waitlist 3
+69396,Rajdhani Express,Kozhikode,Madurai,2026-03-17,13:00,19h 15m,864,Available
+24352,Sampark Kranti,Bhubaneswar,Chandigarh,2026-03-17,01:15,21h 15m,1794,Available
+84556,Vande Bharat,Lucknow,Pune,2026-03-17,03:45,29h 15m,329,Waitlist 29
+30968,Sampark Kranti,Haridwar,Dehradun,2026-03-17,05:30,4h 15m,1375,Available
+71569,Duronto Express,Chandigarh,Bhopal,2026-03-17,15:30,29h 15m,3184,Available
+79544,Garib Rath,Vadodara,Rishikesh,2026-03-18,21:00,24h 15m,1291,Available
+43759,Rajdhani Express,Kozhikode,Visakhapatnam,2026-03-18,21:15,12h 15m,696,Available
+23279,Vande Bharat,Bhopal,Bhubaneswar,2026-03-18,21:15,19h 15m,2257,Waitlist 70
+91073,Sampark Kranti,Raipur,Tirupati,2026-03-18,11:15,5h 15m,1849,Available
+23188,Sampark Kranti,Pune,Udaipur,2026-03-18,10:45,17h 15m,915,Waitlist 88
+20426,Vande Bharat,Jaipur,Ahmedabad,2026-03-18,02:30,6h 15m,3162,Waitlist 6
+62670,Duronto Express,Trichy,Kozhikode,2026-03-18,18:00,11h 15m,1439,Available
+51042,Garib Rath,Aurangabad,Port Blair,2026-03-18,08:30,29h 15m,1807,Waitlist 29
+49896,Garib Rath,Chennai,Kozhikode,2026-03-18,14:00,30h 15m,3141,Available
+37913,Shatabdi Express,Visakhapatnam,Udaipur,2026-03-18,19:00,30h 15m,3920,Waitlist 60
+48398,Shatabdi Express,Indore,Nagpur,2026-03-18,19:15,22h 15m,3300,Waitlist 13
+24563,Sampark Kranti,Ahmedabad,Jaisalmer,2026-03-18,20:00,14h 15m,1834,Waitlist 62
+83593,Rajdhani Express,Jaisalmer,Dehradun,2026-03-18,20:15,30h 15m,2074,Available
+13783,Garib Rath,Bhopal,Shimla,2026-03-18,10:30,22h 15m,1126,Waitlist 21
+19890,Sampark Kranti,Patna,Mumbai,2026-03-18,11:15,26h 15m,2850,Waitlist 97
+36184,Shatabdi Express,Haridwar,Varanasi,2026-03-18,23:15,30h 15m,566,Waitlist 70
+58591,Duronto Express,Chandigarh,Srinagar,2026-03-18,18:15,20h 15m,1346,Available
+28193,Duronto Express,Gwalior,Ahmedabad,2026-03-18,07:00,15h 15m,1395,Waitlist 74
+59104,Rajdhani Express,Shimla,Goa,2026-03-18,17:30,17h 15m,1954,Available
+82832,Shatabdi Express,Aurangabad,Indore,2026-03-18,15:15,6h 15m,2987,Available
+60926,Duronto Express,Gwalior,Jaisalmer,2026-03-18,04:15,6h 15m,2939,Waitlist 79
+63932,Vande Bharat,Jodhpur,Mangalore,2026-03-18,16:00,8h 15m,2231,Waitlist 27
+94615,Sampark Kranti,Gwalior,Visakhapatnam,2026-03-18,15:45,27h 15m,2017,Available
+92213,Vande Bharat,Haridwar,Ranchi,2026-03-18,01:30,25h 15m,2350,Waitlist 41
+98008,Vande Bharat,Bhopal,Varanasi,2026-03-18,11:45,27h 15m,3114,Waitlist 12
+69741,Vande Bharat,Bhubaneswar,Agra,2026-03-18,04:30,19h 15m,1248,Available
+29573,Shatabdi Express,Ahmedabad,Raipur,2026-03-18,03:00,15h 15m,718,Available
+29030,Duronto Express,Patna,Mysore,2026-03-18,21:45,8h 15m,2757,Waitlist 7
+51079,Sampark Kranti,Rishikesh,Chandigarh,2026-03-18,14:15,10h 15m,3732,Available
+77228,Sampark Kranti,Ranchi,Coimbatore,2026-03-18,22:45,29h 15m,971,Waitlist 96
+10487,Shatabdi Express,Bhubaneswar,Goa,2026-03-18,13:00,24h 15m,3944,Waitlist 95
+12975,Sampark Kranti,Surat,Visakhapatnam,2026-03-18,10:15,4h 15m,3545,Available
+66870,Duronto Express,Udaipur,Shimla,2026-03-18,13:00,5h 15m,458,Waitlist 19
+65502,Rajdhani Express,Trichy,Dehradun,2026-03-18,22:30,13h 15m,1243,Available
+16206,Rajdhani Express,Indore,Madurai,2026-03-18,00:00,26h 15m,1150,Waitlist 32
+84536,Vande Bharat,Bangalore,Patna,2026-03-18,16:45,7h 15m,3669,Waitlist 50
+84838,Rajdhani Express,Madurai,Tirupati,2026-03-18,04:45,29h 15m,1192,Available
+23263,Sampark Kranti,Udaipur,Goa,2026-03-18,11:30,13h 15m,2696,Waitlist 57
+10094,Sampark Kranti,Dehradun,Nashik,2026-03-18,14:30,21h 15m,2602,Available
+78367,Duronto Express,Coimbatore,Dehradun,2026-03-18,09:30,26h 15m,508,Available
+80408,Shatabdi Express,Darjeeling,Thiruvananthapuram,2026-03-18,08:00,22h 15m,2935,Available
+92122,Sampark Kranti,Patna,Surat,2026-03-18,17:15,18h 15m,3299,Available
+94433,Duronto Express,Rishikesh,Nagpur,2026-03-18,09:00,8h 15m,3721,Waitlist 78
+40946,Shatabdi Express,Thiruvananthapuram,Rishikesh,2026-03-18,10:15,19h 15m,3453,Waitlist 20
+59629,Garib Rath,Bangalore,Shimla,2026-03-18,03:15,27h 15m,776,Available
+63449,Sampark Kranti,Pune,Jaisalmer,2026-03-18,16:00,21h 15m,2175,Available
+67836,Rajdhani Express,Shimla,Jaisalmer,2026-03-18,09:30,24h 15m,2225,Available
+29443,Vande Bharat,Darjeeling,Gangtok,2026-03-18,00:00,5h 15m,1061,Waitlist 80
+15039,Garib Rath,Jodhpur,Varanasi,2026-03-18,19:15,13h 15m,2785,Waitlist 31
+87321,Shatabdi Express,Chandigarh,Nashik,2026-03-18,03:15,5h 15m,1290,Available
+45823,Garib Rath,Mysore,Lucknow,2026-03-19,01:00,4h 15m,1194,Waitlist 34
+19502,Duronto Express,Raipur,Amritsar,2026-03-19,08:45,26h 15m,3621,Available
+15399,Garib Rath,Mysore,Gwalior,2026-03-19,00:30,18h 15m,3925,Available
+57795,Shatabdi Express,Pune,Bhopal,2026-03-19,07:45,10h 15m,2778,Waitlist 72
+20642,Shatabdi Express,Port Blair,Trichy,2026-03-19,21:15,6h 15m,2984,Available
+17699,Sampark Kranti,Delhi,Srinagar,2026-03-19,15:30,24h 15m,1445,Available
+43297,Sampark Kranti,Bhopal,Chennai,2026-03-19,11:00,13h 15m,1581,Waitlist 70
+18224,Shatabdi Express,Ranchi,Jodhpur,2026-03-19,17:45,27h 15m,853,Waitlist 7
+80154,Rajdhani Express,Nagpur,Shimla,2026-03-19,18:00,15h 15m,3942,Available
+65257,Shatabdi Express,Ludhiana,Visakhapatnam,2026-03-19,04:30,22h 15m,2662,Waitlist 68
+65897,Sampark Kranti,Jaipur,Jodhpur,2026-03-19,08:45,12h 15m,438,Available
+71330,Shatabdi Express,Mumbai,Srinagar,2026-03-19,15:45,17h 15m,3068,Available
+61542,Sampark Kranti,Lucknow,Mumbai,2026-03-19,23:30,19h 15m,2668,Waitlist 42
+63321,Vande Bharat,Mumbai,Aurangabad,2026-03-19,13:30,21h 15m,3065,Available
+26332,Rajdhani Express,Mangalore,Rishikesh,2026-03-19,18:45,16h 15m,3158,Waitlist 60
+90978,Sampark Kranti,Ludhiana,Vadodara,2026-03-19,10:45,24h 15m,653,Waitlist 72
+95439,Vande Bharat,Chennai,Pune,2026-03-19,02:30,20h 15m,1580,Waitlist 75
+97342,Shatabdi Express,Shimla,Dehradun,2026-03-19,16:30,14h 15m,1875,Waitlist 100
+17607,Shatabdi Express,Rishikesh,Raipur,2026-03-19,10:15,27h 15m,987,Available
+50229,Duronto Express,Jodhpur,Madurai,2026-03-19,18:30,18h 15m,731,Available
+60707,Duronto Express,Agra,Jaipur,2026-03-19,09:15,19h 15m,2724,Waitlist 82
+92030,Garib Rath,Coimbatore,Udaipur,2026-03-19,09:00,25h 15m,1326,Available
+76663,Rajdhani Express,Gangtok,Patna,2026-03-19,12:00,25h 15m,2834,Waitlist 77
+52967,Rajdhani Express,Thiruvananthapuram,Udaipur,2026-03-19,02:30,26h 15m,2924,Available
+49789,Shatabdi Express,Aurangabad,Coimbatore,2026-03-19,16:45,8h 15m,2925,Available
+31947,Vande Bharat,Kozhikode,Darjeeling,2026-03-19,10:30,13h 15m,359,Available
+71690,Sampark Kranti,Ludhiana,Raipur,2026-03-19,10:45,13h 15m,1569,Waitlist 68
+45579,Garib Rath,Delhi,Udaipur,2026-03-19,06:30,23h 15m,1104,Available
+18714,Shatabdi Express,Goa,Kozhikode,2026-03-19,02:15,6h 15m,546,Waitlist 18
+51352,Duronto Express,Pune,Bhopal,2026-03-19,23:30,25h 15m,1711,Available
+27138,Garib Rath,Ranchi,Bhopal,2026-03-19,01:45,6h 15m,1152,Waitlist 33
+18223,Shatabdi Express,Dehradun,Visakhapatnam,2026-03-19,07:45,5h 15m,3515,Available
+47986,Vande Bharat,Kochi,Jodhpur,2026-03-19,23:45,28h 15m,513,Waitlist 41
+90331,Sampark Kranti,Surat,Bangalore,2026-03-19,09:00,29h 15m,2177,Waitlist 28
+24306,Garib Rath,Jaisalmer,Amritsar,2026-03-19,09:00,5h 15m,2233,Waitlist 86
+18455,Rajdhani Express,Guwahati,Delhi,2026-03-19,01:15,27h 15m,1425,Available
+68890,Rajdhani Express,Shimla,Srinagar,2026-03-19,01:00,18h 15m,2029,Available
+61153,Duronto Express,Mangalore,Madurai,2026-03-19,04:30,16h 15m,939,Waitlist 85
+58176,Shatabdi Express,Coimbatore,Nagpur,2026-03-19,05:15,15h 15m,3107,Waitlist 27
+91271,Shatabdi Express,Darjeeling,Ludhiana,2026-03-19,05:15,27h 15m,366,Available
+82619,Sampark Kranti,Madurai,Vijayawada,2026-03-19,12:15,5h 15m,2032,Available
+38922,Garib Rath,Patna,Udaipur,2026-03-19,04:30,18h 15m,2344,Waitlist 52
+77229,Garib Rath,Hampi,Vijayawada,2026-03-19,08:45,11h 15m,3044,Waitlist 13
+24725,Garib Rath,Chandigarh,Madurai,2026-03-19,05:15,19h 15m,869,Waitlist 10
+41696,Duronto Express,Shimla,Ludhiana,2026-03-19,02:30,28h 15m,2884,Waitlist 55
+11488,Rajdhani Express,Shimla,Agra,2026-03-19,10:15,20h 15m,3181,Available
+38750,Duronto Express,Darjeeling,Rishikesh,2026-03-19,01:00,18h 15m,2640,Available
+94064,Rajdhani Express,Nashik,Ranchi,2026-03-19,08:45,27h 15m,3871,Available
+66398,Garib Rath,Tirupati,Hampi,2026-03-19,23:15,20h 15m,3329,Available
+67558,Rajdhani Express,Udaipur,Aurangabad,2026-03-19,23:15,30h 15m,3275,Waitlist 55
+75333,Duronto Express,Visakhapatnam,Port Blair,2026-03-20,13:15,17h 15m,3246,Available
+78150,Sampark Kranti,Surat,Visakhapatnam,2026-03-20,08:00,21h 15m,3461,Waitlist 99
+69275,Duronto Express,Manali,Madurai,2026-03-20,04:00,17h 15m,3073,Available
+26174,Sampark Kranti,Bhubaneswar,Lucknow,2026-03-20,15:30,6h 15m,3885,Available
+43926,Garib Rath,Agra,Kochi,2026-03-20,23:15,11h 15m,2071,Waitlist 38
+36304,Rajdhani Express,Shimla,Kozhikode,2026-03-20,22:30,27h 15m,816,Waitlist 80
+80375,Rajdhani Express,Kozhikode,Haridwar,2026-03-20,04:45,4h 15m,2233,Waitlist 24
+82122,Rajdhani Express,Madurai,Manali,2026-03-20,07:30,9h 15m,568,Available
+10440,Sampark Kranti,Agra,Mangalore,2026-03-20,04:30,24h 15m,1666,Available
+68961,Shatabdi Express,Chandigarh,Patna,2026-03-20,04:45,16h 15m,2058,Available
+83797,Vande Bharat,Port Blair,Kolkata,2026-03-20,11:45,4h 15m,778,Available
+18451,Rajdhani Express,Madurai,Bhopal,2026-03-20,23:30,23h 15m,1510,Waitlist 66
+70109,Rajdhani Express,Ahmedabad,Bangalore,2026-03-20,13:15,27h 15m,826,Available
+34990,Shatabdi Express,Shimla,Hampi,2026-03-20,02:15,5h 15m,2697,Available
+45212,Shatabdi Express,Kochi,Trichy,2026-03-20,19:00,27h 15m,471,Available
+47468,Sampark Kranti,Ranchi,Nashik,2026-03-20,08:15,17h 15m,426,Available
+68245,Vande Bharat,Tirupati,Port Blair,2026-03-20,07:00,25h 15m,3246,Available
+94169,Garib Rath,Ahmedabad,Dehradun,2026-03-20,13:00,18h 15m,3718,Waitlist 48
+79839,Rajdhani Express,Thiruvananthapuram,Darjeeling,2026-03-20,22:30,9h 15m,1695,Available
+13184,Vande Bharat,Shimla,Bangalore,2026-03-20,03:30,28h 15m,3715,Waitlist 72
+40303,Shatabdi Express,Darjeeling,Delhi,2026-03-20,08:30,21h 15m,1995,Waitlist 79
+85247,Sampark Kranti,Mysore,Udaipur,2026-03-20,07:30,28h 15m,3204,Waitlist 11
+13541,Rajdhani Express,Udaipur,Mangalore,2026-03-20,05:45,20h 15m,2871,Available
+79874,Sampark Kranti,Hyderabad,Dehradun,2026-03-20,05:30,17h 15m,3132,Waitlist 46
+94184,Duronto Express,Amritsar,Dehradun,2026-03-20,23:00,24h 15m,3201,Waitlist 11
+56620,Rajdhani Express,Kolkata,Ranchi,2026-03-20,13:00,20h 15m,882,Available
+42522,Vande Bharat,Patna,Gangtok,2026-03-20,05:30,20h 15m,3965,Waitlist 82
+32185,Sampark Kranti,Kolkata,Chennai,2026-03-20,12:30,17h 15m,1794,Available
+74691,Shatabdi Express,Gwalior,Goa,2026-03-20,17:30,18h 15m,3114,Waitlist 17
+14382,Sampark Kranti,Delhi,Udaipur,2026-03-20,11:30,21h 15m,3808,Available
+95569,Garib Rath,Chandigarh,Pune,2026-03-20,05:00,12h 15m,2140,Waitlist 7
+88756,Garib Rath,Lucknow,Madurai,2026-03-20,18:45,16h 15m,3533,Available
+78159,Duronto Express,Delhi,Hyderabad,2026-03-20,23:00,25h 15m,388,Available
+93281,Duronto Express,Trichy,Port Blair,2026-03-20,05:30,9h 15m,410,Available
+50136,Shatabdi Express,Trichy,Darjeeling,2026-03-20,10:15,15h 15m,2675,Waitlist 12
+90860,Rajdhani Express,Madurai,Haridwar,2026-03-20,01:45,24h 15m,1254,Available
+23964,Shatabdi Express,Gwalior,Hyderabad,2026-03-20,08:30,5h 15m,2557,Available
+91440,Sampark Kranti,Port Blair,Mangalore,2026-03-20,11:15,17h 15m,1063,Available
+45951,Duronto Express,Pune,Shimla,2026-03-20,15:45,4h 15m,1059,Available
+89822,Duronto Express,Gangtok,Hyderabad,2026-03-20,15:00,10h 15m,2133,Available
+98649,Vande Bharat,Vadodara,Kolkata,2026-03-20,10:15,5h 15m,998,Available
+66430,Shatabdi Express,Rishikesh,Jaipur,2026-03-20,02:00,18h 15m,845,Available
+54747,Duronto Express,Hampi,Varanasi,2026-03-20,20:00,7h 15m,3643,Available
+40920,Vande Bharat,Kozhikode,Chennai,2026-03-20,19:00,28h 15m,1557,Available
+68933,Sampark Kranti,Coimbatore,Guwahati,2026-03-20,12:00,25h 15m,3652,Available
+79703,Rajdhani Express,Dehradun,Manali,2026-03-20,09:00,27h 15m,3964,Available
+84672,Garib Rath,Hampi,Hyderabad,2026-03-20,13:30,25h 15m,2847,Available
+66625,Garib Rath,Dehradun,Guwahati,2026-03-20,17:45,10h 15m,3584,Waitlist 5
+19062,Garib Rath,Haridwar,Bhubaneswar,2026-03-20,02:00,8h 15m,3981,Waitlist 58
+90415,Rajdhani Express,Vadodara,Raipur,2026-03-20,10:30,5h 15m,737,Waitlist 24
+33705,Duronto Express,Surat,Jaisalmer,2026-03-21,19:45,6h 15m,3701,Waitlist 85
+57799,Duronto Express,Patna,Coimbatore,2026-03-21,15:45,21h 15m,1489,Available
+26311,Shatabdi Express,Manali,Udaipur,2026-03-21,18:45,7h 15m,1226,Available
+71082,Sampark Kranti,Kochi,Bangalore,2026-03-21,15:15,11h 15m,2256,Available
+46801,Sampark Kranti,Haridwar,Rishikesh,2026-03-21,20:30,27h 15m,2209,Waitlist 24
+45181,Rajdhani Express,Srinagar,Amritsar,2026-03-21,21:45,9h 15m,1253,Available
+43026,Sampark Kranti,Bhubaneswar,Srinagar,2026-03-21,19:15,10h 15m,3884,Waitlist 43
+93302,Vande Bharat,Vadodara,Jaisalmer,2026-03-21,17:45,23h 15m,3766,Available
+54644,Duronto Express,Rishikesh,Nagpur,2026-03-21,07:30,4h 15m,2287,Available
+44781,Rajdhani Express,Thiruvananthapuram,Kochi,2026-03-21,05:00,12h 15m,3920,Waitlist 9
+21251,Rajdhani Express,Srinagar,Visakhapatnam,2026-03-21,15:00,5h 15m,805,Available
+95675,Garib Rath,Kozhikode,Jaisalmer,2026-03-21,23:15,12h 15m,3028,Waitlist 5
+15665,Garib Rath,Kochi,Trichy,2026-03-21,04:15,17h 15m,642,Available
+63610,Shatabdi Express,Port Blair,Amritsar,2026-03-21,15:15,8h 15m,351,Available
+50031,Shatabdi Express,Haridwar,Kochi,2026-03-21,18:00,7h 15m,2377,Available
+62225,Sampark Kranti,Trichy,Ahmedabad,2026-03-21,21:00,10h 15m,1873,Waitlist 12
+27509,Rajdhani Express,Ranchi,Patna,2026-03-21,01:15,16h 15m,1230,Waitlist 36
+51803,Shatabdi Express,Indore,Varanasi,2026-03-21,09:45,9h 15m,2568,Waitlist 72
+24783,Duronto Express,Port Blair,Amritsar,2026-03-21,10:30,8h 15m,1573,Available
+85838,Garib Rath,Mangalore,Visakhapatnam,2026-03-21,21:30,18h 15m,1507,Waitlist 59
+16527,Sampark Kranti,Kozhikode,Agra,2026-03-21,23:30,9h 15m,1397,Available
+74901,Sampark Kranti,Mysore,Goa,2026-03-21,08:45,21h 15m,1621,Available
+56241,Duronto Express,Surat,Kolkata,2026-03-21,10:30,29h 15m,1352,Waitlist 31
+76780,Sampark Kranti,Ludhiana,Chandigarh,2026-03-21,00:30,29h 15m,3520,Waitlist 30
+56053,Rajdhani Express,Mangalore,Lucknow,2026-03-21,11:30,9h 15m,2345,Waitlist 21
+88988,Shatabdi Express,Port Blair,Raipur,2026-03-21,04:15,25h 15m,314,Available
+52265,Duronto Express,Kochi,Visakhapatnam,2026-03-21,21:00,22h 15m,3366,Available
+39363,Vande Bharat,Shimla,Bhopal,2026-03-21,22:30,18h 15m,1847,Waitlist 54
+49064,Shatabdi Express,Ludhiana,Visakhapatnam,2026-03-21,05:00,25h 15m,2817,Waitlist 43
+70104,Shatabdi Express,Aurangabad,Bhopal,2026-03-21,03:45,6h 15m,1222,Available
+91285,Sampark Kranti,Indore,Mysore,2026-03-21,00:15,14h 15m,2117,Available
+57646,Duronto Express,Delhi,Nashik,2026-03-21,15:00,21h 15m,2101,Waitlist 84
+97886,Duronto Express,Guwahati,Amritsar,2026-03-21,10:00,24h 15m,647,Waitlist 26
+30849,Rajdhani Express,Hampi,Visakhapatnam,2026-03-21,10:00,8h 15m,1397,Waitlist 58
+53673,Sampark Kranti,Tirupati,Udaipur,2026-03-21,10:15,26h 15m,2470,Waitlist 65
+25692,Duronto Express,Coimbatore,Hyderabad,2026-03-21,23:00,6h 15m,931,Available
+36452,Rajdhani Express,Tirupati,Rishikesh,2026-03-21,19:00,26h 15m,380,Available
+11767,Duronto Express,Bhubaneswar,Mangalore,2026-03-21,19:00,27h 15m,3566,Waitlist 10
+73081,Rajdhani Express,Delhi,Jaisalmer,2026-03-21,07:45,17h 15m,3916,Waitlist 17
+97625,Shatabdi Express,Bhopal,Amritsar,2026-03-21,05:15,8h 15m,3099,Waitlist 60
+81480,Vande Bharat,Ranchi,Hyderabad,2026-03-21,10:30,26h 15m,671,Available
+26207,Garib Rath,Haridwar,Amritsar,2026-03-21,14:30,30h 15m,2035,Available
+54335,Vande Bharat,Darjeeling,Manali,2026-03-21,05:45,12h 15m,2477,Available
+75670,Garib Rath,Hampi,Tirupati,2026-03-21,23:00,27h 15m,3030,Waitlist 23
+23886,Shatabdi Express,Jaipur,Udaipur,2026-03-21,09:00,27h 15m,3695,Waitlist 72
+83993,Garib Rath,Kochi,Bhubaneswar,2026-03-21,17:00,29h 15m,2108,Available
+49902,Duronto Express,Shimla,Surat,2026-03-21,12:00,18h 15m,1639,Waitlist 95
+51546,Duronto Express,Udaipur,Darjeeling,2026-03-21,13:30,8h 15m,3074,Available
+78927,Garib Rath,Thiruvananthapuram,Patna,2026-03-21,18:45,20h 15m,2924,Waitlist 18
+75556,Duronto Express,Aurangabad,Nagpur,2026-03-21,05:45,22h 15m,2070,Waitlist 71
+33030,Garib Rath,Thiruvananthapuram,Pune,2026-03-22,10:15,27h 15m,665,Waitlist 47
+42650,Sampark Kranti,Varanasi,Lucknow,2026-03-22,00:00,14h 15m,3877,Waitlist 75
+32224,Rajdhani Express,Raipur,Vijayawada,2026-03-22,05:15,5h 15m,680,Waitlist 65
+36962,Sampark Kranti,Kozhikode,Ahmedabad,2026-03-22,15:45,30h 15m,3203,Waitlist 56
+12100,Sampark Kranti,Nagpur,Jaipur,2026-03-22,07:15,8h 15m,3245,Waitlist 93
+19852,Duronto Express,Jaipur,Kolkata,2026-03-22,03:15,26h 15m,3214,Waitlist 55
+16675,Shatabdi Express,Varanasi,Aurangabad,2026-03-22,02:45,5h 15m,3299,Available
+77594,Vande Bharat,Madurai,Udaipur,2026-03-22,22:15,24h 15m,2006,Available
+43898,Vande Bharat,Trichy,Vadodara,2026-03-22,15:45,6h 15m,1809,Waitlist 27
+88060,Rajdhani Express,Indore,Bhopal,2026-03-22,05:00,4h 15m,359,Waitlist 92
+59189,Rajdhani Express,Coimbatore,Port Blair,2026-03-22,07:00,29h 15m,3411,Available
+17086,Sampark Kranti,Haridwar,Mysore,2026-03-22,13:45,6h 15m,2756,Available
+79607,Shatabdi Express,Srinagar,Surat,2026-03-22,18:00,17h 15m,335,Available
+99758,Garib Rath,Kochi,Patna,2026-03-22,12:00,14h 15m,2568,Available
+16418,Sampark Kranti,Surat,Vijayawada,2026-03-22,05:15,16h 15m,2149,Waitlist 50
+84969,Garib Rath,Ludhiana,Indore,2026-03-22,15:15,5h 15m,3415,Waitlist 9
+13675,Duronto Express,Gangtok,Nagpur,2026-03-22,14:30,29h 15m,775,Available
+70567,Sampark Kranti,Visakhapatnam,Dehradun,2026-03-22,18:30,15h 15m,2204,Available
+90013,Rajdhani Express,Gangtok,Bhopal,2026-03-22,16:30,27h 15m,1042,Waitlist 85
+87836,Shatabdi Express,Tirupati,Hampi,2026-03-22,07:30,26h 15m,3977,Waitlist 81
+62024,Vande Bharat,Hyderabad,Ranchi,2026-03-22,10:30,28h 15m,3589,Waitlist 91
+28206,Shatabdi Express,Port Blair,Madurai,2026-03-22,00:15,15h 15m,2680,Waitlist 71
+51417,Vande Bharat,Chennai,Ahmedabad,2026-03-22,18:45,4h 15m,3207,Available
+79180,Rajdhani Express,Srinagar,Visakhapatnam,2026-03-22,16:45,28h 15m,966,Available
+90991,Rajdhani Express,Kochi,Aurangabad,2026-03-22,22:45,12h 15m,960,Waitlist 1
+74109,Garib Rath,Raipur,Hampi,2026-03-22,09:00,23h 15m,685,Waitlist 78
+21942,Garib Rath,Visakhapatnam,Delhi,2026-03-22,08:00,21h 15m,1723,Available
+99246,Garib Rath,Bangalore,Varanasi,2026-03-22,20:15,11h 15m,2398,Available
+42582,Shatabdi Express,Udaipur,Amritsar,2026-03-22,19:00,5h 15m,1467,Waitlist 95
+36811,Duronto Express,Srinagar,Guwahati,2026-03-22,15:15,10h 15m,3866,Waitlist 11
+13616,Garib Rath,Kolkata,Port Blair,2026-03-22,16:15,18h 15m,3929,Waitlist 82
+33775,Sampark Kranti,Surat,Bhubaneswar,2026-03-22,17:15,16h 15m,1721,Available
+88617,Shatabdi Express,Manali,Kolkata,2026-03-22,05:30,16h 15m,1563,Available
+90140,Sampark Kranti,Thiruvananthapuram,Guwahati,2026-03-22,06:00,22h 15m,3669,Waitlist 74
+77736,Duronto Express,Goa,Bangalore,2026-03-22,13:30,14h 15m,3474,Waitlist 62
+84138,Rajdhani Express,Madurai,Visakhapatnam,2026-03-22,15:30,11h 15m,494,Available
+84432,Duronto Express,Bhopal,Rishikesh,2026-03-22,16:00,7h 15m,3707,Waitlist 28
+28557,Vande Bharat,Indore,Gangtok,2026-03-22,11:00,10h 15m,3015,Available
+48131,Vande Bharat,Haridwar,Thiruvananthapuram,2026-03-22,04:30,25h 15m,2833,Available
+37689,Rajdhani Express,Manali,Shimla,2026-03-22,11:45,27h 15m,2728,Available
+29133,Garib Rath,Bangalore,Vadodara,2026-03-22,11:00,5h 15m,3061,Waitlist 73
+67240,Vande Bharat,Nashik,Kozhikode,2026-03-22,08:15,13h 15m,1996,Waitlist 63
+11612,Sampark Kranti,Ahmedabad,Vijayawada,2026-03-22,06:30,11h 15m,2934,Available
+39542,Shatabdi Express,Raipur,Kozhikode,2026-03-22,01:30,8h 15m,562,Waitlist 11
+10260,Duronto Express,Hyderabad,Agra,2026-03-22,02:30,30h 15m,1621,Waitlist 88
+14400,Sampark Kranti,Visakhapatnam,Thiruvananthapuram,2026-03-22,05:45,22h 15m,2192,Available
+84064,Rajdhani Express,Chennai,Ludhiana,2026-03-22,08:15,21h 15m,2843,Waitlist 97
+35003,Garib Rath,Agra,Hyderabad,2026-03-22,04:45,19h 15m,1089,Available
+46200,Garib Rath,Jaisalmer,Bangalore,2026-03-22,03:15,5h 15m,2519,Available
+43788,Sampark Kranti,Ahmedabad,Ludhiana,2026-03-22,22:15,11h 15m,3669,Available
+20746,Vande Bharat,Kochi,Jaisalmer,2026-03-23,16:15,25h 15m,1518,Available
+89862,Sampark Kranti,Nagpur,Indore,2026-03-23,14:15,12h 15m,1000,Waitlist 98
+89574,Rajdhani Express,Ahmedabad,Vijayawada,2026-03-23,15:30,30h 15m,2075,Available
+15563,Garib Rath,Nashik,Dehradun,2026-03-23,09:15,10h 15m,2211,Waitlist 67
+71651,Sampark Kranti,Manali,Varanasi,2026-03-23,06:15,19h 15m,2012,Available
+59122,Rajdhani Express,Vadodara,Kochi,2026-03-23,08:30,17h 15m,3575,Waitlist 18
+23882,Shatabdi Express,Vijayawada,Mumbai,2026-03-23,03:30,6h 15m,2990,Available
+14671,Garib Rath,Vijayawada,Bangalore,2026-03-23,22:00,17h 15m,2709,Available
+59796,Garib Rath,Raipur,Kochi,2026-03-23,16:30,28h 15m,3737,Waitlist 39
+76599,Vande Bharat,Ahmedabad,Jodhpur,2026-03-23,02:45,23h 15m,1502,Available
+16012,Vande Bharat,Goa,Visakhapatnam,2026-03-23,10:15,24h 15m,2504,Waitlist 33
+51929,Vande Bharat,Chennai,Bhopal,2026-03-23,06:15,30h 15m,3566,Available
+34446,Duronto Express,Ludhiana,Udaipur,2026-03-23,13:30,18h 15m,3636,Waitlist 24
+53227,Duronto Express,Amritsar,Lucknow,2026-03-23,22:15,5h 15m,690,Waitlist 40
+13688,Vande Bharat,Mumbai,Kolkata,2026-03-23,21:00,19h 15m,1330,Available
+29481,Shatabdi Express,Thiruvananthapuram,Kochi,2026-03-23,21:00,23h 15m,1659,Waitlist 78
+95075,Rajdhani Express,Mysore,Trichy,2026-03-23,14:45,10h 15m,3448,Waitlist 99
+39143,Garib Rath,Gwalior,Jaipur,2026-03-23,19:45,8h 15m,3776,Waitlist 74
+35662,Rajdhani Express,Kolkata,Mysore,2026-03-23,18:00,4h 15m,3359,Available
+19961,Sampark Kranti,Agra,Nashik,2026-03-23,23:15,7h 15m,2880,Available
+58497,Shatabdi Express,Kochi,Aurangabad,2026-03-23,12:30,21h 15m,1952,Available
+80617,Shatabdi Express,Vijayawada,Gangtok,2026-03-23,02:15,18h 15m,2496,Waitlist 31
+66838,Sampark Kranti,Darjeeling,Vijayawada,2026-03-23,17:45,13h 15m,1687,Waitlist 15
+43041,Rajdhani Express,Tirupati,Mumbai,2026-03-23,18:30,19h 15m,3667,Available
+65147,Shatabdi Express,Ranchi,Udaipur,2026-03-23,02:30,15h 15m,2182,Available
+15301,Sampark Kranti,Delhi,Visakhapatnam,2026-03-23,02:15,19h 15m,3222,Available
+94764,Rajdhani Express,Jodhpur,Vijayawada,2026-03-23,17:45,8h 15m,3429,Available
+70673,Vande Bharat,Jodhpur,Mumbai,2026-03-23,13:00,25h 15m,3162,Available
+75486,Sampark Kranti,Mumbai,Tirupati,2026-03-23,20:45,10h 15m,1384,Available
+29736,Vande Bharat,Bangalore,Kochi,2026-03-23,05:45,20h 15m,3363,Available
+90128,Rajdhani Express,Port Blair,Visakhapatnam,2026-03-23,21:15,9h 15m,519,Available
+14899,Duronto Express,Goa,Tirupati,2026-03-23,00:30,14h 15m,313,Waitlist 88
+13449,Shatabdi Express,Kolkata,Surat,2026-03-23,23:00,5h 15m,817,Waitlist 23
+10740,Sampark Kranti,Udaipur,Kochi,2026-03-23,19:15,23h 15m,3519,Waitlist 81
+59770,Vande Bharat,Jodhpur,Gangtok,2026-03-23,01:00,14h 15m,2153,Available
+99127,Duronto Express,Mumbai,Kochi,2026-03-23,02:15,10h 15m,681,Available
+30464,Rajdhani Express,Kolkata,Jodhpur,2026-03-23,04:00,6h 15m,3097,Waitlist 70
+89827,Sampark Kranti,Jodhpur,Surat,2026-03-23,01:30,9h 15m,3481,Waitlist 68
+90911,Shatabdi Express,Hampi,Surat,2026-03-23,04:30,10h 15m,2967,Available
+39279,Rajdhani Express,Mangalore,Surat,2026-03-23,01:45,5h 15m,2644,Available
+66244,Vande Bharat,Dehradun,Amritsar,2026-03-23,00:00,28h 15m,2837,Available
+91518,Sampark Kranti,Udaipur,Mysore,2026-03-23,01:45,11h 15m,2243,Waitlist 32
+36249,Sampark Kranti,Tirupati,Gangtok,2026-03-23,00:30,17h 15m,2145,Available
+71198,Garib Rath,Chandigarh,Agra,2026-03-23,15:30,17h 15m,576,Waitlist 40
+11132,Shatabdi Express,Jaipur,Nagpur,2026-03-23,16:15,24h 15m,3409,Available
+24880,Garib Rath,Trichy,Goa,2026-03-23,19:45,16h 15m,1075,Available
+38272,Shatabdi Express,Indore,Amritsar,2026-03-23,18:00,23h 15m,960,Waitlist 9
+42657,Sampark Kranti,Vadodara,Darjeeling,2026-03-23,05:15,28h 15m,2076,Available
+75331,Duronto Express,Bhubaneswar,Dehradun,2026-03-23,16:30,28h 15m,3414,Waitlist 43
+40245,Vande Bharat,Bhubaneswar,Goa,2026-03-23,09:45,15h 15m,887,Waitlist 87
+41918,Duronto Express,Agra,Mumbai,2026-03-24,18:00,23h 15m,2615,Waitlist 53
+76241,Vande Bharat,Visakhapatnam,Rishikesh,2026-03-24,08:30,23h 15m,1408,Available
+75783,Shatabdi Express,Dehradun,Kochi,2026-03-24,20:30,6h 15m,2751,Available
+99726,Duronto Express,Chennai,Rishikesh,2026-03-24,22:45,20h 15m,2947,Waitlist 99
+57670,Rajdhani Express,Dehradun,Patna,2026-03-24,12:00,13h 15m,3870,Available
+67985,Duronto Express,Shimla,Trichy,2026-03-24,15:30,29h 15m,1349,Waitlist 51
+14633,Rajdhani Express,Bhopal,Mysore,2026-03-24,14:15,7h 15m,3497,Waitlist 16
+42340,Sampark Kranti,Pune,Dehradun,2026-03-24,18:00,27h 15m,1066,Waitlist 48
+58477,Duronto Express,Kolkata,Pune,2026-03-24,17:00,13h 15m,3949,Available
+39737,Duronto Express,Jaipur,Thiruvananthapuram,2026-03-24,23:30,30h 15m,1874,Waitlist 73
+20289,Vande Bharat,Shimla,Udaipur,2026-03-24,06:00,13h 15m,984,Waitlist 7
+46483,Shatabdi Express,Jodhpur,Guwahati,2026-03-24,05:15,10h 15m,1996,Waitlist 26
+58996,Garib Rath,Srinagar,Guwahati,2026-03-24,11:30,21h 15m,2477,Waitlist 47
+61131,Sampark Kranti,Udaipur,Goa,2026-03-24,00:45,5h 15m,3500,Waitlist 11
+22866,Duronto Express,Ludhiana,Aurangabad,2026-03-24,11:15,17h 15m,2230,Available
+94072,Vande Bharat,Ranchi,Kochi,2026-03-24,00:45,16h 15m,3554,Waitlist 83
+93932,Rajdhani Express,Varanasi,Pune,2026-03-24,01:30,11h 15m,3927,Available
+19085,Shatabdi Express,Chandigarh,Shimla,2026-03-24,13:45,23h 15m,1743,Available
+48769,Garib Rath,Lucknow,Indore,2026-03-24,06:45,11h 15m,3829,Waitlist 29
+12522,Garib Rath,Ludhiana,Vadodara,2026-03-24,23:45,9h 15m,1685,Waitlist 66
+78089,Rajdhani Express,Thiruvananthapuram,Darjeeling,2026-03-24,00:15,12h 15m,3376,Waitlist 33
+26468,Garib Rath,Gangtok,Ranchi,2026-03-24,04:00,13h 15m,1371,Available
+77995,Shatabdi Express,Mysore,Kozhikode,2026-03-24,17:15,28h 15m,1215,Waitlist 27
+50983,Garib Rath,Srinagar,Ahmedabad,2026-03-24,11:45,25h 15m,835,Waitlist 61
+95654,Rajdhani Express,Aurangabad,Dehradun,2026-03-24,22:30,21h 15m,3200,Waitlist 44
+58854,Garib Rath,Visakhapatnam,Udaipur,2026-03-24,17:30,29h 15m,2927,Available
+98729,Duronto Express,Srinagar,Kozhikode,2026-03-24,10:45,25h 15m,2007,Available
+77674,Vande Bharat,Chandigarh,Vadodara,2026-03-24,14:45,20h 15m,3012,Waitlist 80
+97544,Garib Rath,Chandigarh,Goa,2026-03-24,10:00,5h 15m,3455,Waitlist 59
+57570,Duronto Express,Thiruvananthapuram,Surat,2026-03-24,18:00,25h 15m,1520,Waitlist 81
+78319,Sampark Kranti,Ahmedabad,Ranchi,2026-03-24,09:15,23h 15m,877,Waitlist 8
+44557,Shatabdi Express,Bhubaneswar,Trichy,2026-03-24,13:00,25h 15m,761,Waitlist 46
+66634,Garib Rath,Vadodara,Tirupati,2026-03-24,02:00,21h 15m,599,Available
+58074,Duronto Express,Rishikesh,Mysore,2026-03-24,22:30,17h 15m,1874,Available
+31386,Sampark Kranti,Kozhikode,Rishikesh,2026-03-24,03:15,23h 15m,3365,Available
+57911,Rajdhani Express,Raipur,Madurai,2026-03-24,13:45,30h 15m,2202,Waitlist 58
+53495,Sampark Kranti,Chandigarh,Bangalore,2026-03-24,16:00,19h 15m,1351,Available
+19398,Garib Rath,Mangalore,Rishikesh,2026-03-24,19:00,17h 15m,1972,Available
+49196,Rajdhani Express,Bangalore,Agra,2026-03-24,09:45,27h 15m,481,Available
+55484,Rajdhani Express,Darjeeling,Shimla,2026-03-24,06:45,29h 15m,1103,Waitlist 88
+34930,Vande Bharat,Visakhapatnam,Nagpur,2026-03-24,12:45,25h 15m,1815,Available
+90606,Rajdhani Express,Varanasi,Vadodara,2026-03-24,06:15,27h 15m,3982,Waitlist 65
+91492,Garib Rath,Vijayawada,Gwalior,2026-03-24,19:15,18h 15m,315,Available
+95071,Vande Bharat,Tirupati,Ranchi,2026-03-24,12:00,13h 15m,619,Waitlist 49
+33332,Sampark Kranti,Bhubaneswar,Nagpur,2026-03-24,22:30,15h 15m,2896,Available
+84842,Vande Bharat,Thiruvananthapuram,Pune,2026-03-24,23:00,4h 15m,1649,Waitlist 35
+38711,Garib Rath,Pune,Coimbatore,2026-03-24,00:30,6h 15m,3049,Available
+31716,Vande Bharat,Patna,Goa,2026-03-24,21:15,6h 15m,1061,Available
+95579,Vande Bharat,Haridwar,Raipur,2026-03-24,16:45,29h 15m,1834,Available
+22025,Rajdhani Express,Bhubaneswar,Mysore,2026-03-24,19:45,20h 15m,647,Waitlist 45
+46868,Sampark Kranti,Gwalior,Rishikesh,2026-03-25,17:45,6h 15m,3772,Waitlist 2
+94250,Shatabdi Express,Shimla,Dehradun,2026-03-25,19:15,26h 15m,1096,Waitlist 13
+69530,Sampark Kranti,Madurai,Bangalore,2026-03-25,17:45,21h 15m,2473,Waitlist 1
+25236,Duronto Express,Amritsar,Lucknow,2026-03-25,08:30,28h 15m,1387,Available
+77364,Garib Rath,Guwahati,Bangalore,2026-03-25,22:00,19h 15m,2454,Available
+15572,Sampark Kranti,Varanasi,Vijayawada,2026-03-25,02:45,29h 15m,931,Available
+20058,Duronto Express,Kochi,Dehradun,2026-03-25,15:30,22h 15m,577,Waitlist 72
+14174,Shatabdi Express,Kochi,Hyderabad,2026-03-25,20:30,8h 15m,867,Waitlist 69
+16817,Rajdhani Express,Indore,Trichy,2026-03-25,03:00,28h 15m,1729,Available
+70571,Vande Bharat,Lucknow,Ranchi,2026-03-25,10:00,5h 15m,609,Waitlist 55
+43515,Duronto Express,Pune,Goa,2026-03-25,21:15,11h 15m,1930,Available
+65677,Vande Bharat,Mysore,Manali,2026-03-25,22:15,15h 15m,556,Waitlist 46
+79050,Shatabdi Express,Manali,Hampi,2026-03-25,02:30,25h 15m,1159,Available
+32146,Duronto Express,Hampi,Kozhikode,2026-03-25,22:00,30h 15m,688,Available
+41095,Duronto Express,Darjeeling,Bangalore,2026-03-25,12:15,19h 15m,3838,Waitlist 55
+20271,Duronto Express,Haridwar,Indore,2026-03-25,05:15,5h 15m,1436,Available
+10203,Garib Rath,Nagpur,Hyderabad,2026-03-25,04:00,17h 15m,1042,Available
+10070,Rajdhani Express,Kolkata,Srinagar,2026-03-25,03:00,8h 15m,1411,Waitlist 98
+64841,Vande Bharat,Kolkata,Jaisalmer,2026-03-25,16:00,15h 15m,446,Waitlist 68
+79324,Rajdhani Express,Patna,Nagpur,2026-03-25,22:15,8h 15m,723,Available
+66675,Sampark Kranti,Nashik,Hampi,2026-03-25,12:45,14h 15m,3985,Waitlist 84
+12814,Garib Rath,Goa,Aurangabad,2026-03-25,11:45,13h 15m,3253,Available
+66550,Vande Bharat,Surat,Darjeeling,2026-03-25,09:30,30h 15m,1706,Waitlist 87
+28086,Sampark Kranti,Srinagar,Ranchi,2026-03-25,10:15,14h 15m,3267,Waitlist 97
+29963,Vande Bharat,Vadodara,Kozhikode,2026-03-25,01:30,30h 15m,2733,Waitlist 57
+31573,Vande Bharat,Varanasi,Jaisalmer,2026-03-25,11:30,6h 15m,1355,Available
+80810,Garib Rath,Bangalore,Kochi,2026-03-25,15:15,19h 15m,1467,Waitlist 92
+31191,Garib Rath,Ludhiana,Chandigarh,2026-03-25,08:45,26h 15m,3323,Available
+31517,Shatabdi Express,Ahmedabad,Hampi,2026-03-25,18:30,25h 15m,2980,Waitlist 42
+90125,Shatabdi Express,Srinagar,Chandigarh,2026-03-25,20:15,9h 15m,3227,Waitlist 48
+11093,Duronto Express,Haridwar,Patna,2026-03-25,03:45,18h 15m,865,Available
+43220,Duronto Express,Agra,Madurai,2026-03-25,18:45,28h 15m,1658,Waitlist 51
+50951,Shatabdi Express,Ranchi,Jodhpur,2026-03-25,09:30,9h 15m,1128,Waitlist 2
+57632,Shatabdi Express,Lucknow,Nagpur,2026-03-25,07:00,28h 15m,3607,Available
+21020,Vande Bharat,Rishikesh,Jaipur,2026-03-25,17:30,8h 15m,2009,Available
+22483,Duronto Express,Bangalore,Delhi,2026-03-25,12:30,30h 15m,3082,Available
+49315,Garib Rath,Jodhpur,Varanasi,2026-03-25,17:30,22h 15m,2573,Available
+75614,Garib Rath,Patna,Madurai,2026-03-25,04:15,13h 15m,884,Waitlist 44
+13140,Garib Rath,Amritsar,Nashik,2026-03-25,15:30,11h 15m,2529,Waitlist 17
+14397,Sampark Kranti,Chennai,Surat,2026-03-25,09:30,29h 15m,3975,Available
+22658,Vande Bharat,Indore,Vijayawada,2026-03-25,22:45,28h 15m,1044,Available
+36312,Shatabdi Express,Bangalore,Shimla,2026-03-25,01:00,12h 15m,353,Available
+84106,Vande Bharat,Goa,Delhi,2026-03-25,21:00,4h 15m,1611,Waitlist 99
+95398,Duronto Express,Agra,Patna,2026-03-25,14:15,29h 15m,2248,Available
+13206,Garib Rath,Rishikesh,Tirupati,2026-03-25,18:00,12h 15m,3223,Available
+83050,Sampark Kranti,Ludhiana,Gangtok,2026-03-25,21:45,22h 15m,2330,Waitlist 79
+62477,Duronto Express,Nagpur,Thiruvananthapuram,2026-03-25,07:00,12h 15m,567,Waitlist 99
+70983,Shatabdi Express,Jaisalmer,Haridwar,2026-03-25,21:00,26h 15m,1379,Available
+78846,Sampark Kranti,Vijayawada,Raipur,2026-03-25,05:00,11h 15m,754,Available
+83397,Shatabdi Express,Amritsar,Patna,2026-03-25,11:15,25h 15m,664,Available
