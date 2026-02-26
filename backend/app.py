@@ -407,8 +407,11 @@ def report_issue():
     })
 
 # --- Cancellation Endpoint ---
-@app.route('/api/book/cancel/<booking_id>', methods=['DELETE'])
+@app.route('/api/book/cancel/<booking_id>', methods=['DELETE', 'OPTIONS'])
 def cancel_booking(booking_id):
+    if request.method == 'OPTIONS':
+        return '', 200
+        
     bookings = read_csv(BOOKINGS_FILE)
     users = read_csv(USERS_FILE)
     
@@ -459,4 +462,4 @@ def get_history(username):
     return jsonify(user_bookings)
 
 if __name__ == '__main__':
-    app.run(debug=True, port=5000)
+    app.run(debug=False, port=5000)

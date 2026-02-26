@@ -582,41 +582,75 @@ function setupSearchInteractions() {
     }
 }
 
+// --- CELEBRATION HELPERS ---
+function triggerConfetti() {
+    var end = Date.now() + (2 * 1000);
+    var colors = ['#0984e3', '#e17055', '#e67e22', '#2ecc71'];
+    (function frame() {
+        confetti({ particleCount: 5, angle: 60, spread: 55, origin: { x: 0 }, colors: colors });
+        confetti({ particleCount: 5, angle: 120, spread: 55, origin: { x: 1 }, colors: colors });
+        if (Date.now() < end) { requestAnimationFrame(frame); }
+    }());
+}
+
+function showSuccessPopup(title, text, isFlight = false) {
+    triggerConfetti();
+    Swal.fire({
+        title: '🎉 ' + title + ' 🎉',
+        html: text + '<br><br><b>Enjoy your booking with Travel Buddy! 🎈</b>',
+        icon: 'success',
+        confirmButtonText: isFlight ? 'Find Hotels' : 'View in History',
+        confirmButtonColor: '#e17055',
+        backdrop: `rgba(0,0,0,0.6)`
+    }).then((result) => {
+        if (isFlight) {
+            document.querySelector('[data-tab=hotel]').click();
+        } else {
+            document.querySelector('[data-tab=history]').click();
+        }
+    });
+}
+
 // --- BOOKING LOGIC ---
 
 async function bookBus(id, name, price) {
     const user = JSON.parse(localStorage.getItem('user'));
     const isFreeCancel = el('free-cancel-check') ? el('free-cancel-check').checked : false;
     const res = await postData('/book/bus', { user_name: user.username, bus_id: id, price: _currentAmount, details: name, free_cancellation: isFreeCancel, seat_id: currentSeatId });
-    if (res.message) alert(`Success! Seat Blocked for you.`);
-    else alert('Booking failed');
+    if (res.message) showSuccessPopup('Congratulations!', `Your bus seat <b>${currentSeatId}</b> has been successfully booked.`);
+    else Swal.fire('Error', 'Booking failed', 'error');
 }
 
 async function bookTrain(id, name, price) {
     const user = JSON.parse(localStorage.getItem('user'));
     const isFreeCancel = el('free-cancel-check') ? el('free-cancel-check').checked : false;
     const res = await postData('/book/train', { user_name: user.username, train_id: id, price: _currentAmount, details: name, free_cancellation: isFreeCancel });
-    if (res.message) alert(`Success! Ticket Booked.\nYour PNR: ${res.pnr}`);
-    else alert('Booking failed');
+    if (res.message) showSuccessPopup('Congratulations!', `Your train ticket is booked.<br><b>PNR: ${res.pnr}</b>`);
+    else Swal.fire('Error', 'Booking failed', 'error');
 }
 
 async function bookFlight(id, name, price) {
     const user = JSON.parse(localStorage.getItem('user'));
     const isFreeCancel = el('free-cancel-check') ? el('free-cancel-check').checked : false;
     const res = await postData('/book/flight', { flight_id: id, user_name: user.username, price: _currentAmount, details: name, free_cancellation: isFreeCancel });
-    alert(`Flight Booked! Finding hotels in ${selectedDestination}...`); selectedDestination = name.split(' to ')[1].split(' ')[0]; document.querySelector('[data-tab=hotel]').click();
+    if (res.message) {
+        selectedDestination = name.split(' to ')[1].split(' ')[0];
+        showSuccessPopup('Congratulations!', `Flight booked successfully!`, true);
+    } else Swal.fire('Error', 'Booking failed', 'error');
 }
 
 async function bookHotel(id, name, price) {
     const user = JSON.parse(localStorage.getItem('user'));
     const res = await postData('/book/hotel', { hotel_id: id, user_name: user.username, price: _currentAmount, details: name });
-    alert("Hotel Reserved! Check History.");
+    if (res.message) showSuccessPopup('Congratulations!', 'Your hotel stay has been reserved successfully.');
+    else Swal.fire('Error', 'Hotel reservation failed', 'error');
 }
 
 async function bookFood(id, name, price) {
     const user = JSON.parse(localStorage.getItem('user'));
     const res = await postData('/book/food', { food_id: id, user_name: user.username, price: _currentAmount, details: name });
-    alert("Food Ordered! Enjoy your meal.");
+    if (res.message) showSuccessPopup('Congratulations!', 'Your food order is confirmed! Enjoy your meal.');
+    else Swal.fire('Error', 'Food order failed', 'error');
 }
 
 // --- RENDERING ---
@@ -634,38 +668,55 @@ async function loadHistory() {
     history.reverse().forEach(h => {
         const icon = h.type === 'flight' ? 'fa-plane' : (h.type === 'hotel' ? 'fa-hotel' : (h.type === 'bus' ? 'fa-bus' : (h.type === 'train' ? 'fa-train' : 'fa-hamburger')));
         const color = h.type === 'flight' ? '#0984e3' : (h.type === 'hotel' ? '#e17055' : (h.type === 'bus' ? '#e67e22' : (h.type === 'train' ? '#2c3e50' : '#27ae60')));
+        const typeCapitalized = h.type.charAt(0).toUpperCase() + h.type.slice(1);
         
-        const div = document.createElement('div'); div.className = 'card';
+        const div = document.createElement('div'); 
+        div.className = 'card history-card';
+        div.style.transition = 'transform 0.2s ease, box-shadow 0.2s ease';
+        div.onmouseover = () => { div.style.transform = 'translateY(-3px)'; div.style.boxShadow = '0 10px 20px rgba(0,0,0,0.1)'; };
+        div.onmouseout = () => { div.style.transform = 'translateY(0)'; div.style.boxShadow = 'var(--shadow)'; };
+
         div.innerHTML = `
             <div style="display:flex; align-items:center; gap:15px;">
-                <div style="background:${color}; width:50px; height:50px; border-radius:50%; display:flex; justify-content:center; align-items:center; color:white; font-size:1.5rem">
+                <div style="background:${color}; width:50px; height:50px; border-radius:50%; display:flex; justify-content:center; align-items:center; color:white; font-size:1.5rem; box-shadow: 0 4px 10px ${color}66;">
                     <i class="fas ${icon}"></i>
                 </div>
                 <div>
-                    <h3 style="margin:0; text-transform:capitalize">${h.type} Booking</h3>
-                    <p style="margin:5px 0; color:#636e72">${h.details || 'Details unavailable'}</p>
-                    <small style="color:#aaa">${h.date}</small>
+                    <h3 style="margin:0; text-transform:capitalize; font-weight:600;">${typeCapitalized} Booking</h3>
+                    <p style="margin:5px 0; color:#636e72; font-size:0.95rem;">${h.details || 'Details unavailable'}</p>
+                    <small style="color:#aaa; display:flex; align-items:center; gap:5px;"><i class="far fa-clock"></i> ${h.date}</small>
                 </div>
             </div>
             <div style="text-align:right">
-                <h3 style="color:${color}; margin:0 0 10px 0;">₹${h.price}</h3>
-                <button class="primary-btn small-btn cancel-booking-btn" style="background:#e74c3c; border:none; padding:5px 10px; font-size:0.8rem;" data-id="${h.booking_id}" data-price="${h.price}">Cancel Ticket</button>
+                <h3 style="color:${color}; margin:0 0 12px 0; font-size:1.3rem;">₹${h.price}</h3>
+                <button class="primary-btn small-btn cancel-booking-btn" 
+                    style="background:linear-gradient(135deg, #ff7675, #d63031); border:none; padding:8px 16px; border-radius: 20px; font-weight: 600; font-size:0.85rem; box-shadow: 0 4px 8px rgba(214, 48, 49, 0.3); transition: all 0.3s ease; display:flex; align-items:center; gap:6px; cursor: pointer; color:white;" 
+                    onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 12px rgba(214, 48, 49, 0.4)'" 
+                    onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 8px rgba(214, 48, 49, 0.3)'"
+                    data-id="${h.booking_id}" data-price="${h.price}" data-type="${typeCapitalized}">
+                    <i class="fas fa-times-circle"></i> Cancel ${typeCapitalized}
+                </button>
             </div>
         `;
         list.appendChild(div);
     });
     
     document.querySelectorAll('.cancel-booking-btn').forEach(btn => {
-        btn.onclick = (e) => cancelBooking(e.target.dataset.id, e.target.dataset.price);
+        btn.onclick = (e) => {
+            const currentBtn = e.currentTarget;
+            cancelBooking(currentBtn.dataset.id, currentBtn.dataset.price, currentBtn.dataset.type, currentBtn);
+        };
     });
 }
 
-async function cancelBooking(bookingId, price) {
-    if (!confirm(`Are you sure you want to cancel this ticket? ₹${price} will be refunded to your wallet.`)) {
+async function cancelBooking(bookingId, price, type, btnElement) {
+    if (!confirm(`Are you sure you want to cancel this ${type}? ₹${price} will be refunded directly to your wallet.`)) {
         return;
     }
     
-    document.querySelectorAll('.cancel-booking-btn').forEach(b => b.textContent = "Cancelling...");
+    const originalText = btnElement.innerHTML;
+    btnElement.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Cancelling...';
+    btnElement.style.pointerEvents = 'none';
     
     try {
         const res = await fetch(`${API_BASE_URL}/book/cancel/${bookingId}`, {
@@ -674,15 +725,30 @@ async function cancelBooking(bookingId, price) {
         });
         const data = await res.json();
         if (res.ok) {
-            alert(data.message || "Booking cancelled successfully!");
-            loadHistory();
+            btnElement.innerHTML = '<i class="fas fa-check-circle"></i> Cancelled';
+            btnElement.style.background = 'linear-gradient(135deg, #2ecc71, #27ae60)';
+            btnElement.style.boxShadow = '0 4px 8px rgba(39, 174, 96, 0.3)';
+            setTimeout(() => {
+                Swal.fire({
+                    title: `${type} Cancelled`,
+                    html: `Your ${type.toLowerCase()} has been cancelled and refunded successfully.<br><br><b style="color:#e17055;">Enjoy your journey with Travel Buddy! 🎈</b>`,
+                    icon: 'success',
+                    confirmButtonText: 'Okay',
+                    confirmButtonColor: '#27ae60',
+                    backdrop: `rgba(0,0,0,0.6)`
+                }).then(() => {
+                    loadHistory();
+                });
+            }, 600);
         } else {
-            alert(data.error || "Failed to cancel booking.");
-            loadHistory();
+            alert(data.error || `Failed to cancel ${type}.`);
+            btnElement.innerHTML = originalText;
+            btnElement.style.pointerEvents = 'auto';
         }
     } catch(e) {
-        alert("Error cancelling booking.");
-        loadHistory();
+        alert(`Error cancelling ${type}.`);
+        btnElement.innerHTML = originalText;
+        btnElement.style.pointerEvents = 'auto';
     }
 }
 

@@ -26,5 +26,16 @@ edafc503-496e-4e92-b834-79c939f4df9c,abcd,bus,BS8439,4D,1091,2026-02-25 10:11,Se
 8f135896-b5e3-4604-8973-5b30f6e09de7,abcd,train,,,477,2026-02-25 10:12,Rajdhani Express  | PNR: 7543628173 | Free Cancel: No,16531,7543628173.0
 3b1bd995-9c2b-4fef-97eb-2395abcdea25,abcd,flight,,,3806,2026-02-25 10:12,Air India ,FL9713,
 63dbf4aa-e02d-44f3-b3af-d94bc8955341,abcd,food,,,299,2026-02-25 10:13,Margherita Pizza from Pizza Hut,1,
-dcc78042-2bb3-40b0-abac-9a915a2acb74,User,hotel,,,3029,2026-02-26 09:14,Lemon Tree Inn Agra ,h80,
-59b32436-e956-4157-9d73-6a2acabd5be4,User,food,,,299,2026-02-26 09:15,Margherita Pizza from Pizza Hut,1,
+8533c195-924e-40d7-ac20-4a3cf4af3995,User,bus,BS1820,8A,1689,2026-02-26 12:53,Seat 8A,,
+5dd375e2-a4da-4571-9b04-40b59ebe5aef,User,train,,,1027,2026-02-26 12:53,Shatabdi Express  | PNR: 0399694575 | Free Cancel: No,10271,399694575.0
+c71e2bf6-8374-487e-9625-4b40cbe12cef,User,hotel,,,15724,2026-02-26 13:20,Novotel Palace Aurangabad ,h326,
+0ce0a65b-8249-4620-bee5-9d8acc4f4223,User,bus,BS1820,7A,1689,2026-02-26 13:29,Seat 7A,,
+58d784e7-7732-4ec2-9887-60b0ef70a5ce,testuser_auto,train,,,400,2026-02-26 19:56,Test Train | PNR: 3860877642 | Free Cancel: No,AUTO_TRAIN,3860877642.0
+cc65deb7-d0f9-43f2-bea5-eba9ad3c89cf,testuser_auto,flight,,,3000,2026-02-26 19:56,Test Flight,AUTO_FLIGHT,
+7d2904b9-31a5-4357-ab54-1753009be813,testuser_auto,hotel,,,2000,2026-02-26 19:56,Test Hotel,AUTO_HOTEL,
+fca2a948-7090-436a-82e8-dbcbc5a5e2e6,testuser_auto,food,,,300,2026-02-26 19:56,Test Food,AUTO_FOOD,
+5bc6a659-fd91-420f-abfe-3fcdf40e790b,User,bus,BS3953,7A,2875,2026-02-26 21:19,Seat 7A,,
+eb4de3d1-ce16-4302-83df-ab110c563e81,User,train,,,477,2026-02-26 21:20,Rajdhani Express  | PNR: 2126172973 | Free Cancel: No,16531,2126172973.0
+91057a8e-8071-4526-8afd-394f07e74547,User,flight,,,9508,2026-02-26 21:20,Air India ,FL5629,
+fd82f519-e9c5-46a1-89d1-a51ce6b1c451,User,hotel,,,5753,2026-02-26 21:20,Marriott Grand Amritsar ,h22,
+3fc602c8-580f-439f-9181-2908d7cf4577,User,food,,,349,2026-02-26 21:21,Chicken Biryani from Biryani Blues,3,

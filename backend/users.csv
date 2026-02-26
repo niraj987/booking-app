@@ -1,3 +1,4 @@
 user_id,username,email,password,wallet_balance
 u1,Niraj,niraj@example.com,password,1000000.0
-fa5823c0-fc3d-4f3f-9b93-d995d7810aa9,User,User@test.com,password,29063.0
+fa5823c0-fc3d-4f3f-9b93-d995d7810aa9,User,User@test.com,password,70242.0
+0c4cd9d2-f692-4c15-863d-9ce014be3539,testuser_auto,testuser_auto@test.com,password,10500.0
