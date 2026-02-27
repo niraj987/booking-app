@@ -10,15 +10,15 @@ class ChatBot {
         this.input = el('chat-input');
         this.sendBtn = el('send-chat-btn');
         this.messages = el('chat-messages');
-        
-        if(this.toggleBtn) {
+
+        if (this.toggleBtn) {
             this.toggleBtn.onclick = () => this.window.classList.remove('hidden');
             this.closeBtn.onclick = () => this.window.classList.add('hidden');
             this.sendBtn.onclick = () => this.handleSend();
-            this.input.addEventListener('keypress', (e) => { if(e.key === 'Enter') this.handleSend(); });
+            this.input.addEventListener('keypress', (e) => { if (e.key === 'Enter') this.handleSend(); });
         }
     }
-    
+
     addMessage(text, isUser = false) {
         const div = document.createElement('div');
         div.className = `message ${isUser ? 'user-message' : 'bot-message'}`;
@@ -26,29 +26,29 @@ class ChatBot {
         this.messages.appendChild(div);
         this.messages.scrollTop = this.messages.scrollHeight;
     }
-    
+
     handleSend() {
         const text = this.input.value.trim();
-        if(!text) return;
+        if (!text) return;
         this.addMessage(text, true);
         this.input.value = '';
-        
+
         setTimeout(() => {
             let response = "I'm still learning, but I can help with flight or bus bookings!";
             const lower = text.toLowerCase();
-            if(lower.includes('hello') || lower.includes('hi')) response = "Hello! Where do you want to travel today?";
-            else if(lower.includes('book') || lower.includes('ticket')) response = "You can book tickets by selecting the Bus, Flight, or Hotel tabs above.";
-            else if(lower.includes('cancel') || lower.includes('refund')) response = "To cancel a booking, please visit the 'My Bookings' section. Refunds usually take 5-7 business days.";
-            else if(lower.includes('contact') || lower.includes('help')) response = "You can reach our support at 1800-TRAVEL-BUDDY or email support@travelbuddy.com.";
-            else if(lower.includes('cheap') || lower.includes('deal')) response = "I found some great deals! Check the 'Recommended' section in Flight Search for the best prices.";
-            else if(lower.includes('flight')) response = "We have added details like terminal info, baggage allowance, and cancellation policies. Check them out!";
+            if (lower.includes('hello') || lower.includes('hi')) response = "Hello! Where do you want to travel today?";
+            else if (lower.includes('book') || lower.includes('ticket')) response = "You can book tickets by selecting the Bus, Flight, or Hotel tabs above.";
+            else if (lower.includes('cancel') || lower.includes('refund')) response = "To cancel a booking, please visit the 'My Bookings' section. Refunds usually take 5-7 business days.";
+            else if (lower.includes('contact') || lower.includes('help')) response = "You can reach our support at 1800-TRAVEL-BUDDY or email support@travelbuddy.com.";
+            else if (lower.includes('cheap') || lower.includes('deal')) response = "I found some great deals! Check the 'Recommended' section in Flight Search for the best prices.";
+            else if (lower.includes('flight')) response = "We have added details like terminal info, baggage allowance, and cancellation policies. Check them out!";
             this.addMessage(response);
         }, 1000);
     }
 }
 
 // --- Main App Logic ---
-const API_BASE_URL = 'http://localhost:5000/api';
+const API_BASE_URL = 'http://127.0.0.1:5000/api';
 let busScene = null;
 let planeScene = null;
 let hotelScene = null;
@@ -73,56 +73,56 @@ let _currentBookingAction = null;
 let _currentAmount = 0;
 
 function bookingWrapper(actionFunc, amount, itemName) {
-    if(!checkLoginBeforeBooking()) return;
+    if (!checkLoginBeforeBooking()) return;
     _currentBookingAction = actionFunc;
     _currentAmount = amount;
     el('payment-amount-text').textContent = `₹${amount}`; // Changed to textContent
-    
+
     // Show free cancellation toggle only for travel (not food/hotel)
-    if(itemName.toLowerCase().includes('flight') || itemName.toLowerCase().includes('bus') || itemName.toLowerCase().includes('train')) {
+    if (itemName.toLowerCase().includes('flight') || itemName.toLowerCase().includes('bus') || itemName.toLowerCase().includes('train')) {
         show('free-cancel-container');
         el('free-cancel-check').checked = false;
         el('free-cancel-check').onchange = (e) => {
             let total = parseFloat(amount);
-            if(e.target.checked) total += 50;
+            if (e.target.checked) total += 50;
             el('payment-amount-text').textContent = `₹${total}`;
             _currentAmount = total;
         };
     } else {
         hide('free-cancel-container');
     }
-    
+
     show('payment-modal');
     el('confirm-pay-btn').onclick = () => processPayment(_currentAmount, _currentBookingAction);
     el('close-payment').onclick = () => hide('payment-modal');
 }
-function selectPayment(e, m) { 
-    document.querySelectorAll('.payment-option').forEach(o => o.classList.remove('selected')); 
-    e.classList.add('selected'); 
+function selectPayment(e, m) {
+    document.querySelectorAll('.payment-option').forEach(o => o.classList.remove('selected'));
+    e.classList.add('selected');
     e.dataset.method = m;
 }
 async function processPayment(amount, cb) {
     const selected = document.querySelector('.payment-option.selected');
     const method = selected ? selected.dataset.method : 'card';
-    
+
     if (method === 'wallet') {
         const user = JSON.parse(localStorage.getItem('user'));
-        if(!user) return alert("Please login first");
-        
+        if (!user) return alert("Please login first");
+
         // Check wallet balance
         const res = await fetchData(`/wallet/${user.username}`);
-        if(parseFloat(res.wallet_balance || 0) < parseFloat(amount)) {
+        if (parseFloat(res.wallet_balance || 0) < parseFloat(amount)) {
             return alert(`Insufficient Wallet Balance. You have ₹${res.wallet_balance || 0}, need ₹${amount}`);
         }
-        
+
         // Deduct
         const deductRes = await postData('/wallet/deduct', { username: user.username, amount: amount });
-        if(deductRes.error) return alert(deductRes.error);
+        if (deductRes.error) return alert(deductRes.error);
     }
-    
+
     const btn = el('confirm-pay-btn'); const s = btn.querySelector('.spinner'); const t = btn.querySelector('span');
     btn.disabled = true; t.textContent = "Processing..."; s.style.display = "block";
-    setTimeout(() => { s.style.display="none"; t.textContent="Payment Successful!"; btn.style.background="#27ae60"; setTimeout(() => { hide('payment-modal'); btn.disabled=false; t.textContent="Pay Now"; cb(); }, 800); }, 2000);
+    setTimeout(() => { s.style.display = "none"; t.textContent = "Payment Successful!"; btn.style.background = "#27ae60"; setTimeout(() => { hide('payment-modal'); btn.disabled = false; t.textContent = "Pay Now"; cb(); }, 800); }, 2000);
 }
 
 document.addEventListener('DOMContentLoaded', async () => {
@@ -132,19 +132,19 @@ document.addEventListener('DOMContentLoaded', async () => {
     setupButtons();
     setupTheme(); // New theme logic
     new ChatBot();
-    
+
     // Init global effects
-    if(window.RainSystem) rainSystem = new RainSystem('rain-container');
-    
-    window.selectPayment = selectPayment; 
+    if (window.RainSystem) rainSystem = new RainSystem('rain-container');
+
+    window.selectPayment = selectPayment;
     window.sortFlights = sortFlights;
 });
 
 function setupTheme() {
     const btn = el('theme-toggle-btn');
     const isDark = localStorage.getItem('theme') === 'dark';
-    if(isDark) document.body.classList.add('dark-theme');
-    
+    if (isDark) document.body.classList.add('dark-theme');
+
     btn.onclick = () => {
         document.body.classList.toggle('dark-theme');
         localStorage.setItem('theme', document.body.classList.contains('dark-theme') ? 'dark' : 'light');
@@ -152,7 +152,7 @@ function setupTheme() {
 }
 
 async function fetchData(endpoint) {
-    try { const res = await fetch(`${API_BASE_URL}${endpoint}`, { cache: 'no-store' }); if(res.ok) return await res.json(); } catch(e) { console.error(e); } return [];
+    try { const res = await fetch(`${API_BASE_URL}${endpoint}`, { cache: 'no-store' }); if (res.ok) return await res.json(); } catch (e) { console.error(e); } return [];
 }
 
 async function postData(endpoint, data) {
@@ -161,16 +161,16 @@ async function postData(endpoint, data) {
             method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data)
         });
         return await res.json();
-    } catch(e) { console.error(e); return { error: e }; }
+    } catch (e) { console.error(e); return { error: e }; }
 }
 
 // Fallback City List
 const CITIES = [
-    "Delhi", "Mumbai", "Bangalore", "Hyderabad", "Chennai", "Kolkata", "Ahmedabad", "Pune", "Goa", "Jaipur", 
-    "Lucknow", "Kochi", "Guwahati", "Thiruvananthapuram", "Bhubaneswar", "Kozhikode", "Indore", "Coimbatore", 
-    "Nagpur", "Patna", "Visakhapatnam", "Bhopal", "Surat", "Ludhiana", "Agra", "Varanasi", "Amritsar", 
-    "Srinagar", "Port Blair", "Ranchi", "Chandigarh", "Dehradun", "Udaipur", "Mangalore", "Trichy", 
-    "Madurai", "Vadodara", "Raipur", "Jodhpur", "Gwalior", "Nashik", "Aurangabad", "Vijayawada", "Tirupati", 
+    "Delhi", "Mumbai", "Bangalore", "Hyderabad", "Chennai", "Kolkata", "Ahmedabad", "Pune", "Goa", "Jaipur",
+    "Lucknow", "Kochi", "Guwahati", "Thiruvananthapuram", "Bhubaneswar", "Kozhikode", "Indore", "Coimbatore",
+    "Nagpur", "Patna", "Visakhapatnam", "Bhopal", "Surat", "Ludhiana", "Agra", "Varanasi", "Amritsar",
+    "Srinagar", "Port Blair", "Ranchi", "Chandigarh", "Dehradun", "Udaipur", "Mangalore", "Trichy",
+    "Madurai", "Vadodara", "Raipur", "Jodhpur", "Gwalior", "Nashik", "Aurangabad", "Vijayawada", "Tirupati",
     "Hampi", "Mysore", "Shimla", "Manali", "Darjeeling", "Gangtok", "Jaisalmer", "Rishikesh", "Haridwar"
 ];
 
@@ -191,18 +191,18 @@ async function initializeData() {
     ALL_DATA.hotels = await fetchData('/hotels');
     ALL_DATA.foods = await fetchData('/foods');
     ALL_DATA.trains = await fetchData('/trains');
-    
+
     // Re-fill with dynamic data if available
-    if(ALL_DATA.buses.length || ALL_DATA.flights.length || ALL_DATA.hotels.length || ALL_DATA.trains.length) {
-        populateDropdowns(false); 
+    if (ALL_DATA.buses.length || ALL_DATA.flights.length || ALL_DATA.hotels.length || ALL_DATA.trains.length) {
+        populateDropdowns(false);
     }
 }
 
 function getUniqueValues(data, key) {
-    if(!data || data.length === 0) return [];
+    if (!data || data.length === 0) return [];
     const values = new Set();
     data.forEach(item => {
-        if(item[key]) values.add(item[key].trim());
+        if (item[key]) values.add(item[key].trim());
     });
     return Array.from(values).sort();
 }
@@ -210,35 +210,35 @@ function getUniqueValues(data, key) {
 function populateDropdowns(useStatic = false) {
     if (useStatic) {
         CITIES.forEach(c => {
-            if(el('source-select')) el('source-select').innerHTML += `<option value="${c}">${c}</option>`;
-            if(el('dest-select')) el('dest-select').innerHTML += `<option value="${c}" ${c==='Mumbai'?'selected':''}>${c}</option>`;
-            if(el('train-src-select')) el('train-src-select').innerHTML += `<option value="${c}">${c}</option>`;
-            if(el('train-dest-select')) el('train-dest-select').innerHTML += `<option value="${c}" ${c==='Mumbai'?'selected':''}>${c}</option>`;
-            if(el('flight-src-select')) el('flight-src-select').innerHTML += `<option value="${c}">${c}</option>`;
-            if(el('flight-dest-select')) el('flight-dest-select').innerHTML += `<option value="${c}" ${c==='Mumbai'?'selected':''}>${c}</option>`;
+            if (el('source-select')) el('source-select').innerHTML += `<option value="${c}">${c}</option>`;
+            if (el('dest-select')) el('dest-select').innerHTML += `<option value="${c}" ${c === 'Mumbai' ? 'selected' : ''}>${c}</option>`;
+            if (el('train-src-select')) el('train-src-select').innerHTML += `<option value="${c}">${c}</option>`;
+            if (el('train-dest-select')) el('train-dest-select').innerHTML += `<option value="${c}" ${c === 'Mumbai' ? 'selected' : ''}>${c}</option>`;
+            if (el('flight-src-select')) el('flight-src-select').innerHTML += `<option value="${c}">${c}</option>`;
+            if (el('flight-dest-select')) el('flight-dest-select').innerHTML += `<option value="${c}" ${c === 'Mumbai' ? 'selected' : ''}>${c}</option>`;
         });
-        
+
         HOTEL_LOCATIONS.forEach(l => {
-            if(el('hotel-loc-select')) el('hotel-loc-select').innerHTML += `<option value="${l}">${l}</option>`;
+            if (el('hotel-loc-select')) el('hotel-loc-select').innerHTML += `<option value="${l}">${l}</option>`;
         });
     } else {
         // Dynamic population from ALL_DATA
         const srcSet = new Set(), destSet = new Set(), hotelSet = new Set(), trainSrcSet = new Set(), trainDestSet = new Set();
-        
+
         ALL_DATA.buses.forEach(b => { srcSet.add(b.source); destSet.add(b.destination); });
         ALL_DATA.flights.forEach(f => { srcSet.add(f.source); destSet.add(f.destination); });
         ALL_DATA.trains.forEach(t => { trainSrcSet.add(t.source); trainDestSet.add(t.destination); });
         ALL_DATA.hotels.forEach(h => hotelSet.add(h.location.split(',')[0].trim())); // Take first part of location
-        
-        const populateSelect = (id, set, allOption=false) => {
+
+        const populateSelect = (id, set, allOption = false) => {
             const elNode = el(id);
-            if(!elNode) return;
+            if (!elNode) return;
             elNode.innerHTML = allOption ? '<option value="All">Anywhere</option>' : '';
             [...set].sort().forEach(item => {
                 elNode.innerHTML += `<option value="${item}">${item}</option>`;
             });
         };
-        
+
         populateSelect('source-select', srcSet);
         populateSelect('dest-select', destSet);
         populateSelect('train-src-select', trainSrcSet);
@@ -261,7 +261,7 @@ function fillSelect(id, items, defaultVal, addAll = false) {
         const o = document.createElement('option'); o.value = i; o.textContent = i; sel.appendChild(o);
     });
     // Try to set default if exists, else first
-    if(items.includes(defaultVal)) sel.value = defaultVal;
+    if (items.includes(defaultVal)) sel.value = defaultVal;
 }
 
 function checkLoginBeforeBooking() {
@@ -275,29 +275,29 @@ function checkAuth() {
     if (userStr) {
         const user = JSON.parse(userStr);
         el('username-span').textContent = user.username.split('@')[0];
-        show('user-display'); hide('login-btn'); hide('register-btn'); show('my-bookings-btn'); 
-        
+        show('user-display'); hide('login-btn'); hide('register-btn'); show('my-bookings-btn');
+
         // Setup Profile Button
-        if(el('profile-btn')) {
+        if (el('profile-btn')) {
             el('profile-btn').onclick = async () => {
                 el('profile-name').textContent = user.username;
                 el('profile-email').textContent = user.email || (user.mobile ? 'Mobile: ' + user.mobile : '');
-                
+
                 const res = await fetchData(`/wallet/${user.username}`);
                 const bal = res.wallet_balance || 0;
                 el('profile-wallet-bal').textContent = `₹${parseFloat(bal).toFixed(2)}`;
                 show('profile-modal');
             };
         }
-        
-        if(el('close-profile')) el('close-profile').onclick = () => hide('profile-modal');
-        
-        if(el('add-money-btn')) {
+
+        if (el('close-profile')) el('close-profile').onclick = () => hide('profile-modal');
+
+        if (el('add-money-btn')) {
             el('add-money-btn').onclick = async () => {
                 const amt = el('add-wallet-amount').value;
-                if(!amt || amt <= 0) return alert("Enter valid amount");
+                if (!amt || amt <= 0) return alert("Enter valid amount");
                 const res = await postData('/wallet/add', { username: user.username, amount: amt });
-                if(res.error) return alert(res.error);
+                if (res.error) return alert(res.error);
                 alert(`Added ₹${amt} to your wallet!`);
                 el('add-wallet-amount').value = '';
                 el('profile-btn').click(); // Refresh
@@ -310,32 +310,32 @@ function checkAuth() {
 function setupNav() {
     ['bus', 'train', 'flight', 'hotel', 'food', 'history'].forEach(tab => {
         const btn = document.querySelector(`[data-tab="${tab}"]`);
-        if(btn) btn.addEventListener('click', () => {
+        if (btn) btn.addEventListener('click', () => {
             document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
-            if(tab !== 'history') btn.classList.add('active'); // keep active state except search/history
+            if (tab !== 'history') btn.classList.add('active'); // keep active state except search/history
             document.querySelectorAll('.tab-content').forEach(c => c.classList.add('hidden'));
             show(`${tab}-section`);
-            
+
             if (tab === 'hotel' && selectedDestination && selectedDestination !== 'All') {
                 // Try to match hotel location
                 const opts = el('hotel-loc-select').options;
                 let found = false;
-                for(let i=0; i<opts.length; i++) {
+                for (let i = 0; i < opts.length; i++) {
                     // Fuzzy match
-                    if(opts[i].value.toLowerCase().includes(selectedDestination.toLowerCase())) { 
-                        el('hotel-loc-select').value = opts[i].value; 
-                        found = true; 
-                        break; 
+                    if (opts[i].value.toLowerCase().includes(selectedDestination.toLowerCase())) {
+                        el('hotel-loc-select').value = opts[i].value;
+                        found = true;
+                        break;
                     }
                 }
-                if(found) el('load-hotels-btn').click();
+                if (found) el('load-hotels-btn').click();
             }
-            if(tab === 'food') { el('load-foods-btn').click(); }
+            if (tab === 'food') { el('load-foods-btn').click(); }
             // 3D Scene Initialization
-            if(tab === 'flight' && !planeScene) setTimeout(() => { if(!planeScene && window.PlaneScene) planeScene = new PlaneScene('plane-canvas'); }, 100);
-            if(tab === 'hotel' && !hotelScene) setTimeout(() => { if(!hotelScene && window.HotelScene) hotelScene = new HotelScene('hotel-canvas'); show('hotel-visual'); }, 100);
-            
-            if(tab === 'history') loadHistory();
+            if (tab === 'flight' && !planeScene) setTimeout(() => { if (!planeScene && window.PlaneScene) planeScene = new PlaneScene('plane-canvas'); }, 100);
+            if (tab === 'hotel' && !hotelScene) setTimeout(() => { if (!hotelScene && window.HotelScene) hotelScene = new HotelScene('hotel-canvas'); show('hotel-visual'); }, 100);
+
+            if (tab === 'history') loadHistory();
         });
     });
     el('login-btn').onclick = () => window.location.href = 'login.html';
@@ -346,22 +346,22 @@ function setupButtons() {
     setupSearchInteractions();
     setupSupportInteractions();
     el('back-bus-btn').onclick = () => { hide('bus-booking-container'); show('bus-list'); };
-    
+
     el('load-flights-btn').onclick = async () => {
         const src = el('flight-src-select').value;
         const dst = el('flight-dest-select').value;
         const travelDate = el('flight-date').value;
-        if(dst !== 'All') selectedDestination = dst;
+        if (dst !== 'All') selectedDestination = dst;
         el('load-flights-btn').textContent = "Scanning Skies...";
-        
+
         let qs = `?source=${encodeURIComponent(src)}&destination=${encodeURIComponent(dst)}`;
         if (travelDate) qs += `&date=${encodeURIComponent(travelDate)}`;
         let flights = await fetchData(`/flights${qs}`);
-        
+
         currentFlights = flights; renderFlights(flights);
         el('load-flights-btn').textContent = "Search Flights";
-        show('flight-visual'); if(!planeScene) planeScene = new PlaneScene('plane-canvas');
-        if(flights.length > 0) {
+        show('flight-visual'); if (!planeScene) planeScene = new PlaneScene('plane-canvas');
+        if (flights.length > 0) {
             renderRecommendation(flights, 'Flight');
         } else { hide('flight-recommendation'); }
     };
@@ -370,17 +370,17 @@ function setupButtons() {
         const loc = el('hotel-loc-select').value; // Keep original case for log
         const locLower = loc.toLowerCase();
         const checkinDate = el('hotel-date') ? el('hotel-date').value : null;
-        
+
         console.log(`Searching hotels. Selected: ${loc}`);
         el('load-hotels-btn').textContent = "Finding Stays...";
-        
+
         let hotels = ALL_DATA.hotels.length ? ALL_DATA.hotels : await fetchData('/hotels');
         console.log(`Total hotels loaded: ${hotels.length}`);
 
         if (locLower !== 'all') {
             hotels = hotels.filter(h => h.location.toLowerCase().includes(locLower));
         }
-        
+
         // Date-wise price logic simulation
         if (checkinDate) {
             const dateObj = new Date(checkinDate);
@@ -391,56 +391,56 @@ function setupButtons() {
                 return { ...h, price_per_night: (parseFloat(h.price_per_night) * multiplier).toFixed(0), _date: checkinDate };
             });
         }
-        
+
         console.log(`Hotels after filter: ${hotels.length}`);
-        renderHotels(hotels); 
+        renderHotels(hotels);
         el('load-hotels-btn').textContent = "Find Hotels";
     };
-    
+
     // Global Search
-    if(el('global-search-btn')) el('global-search-btn').onclick = () => {
+    if (el('global-search-btn')) el('global-search-btn').onclick = () => {
         const q = el('global-search-input').value.toLowerCase().trim();
-        if(!q) return alert("Please enter something to search!");
-        
+        if (!q) return alert("Please enter something to search!");
+
         document.querySelectorAll('.tab-content').forEach(c => c.classList.add('hidden'));
         document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
         show('global-section');
-        
+
         const results = { buses: [], flights: [], hotels: [], foods: [], trains: [] };
-        
+
         // Tokenize query (e.g. "delhi to mumbai bus" -> ["delhi", "mumbai", "bus"])
         const ignoreWords = ['to', 'from', 'in', 'the', 'for', 'a'];
         const tokens = q.split(/\s+/).filter(t => !ignoreWords.includes(t));
-        
+
         const matchesTokens = (strArr) => {
             const fullStr = strArr.join(' ').toLowerCase();
             return tokens.every(tk => fullStr.includes(tk));
         };
-        
+
         // Push matches (capped to 20 per category for performance)
         for (const b of ALL_DATA.buses) {
-             if (matchesTokens([b.name, b.source, b.destination, b.type, 'bus'])) {
-                 if (results.buses.length < 20) results.buses.push({...b, _category:'Bus'});
-             }
+            if (matchesTokens([b.name, b.source, b.destination, b.type, 'bus'])) {
+                if (results.buses.length < 20) results.buses.push({ ...b, _category: 'Bus' });
+            }
         }
         for (const f of ALL_DATA.flights) {
-             if (matchesTokens([f.airline, f.source, f.destination, 'flight', 'air'])) {
-                 if (results.flights.length < 20) results.flights.push({...f, _category:'Flight'});
-             }
+            if (matchesTokens([f.airline, f.source, f.destination, 'flight', 'air'])) {
+                if (results.flights.length < 20) results.flights.push({ ...f, _category: 'Flight' });
+            }
         }
         for (const h of ALL_DATA.hotels) {
-             if (matchesTokens([h.name, h.location, h.rating, 'hotel', 'stay'])) {
-                 if (results.hotels.length < 20) results.hotels.push({...h, _category:'Hotel'});
-             }
+            if (matchesTokens([h.name, h.location, h.rating, 'hotel', 'stay'])) {
+                if (results.hotels.length < 20) results.hotels.push({ ...h, _category: 'Hotel' });
+            }
         }
         for (const f of ALL_DATA.foods) {
-             if (matchesTokens([f.name, f.restaurant, f.category, f.type, 'food', 'meal'])) {
-                 if (results.foods.length < 20) results.foods.push({...f, _category:'Food'});
-             }
+            if (matchesTokens([f.name, f.restaurant, f.category, f.type, 'food', 'meal'])) {
+                if (results.foods.length < 20) results.foods.push({ ...f, _category: 'Food' });
+            }
         }
         for (const t of ALL_DATA.trains) {
             if (matchesTokens([t.name, t.source, t.destination, 'train', 'irctc'])) {
-                 if (results.trains.length < 20) results.trains.push({...t, _category:'Train'});
+                if (results.trains.length < 20) results.trains.push({ ...t, _category: 'Train' });
             }
         }
 
@@ -448,58 +448,58 @@ function setupButtons() {
     };
 
     // Food
-    if(el('load-foods-btn')) el('load-foods-btn').onclick = async () => {
+    if (el('load-foods-btn')) el('load-foods-btn').onclick = async () => {
         const q = el('food-search-input').value.toLowerCase().trim();
         let foods = ALL_DATA.foods.length ? ALL_DATA.foods : await fetchData('/foods');
-        if(q) foods = foods.filter(f => f.name.toLowerCase().includes(q) || f.restaurant.toLowerCase().includes(q));
+        if (q) foods = foods.filter(f => f.name.toLowerCase().includes(q) || f.restaurant.toLowerCase().includes(q));
         renderFoods(foods);
     };
 }
 
 function setupSupportInteractions() {
-    if(el('support-btn')) {
+    if (el('support-btn')) {
         el('support-btn').onclick = () => {
             const panel = el('support-panel');
-            if(panel.classList.contains('hidden')) show('support-panel');
+            if (panel.classList.contains('hidden')) show('support-panel');
             else hide('support-panel');
         };
     }
-    
-    if(el('support-type')) {
+
+    if (el('support-type')) {
         el('support-type').onchange = (e) => {
-            if(e.target.value === 'stuck_payment') {
+            if (e.target.value === 'stuck_payment') {
                 el('support-amount').style.display = 'block';
             } else {
                 el('support-amount').style.display = 'none';
             }
         };
     }
-    
-    if(el('submit-support-btn')) {
+
+    if (el('submit-support-btn')) {
         el('submit-support-btn').onclick = async () => {
             const userStr = localStorage.getItem('user');
-            if(!userStr) return alert("Please login to submit a request.");
+            if (!userStr) return alert("Please login to submit a request.");
             const user = JSON.parse(userStr);
-            
+
             const type = el('support-type').value;
             const amount = el('support-amount').value || 0;
-            
+
             el('submit-support-btn').textContent = "Submitting...";
             const res = await postData('/support/report', {
                 username: user.username,
                 issue_type: type,
                 details: type === 'stuck_payment' ? { amount: amount } : "User reported missing booking."
             });
-            
+
             el('submit-support-btn').textContent = "Submit Request";
             const msgEl = el('support-msg');
             msgEl.textContent = res.auto_resolution || "We have received your request.";
             msgEl.style.display = 'block';
-            
+
             setTimeout(() => {
                 hide('support-panel');
                 msgEl.style.display = 'none';
-                if(type === 'missing_booking') loadHistory(); // refresh history
+                if (type === 'missing_booking') loadHistory(); // refresh history
             }, 6000);
         };
     }
@@ -507,16 +507,16 @@ function setupSupportInteractions() {
 
 function setupSearchInteractions() {
     // --- PNR Checker ---
-    if(el('check-pnr-btn')) {
+    if (el('check-pnr-btn')) {
         el('check-pnr-btn').onclick = async () => {
-             const pnr = el('pnr-input').value.trim();
-             if(pnr.length !== 10) return alert("Please enter a valid 10-digit PNR");
-             el('check-pnr-btn').textContent = "...";
-             try {
-                 const res = await fetchData(`/pnr/${pnr}`);
-                 const prob = res.confirmation_probability || 0;
-                 let color = prob > 80 ? '#27ae60' : (prob > 40 ? '#f39c12' : '#e74c3c');
-                 el('pnr-result').innerHTML = `
+            const pnr = el('pnr-input').value.trim();
+            if (pnr.length !== 10) return alert("Please enter a valid 10-digit PNR");
+            el('check-pnr-btn').textContent = "...";
+            try {
+                const res = await fetchData(`/pnr/${pnr}`);
+                const prob = res.confirmation_probability || 0;
+                let color = prob > 80 ? '#27ae60' : (prob > 40 ? '#f39c12' : '#e74c3c');
+                el('pnr-result').innerHTML = `
                     <div style="background:#f1f2f6; padding:15px; border-radius:8px; border-left:4px solid ${color}">
                         <strong style="display:block;">PNR: ${res.pnr}</strong>
                         <span style="color:${color}; font-weight:bold;">${res.status}</span>
@@ -526,11 +526,11 @@ function setupSearchInteractions() {
                         <small style="color:#7f8c8d; display:block; margin-top:5px;">${res.message}</small>
                     </div>
                  `;
-                 show('pnr-result');
-             } catch(e) {
-                 alert("Error checking PNR");
-             }
-             el('check-pnr-btn').textContent = "Check";
+                show('pnr-result');
+            } catch (e) {
+                alert("Error checking PNR");
+            }
+            el('check-pnr-btn').textContent = "Check";
         };
     }
 
@@ -541,41 +541,41 @@ function setupSearchInteractions() {
         const travelDate = el('bus-date') ? el('bus-date').value : null;
         selectedDestination = dst;
         el('search-bus-btn').textContent = "Searching...";
-        
+
         let qs = `?source=${encodeURIComponent(src)}&destination=${encodeURIComponent(dst)}`;
         if (travelDate) qs += `&date=${encodeURIComponent(travelDate)}`;
         let buses = await fetchData(`/buses${qs}`);
-        
-        if(buses.length === 0) { 
-             buses = (await fetchData(`/buses?source=${encodeURIComponent(src)}&destination=All`)).slice(0, 5); 
-             if (buses.length === 0) buses = (await fetchData('/buses')).slice(0,5);
-             alert("No direct buses found for this specific route on this date. Showing popular buses instead."); 
+
+        if (buses.length === 0) {
+            buses = (await fetchData(`/buses?source=${encodeURIComponent(src)}&destination=All`)).slice(0, 5);
+            if (buses.length === 0) buses = (await fetchData('/buses')).slice(0, 5);
+            alert("No direct buses found for this specific route on this date. Showing popular buses instead.");
         }
-        
+
         currentBuses = buses; renderBuses(buses); el('search-bus-btn').textContent = "Find my Bus";
         if (buses.length > 0) { renderRecommendation(buses, 'Bus'); } else { hide('bus-recommendation'); }
     };
-    
+
     // --- Train Search ---
-    if(el('search-train-btn')) {
+    if (el('search-train-btn')) {
         el('search-train-btn').onclick = async () => {
             const src = el('train-src-select').value;
             const dst = el('train-dest-select').value;
             const travelDate = el('train-date') ? el('train-date').value : null;
             selectedDestination = dst;
             el('search-train-btn').textContent = "Searching...";
-            
+
             let qs = `?source=${encodeURIComponent(src)}&destination=${encodeURIComponent(dst)}`;
             if (travelDate) qs += `&date=${encodeURIComponent(travelDate)}`;
             let trains = await fetchData(`/trains${qs}`);
-            
-            if(trains.length === 0) { 
-                 trains = (await fetchData(`/trains?source=${encodeURIComponent(src)}&destination=All`)).slice(0, 5);
-                 if (trains.length === 0) trains = (await fetchData('/trains')).slice(0,5);
-                 alert("No direct trains found. Showing popular trains."); 
+
+            if (trains.length === 0) {
+                trains = (await fetchData(`/trains?source=${encodeURIComponent(src)}&destination=All`)).slice(0, 5);
+                if (trains.length === 0) trains = (await fetchData('/trains')).slice(0, 5);
+                alert("No direct trains found. Showing popular trains.");
             }
-            
-            currentTrains = trains; renderTrains(trains); 
+
+            currentTrains = trains; renderTrains(trains);
             el('search-train-btn').textContent = "Search Trains";
             if (trains.length > 0) { renderRecommendation(trains, 'Train'); } else { hide('train-recommendation'); }
         };
@@ -658,19 +658,19 @@ async function bookFood(id, name, price) {
 async function loadHistory() {
     const user = JSON.parse(localStorage.getItem('user'));
     const list = el('history-list'); list.innerHTML = 'Loading...';
-    if(!user) return;
-    
+    if (!user) return;
+
     const history = await fetchData(`/history/${user.username}`);
     list.innerHTML = '';
-    if(!history || history.length === 0) { list.innerHTML = '<p>No bookings found.</p>'; return; }
-    
+    if (!history || history.length === 0) { list.innerHTML = '<p>No bookings found.</p>'; return; }
+
     // Sort by date desc (mock date in CSV is string, so raw sort)
     history.reverse().forEach(h => {
         const icon = h.type === 'flight' ? 'fa-plane' : (h.type === 'hotel' ? 'fa-hotel' : (h.type === 'bus' ? 'fa-bus' : (h.type === 'train' ? 'fa-train' : 'fa-hamburger')));
         const color = h.type === 'flight' ? '#0984e3' : (h.type === 'hotel' ? '#e17055' : (h.type === 'bus' ? '#e67e22' : (h.type === 'train' ? '#2c3e50' : '#27ae60')));
         const typeCapitalized = h.type.charAt(0).toUpperCase() + h.type.slice(1);
-        
-        const div = document.createElement('div'); 
+
+        const div = document.createElement('div');
         div.className = 'card history-card';
         div.style.transition = 'transform 0.2s ease, box-shadow 0.2s ease';
         div.onmouseover = () => { div.style.transform = 'translateY(-3px)'; div.style.boxShadow = '0 10px 20px rgba(0,0,0,0.1)'; };
@@ -700,7 +700,7 @@ async function loadHistory() {
         `;
         list.appendChild(div);
     });
-    
+
     document.querySelectorAll('.cancel-booking-btn').forEach(btn => {
         btn.onclick = (e) => {
             const currentBtn = e.currentTarget;
@@ -713,11 +713,11 @@ async function cancelBooking(bookingId, price, type, btnElement) {
     if (!confirm(`Are you sure you want to cancel this ${type}? ₹${price} will be refunded directly to your wallet.`)) {
         return;
     }
-    
+
     const originalText = btnElement.innerHTML;
     btnElement.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Cancelling...';
     btnElement.style.pointerEvents = 'none';
-    
+
     try {
         const res = await fetch(`${API_BASE_URL}/book/cancel/${bookingId}`, {
             method: 'DELETE',
@@ -745,7 +745,7 @@ async function cancelBooking(bookingId, price, type, btnElement) {
             btnElement.innerHTML = originalText;
             btnElement.style.pointerEvents = 'auto';
         }
-    } catch(e) {
+    } catch (e) {
         alert(`Error cancelling ${type}.`);
         btnElement.innerHTML = originalText;
         btnElement.style.pointerEvents = 'auto';
@@ -757,17 +757,17 @@ async function cancelBooking(bookingId, price, type, btnElement) {
 function renderTrains(trains) {
     const list = el('train-list');
     list.innerHTML = '';
-    
-    if(!trains || trains.length === 0) {
+
+    if (!trains || trains.length === 0) {
         list.innerHTML = '<p style="text-align:center; padding:20px;">No trains found for this route.</p>';
         return;
     }
-    
+
     trains.slice(0, 30).forEach(train => {
         const div = document.createElement('div'); div.className = 'card';
         const isWl = train.status.toLowerCase().includes('waitlist');
         const statusColor = isWl ? '#e67e22' : '#27ae60';
-        
+
         div.innerHTML = `
             <div class="bus-info">
                 <h3>${train.name} <span style="font-size:0.8rem; background:#ecf0f1; padding:2px 8px; border-radius:12px;">IRCTC</span></h3>
@@ -783,18 +783,18 @@ function renderTrains(trains) {
                    ${train._date ? `<small style="color:#d35400; display:block;">Departs ${train._date}</small>` : ''}
                    <h3 style="color:#0984e3; margin:0">₹${train.price}</h3>
                 </div>
-                <button class="primary-btn select-btn" style="margin-top:10px" data-id="${train.id}" data-name="${train.name} ${train._date ? '('+train._date+')' : ''}" data-price="${train.price}" data-type="train" ${isWl ? 'data-waitlist="true"' : ''}>Book Now</button>
+                <button class="primary-btn select-btn" style="margin-top:10px" data-id="${train.id}" data-name="${train.name} ${train._date ? '(' + train._date + ')' : ''}" data-price="${train.price}" data-type="train" ${isWl ? 'data-waitlist="true"' : ''}>Book Now</button>
             </div>
         `;
         list.appendChild(div);
     });
-    
+
     document.querySelectorAll('.select-btn[data-type="train"]').forEach(btn => {
         btn.onclick = (e) => {
             const isWl = e.target.getAttribute('data-waitlist') === 'true';
             if (isWl) {
                 const wantAlt = confirm(`This train is waitlisted. Would you like to view alternative buses to ${selectedDestination} instead?`);
-                if(wantAlt) {
+                if (wantAlt) {
                     document.querySelector('[data-tab="bus"]').click(); // switch to bus
                     el('dest-select').value = selectedDestination;
                     el('search-bus-btn').click();
@@ -808,13 +808,13 @@ function renderTrains(trains) {
 
 function renderBuses(buses) {
     const list = el('bus-list'); list.innerHTML = ''; show('bus-list'); hide('bus-booking-container');
-    if(buses.length === 0) { list.innerHTML='<p>No buses available.</p>'; return; }
+    if (buses.length === 0) { list.innerHTML = '<p>No buses available.</p>'; return; }
 
     buses.slice(0, 30).forEach(bus => {
         // Safe access to safe defaults
         const amenities = bus.amenities ? bus.amenities.split(',').map(a => `<span class="amenity-tag"><i class="fas fa-check"></i> ${a.trim()}</span>`).join('') : '';
         const rating = bus.rating || '4.0';
-        
+
         const div = document.createElement('div'); div.className = 'card';
         div.innerHTML = `
             <div class="bus-info">
@@ -830,7 +830,7 @@ function renderBuses(buses) {
                    ${bus._date ? `<small style="color:#d35400; display:block;">On ${bus._date}</small>` : ''}
                    <h3 style="color:#0984e3; margin:0">₹${bus.price}</h3>
                 </div>
-                <button class="primary-btn select-btn" style="margin-top:10px" data-id="${bus.id}" data-name="${bus.name} ${bus._date ? '('+bus._date+')' : ''}" data-price="${bus.price}" data-type="bus">Select</button>
+                <button class="primary-btn select-btn" style="margin-top:10px" data-id="${bus.id}" data-name="${bus.name} ${bus._date ? '(' + bus._date + ')' : ''}" data-price="${bus.price}" data-type="bus">Select</button>
             </div>
         `;
         list.appendChild(div);
@@ -842,24 +842,24 @@ function selectBus(id, name, price) {
     el('selected-bus-name').textContent = name; hide('bus-list'); show('bus-booking-container');
     el('book-bus-btn').dataset.price = price;
     el('book-bus-btn').onclick = () => bookingWrapper(() => bookBus(id, name, price), price, name);
-    setTimeout(() => { if(!busScene) { busScene = new BusScene('canvas-container', handleSeatClick); busScene.createSeats(9,4); } busScene.resize(); busScene.updateSeatStatus(['1A','3C']); }, 100);
+    setTimeout(() => { if (!busScene) { busScene = new BusScene('canvas-container', handleSeatClick); busScene.createSeats(9, 4); } busScene.resize(); busScene.updateSeatStatus(['1A', '3C']); }, 100);
 }
 function handleSeatClick(sid) { currentSeatId = sid; el('seat-label').textContent = sid || '-'; el('book-bus-btn').disabled = !sid; }
 
 function sortFlights(criteria) {
-    if(!currentFlights.length) return;
-    
-    if(criteria === 'price') {
-        currentFlights.sort((a,b) => parseFloat(a.price) - parseFloat(b.price));
+    if (!currentFlights.length) return;
+
+    if (criteria === 'price') {
+        currentFlights.sort((a, b) => parseFloat(a.price) - parseFloat(b.price));
     } else if (criteria === 'duration') {
-        currentFlights.sort((a,b) => {
+        currentFlights.sort((a, b) => {
             const getMinutes = (str) => {
                 // Parse "2h 15m" or "45m"
                 let h = 0, m = 0;
                 const hMatch = str.match(/(\d+)h/);
                 const mMatch = str.match(/(\d+)m/);
-                if(hMatch) h = parseInt(hMatch[1]);
-                if(mMatch) m = parseInt(mMatch[1]);
+                if (hMatch) h = parseInt(hMatch[1]);
+                if (mMatch) m = parseInt(mMatch[1]);
                 return h * 60 + m;
             };
             return getMinutes(a.duration) - getMinutes(b.duration);
@@ -873,35 +873,35 @@ function sortFlights(criteria) {
 
 function sortTours(criteria, type) {
     let targetArr = type === 'bus' ? currentBuses : currentTrains;
-    if(!targetArr || !targetArr.length) return;
-    
-    if(criteria === 'price') {
-        targetArr.sort((a,b) => parseFloat(a.price) - parseFloat(b.price));
+    if (!targetArr || !targetArr.length) return;
+
+    if (criteria === 'price') {
+        targetArr.sort((a, b) => parseFloat(a.price) - parseFloat(b.price));
     } else if (criteria === 'duration') {
         const getMinutes = (str) => {
             let h = 0, m = 0;
             const hMatch = str.match(/(\d+)h/);
             const mMatch = str.match(/(\d+)m/);
-            if(hMatch) h = parseInt(hMatch[1]);
-            if(mMatch) m = parseInt(mMatch[1]);
+            if (hMatch) h = parseInt(hMatch[1]);
+            if (mMatch) m = parseInt(mMatch[1]);
             return h * 60 + m;
         };
-        targetArr.sort((a,b) => getMinutes(a.duration) - getMinutes(b.duration));
+        targetArr.sort((a, b) => getMinutes(a.duration) - getMinutes(b.duration));
     }
-    
-    if (type === 'bus') { renderBuses(targetArr); el('bus-list').style.display='grid'; }
+
+    if (type === 'bus') { renderBuses(targetArr); el('bus-list').style.display = 'grid'; }
     else if (type === 'train') renderTrains(targetArr);
-    
+
     document.querySelectorAll(`.sort-options-${type} button`).forEach(btn => btn.classList.remove('active'));
     event.target.classList.add('active');
 }
 
 function renderFlights(flights) {
     const list = el('flight-list'); list.innerHTML = '';
-    if(!flights || flights.length === 0) { list.innerHTML = '<p style="text-align:center; padding:20px;">No flights found for this route. Try "Anywhere" as destination.</p>'; return; }
-    
+    if (!flights || flights.length === 0) { list.innerHTML = '<p style="text-align:center; padding:20px;">No flights found for this route. Try "Anywhere" as destination.</p>'; return; }
+
     // Find min price for badge
-    const minPrice = Math.min(...flights.map(f=>parseFloat(f.price)));
+    const minPrice = Math.min(...flights.map(f => parseFloat(f.price)));
 
     flights.slice(0, 30).forEach(f => {
         const isCheapest = parseFloat(f.price) === minPrice;
@@ -926,24 +926,24 @@ function renderFlights(flights) {
                    ${f._date ? `<small style="color:#d35400; display:block;">On ${f._date}</small>` : ''}
                    <h3 style="color:#0984e3; margin:0">₹${f.price}</h3>
                 </div>
-                <button class="primary-btn book-flight-btn" data-price="${f.price}" data-dest="${f.destination}" data-id="${f.id}" data-name="${f.source} to ${f.destination} ${f._date ? 'on '+f._date : ''}" data-type="flight">Book</button>
+                <button class="primary-btn book-flight-btn" data-price="${f.price}" data-dest="${f.destination}" data-id="${f.id}" data-name="${f.source} to ${f.destination} ${f._date ? 'on ' + f._date : ''}" data-type="flight">Book</button>
             </div>
         `;
         list.appendChild(div);
     });
-    
+
     document.querySelectorAll('.book-flight-btn').forEach(btn => {
         btn.onclick = (e) => {
             const t = e.target.dataset.type;
             const nm = e.target.dataset.name;
             const pr = e.target.dataset.price;
             const id = e.target.dataset.id;
-            
-            if(t==='bus') bookingWrapper(() => bookBus(id, nm, pr), pr, nm);
-            if(t==='train') bookingWrapper(() => bookTrain(id, nm, pr), pr, nm);
-            if(t==='flight') bookingWrapper(() => bookFlight(id, nm, pr), pr, nm);
-            if(t==='hotel') bookingWrapper(() => bookHotel(id, nm, pr), pr, nm);
-            if(t==='food') bookingWrapper(() => bookFood(id, nm, pr), pr, nm);
+
+            if (t === 'bus') bookingWrapper(() => bookBus(id, nm, pr), pr, nm);
+            if (t === 'train') bookingWrapper(() => bookTrain(id, nm, pr), pr, nm);
+            if (t === 'flight') bookingWrapper(() => bookFlight(id, nm, pr), pr, nm);
+            if (t === 'hotel') bookingWrapper(() => bookHotel(id, nm, pr), pr, nm);
+            if (t === 'food') bookingWrapper(() => bookFood(id, nm, pr), pr, nm);
         };
     });
 }
@@ -951,48 +951,48 @@ function renderFlights(flights) {
 function renderRecommendation(items, type) {
     const listId = type === 'Flight' ? 'flight-recommendation' : (type === 'Bus' ? 'bus-recommendation' : 'train-recommendation');
     const contentId = type === 'Flight' ? 'rec-flight-content' : (type === 'Bus' ? 'rec-bus-content' : 'rec-train-content');
-    const recDiv = el(listId); 
-    if(!items || items.length === 0 || !recDiv) { if(recDiv) hide(listId); return; }
-    
+    const recDiv = el(listId);
+    if (!items || items.length === 0 || !recDiv) { if (recDiv) hide(listId); return; }
+
     // Best Value logic: simple weighted score based on price and duration. lower is better.
     const getMins = (str) => {
         let h = 0, m = 0;
         const hMatch = str.match(/(\d+)h/);
         const mMatch = str.match(/(\d+)m/);
-        if(hMatch) h = parseInt(hMatch[1]);
-        if(mMatch) m = parseInt(mMatch[1]);
+        if (hMatch) h = parseInt(hMatch[1]);
+        if (mMatch) m = parseInt(mMatch[1]);
         return h * 60 + m;
     };
-    
+
     let best = items[0];
     let bestScore = Infinity;
-    
+
     items.forEach(item => {
         const pr = parseFloat(item.price);
         const dur = getMins(item.duration);
         // We value 1 hour around 500 Rs for comparison
         const score = pr + (dur / 60) * 500;
-        if(score < bestScore) {
+        if (score < bestScore) {
             bestScore = score;
             best = item;
         }
     });
 
     show(listId);
-    
+
     let title = '', subtitle = '', policy = '';
     let btnClass = '';
-    if(type === 'Flight') {
+    if (type === 'Flight') {
         title = best.airline; subtitle = `${best.source} ➝ ${best.destination}`; policy = best.cancellation_policy;
         btnClass = `book-flight-btn`;
-    } else if(type === 'Bus') {
+    } else if (type === 'Bus') {
         title = best.name; subtitle = `${best.source} ➝ ${best.destination}`; policy = best.amenities ? 'Amenities Included' : 'Standard';
         btnClass = `select-btn`;
     } else if (type === 'Train') {
         title = best.name; subtitle = `${best.source} ➝ ${best.destination}`; policy = best.status;
         btnClass = `select-btn`;
     }
-    
+
     el(contentId).innerHTML = `
         <div style="display:flex; justify-content:space-between; align-items:center;">
             <div>
@@ -1005,41 +1005,41 @@ function renderRecommendation(items, type) {
             </div>
             <div style="text-align:right">
                 <h2 style="color:#27ae60; margin:0">₹${best.price}</h2>
-                <button class="primary-btn small-btn ${btnClass}" data-id="${best.id}" data-name="${best.name || best.airline} ${best._date ? '('+best._date+')':''}" data-price="${best.price}" data-type="${type.toLowerCase()}">Best Value</button>
+                <button class="primary-btn small-btn ${btnClass}" data-id="${best.id}" data-name="${best.name || best.airline} ${best._date ? '(' + best._date + ')' : ''}" data-price="${best.price}" data-type="${type.toLowerCase()}">Best Value</button>
             </div>
         </div>
     `;
-    
+
     // Attach event dynamically to the injected button
     const btnNode = el(contentId).querySelector('button');
     btnNode.onclick = (e) => {
         const pr = e.target.dataset.price;
         const nm = e.target.dataset.name;
         const id = e.target.dataset.id;
-        if(type === 'Bus') selectBus(id, nm, pr);
-        if(type === 'Train') bookingWrapper(() => bookTrain(id, nm, pr), pr, nm);
-        if(type === 'Flight') bookingWrapper(() => bookFlight(id, nm, pr), pr, nm);
+        if (type === 'Bus') selectBus(id, nm, pr);
+        if (type === 'Train') bookingWrapper(() => bookTrain(id, nm, pr), pr, nm);
+        if (type === 'Flight') bookingWrapper(() => bookFlight(id, nm, pr), pr, nm);
     };
 }
 
 function renderHotels(hotels) {
     const list = el('hotel-list'); list.innerHTML = '';
     console.log("Rendering hotels:", hotels.length);
-    
-    if(!hotels || hotels.length === 0) { 
-        list.innerHTML = '<div style="grid-column:1/-1; text-align:center; padding:20px; color:#636e72"><h3>No hotels found in this location.</h3><p>Try searching for "All Locations" or popular cities like Goa, Mumbai.</p></div>'; 
-        return; 
+
+    if (!hotels || hotels.length === 0) {
+        list.innerHTML = '<div style="grid-column:1/-1; text-align:center; padding:20px; color:#636e72"><h3>No hotels found in this location.</h3><p>Try searching for "All Locations" or popular cities like Goa, Mumbai.</p></div>';
+        return;
     }
 
     hotels.slice(0, 30).forEach(h => {
-        const discount = Math.floor(Math.random() * 20) + 5; 
-        
+        const discount = Math.floor(Math.random() * 20) + 5;
+
         // Safety check for amenities
         let amenityHTML = '';
-        if(h.amenities && typeof h.amenities === 'string') {
-            amenityHTML = h.amenities.split(',').slice(0,3).map(a => `<span class="amenity-tag">${a.trim()}</span>`).join('');
+        if (h.amenities && typeof h.amenities === 'string') {
+            amenityHTML = h.amenities.split(',').slice(0, 3).map(a => `<span class="amenity-tag">${a.trim()}</span>`).join('');
         }
-        
+
         const div = document.createElement('div'); div.className = 'card hotel-card'; // Added hotel-card class
         div.innerHTML = `
             <div style="position:relative">
@@ -1059,11 +1059,11 @@ function renderHotels(hotels) {
                 <div style="display:flex; justify-content:space-between; align-items:end; margin-top:15px; border-top:1px solid #eee; padding-top:10px">
                     <div>
                         ${h._date ? `<small style="color:#d35400; display:block;">From ${h._date}</small>` : ''}
-                        <span style="display:block; text-decoration:line-through; font-size:0.8rem; color:#aaa">₹${Math.floor(h.price_per_night*1.2)}</span>
+                        <span style="display:block; text-decoration:line-through; font-size:0.8rem; color:#aaa">₹${Math.floor(h.price_per_night * 1.2)}</span>
                         <h3 style="margin:0; color:#e17055">₹${h.price_per_night}</h3>
                         <small style="color:#aaa">per night</small>
                     </div>
-                    <button class="primary-btn book-hotel-btn" data-price="${h.price_per_night}" data-id="${h.id}" data-name="${h.name} ${h._date ? 'from '+h._date : ''}" data-type="hotel">Reserve</button>
+                    <button class="primary-btn book-hotel-btn" data-price="${h.price_per_night}" data-id="${h.id}" data-name="${h.name} ${h._date ? 'from ' + h._date : ''}" data-type="hotel">Reserve</button>
                 </div>
             </div>
         `;
@@ -1075,7 +1075,7 @@ function renderHotels(hotels) {
 
 function renderFoods(foods) {
     const list = el('food-list'); list.innerHTML = '';
-    if(!foods || foods.length === 0) { list.innerHTML = '<p>No food items found.</p>'; return; }
+    if (!foods || foods.length === 0) { list.innerHTML = '<p>No food items found.</p>'; return; }
 
     foods.slice(0, 30).forEach(f => {
         const div = document.createElement('div'); div.className = 'card';
@@ -1099,18 +1099,18 @@ function renderFoods(foods) {
 
 function renderGlobal(data, keyword) {
     const list = el('global-search-list'); list.innerHTML = '';
-    
+
     let totalResults = 0;
     for (const key in data) {
         totalResults += data[key].length;
     }
 
-    if(totalResults === 0) { list.innerHTML = '<p>No results found across categories.</p>'; return; }
-    
+    if (totalResults === 0) { list.innerHTML = '<p>No results found across categories.</p>'; return; }
+
     // Helper to render mixed card
     const makeCard = (item, type, title, subtitle, price, idLabel) => {
         const div = document.createElement('div'); div.className = 'card slide-in';
-        let icon = type==='bus'?'fa-bus':(type==='flight'?'fa-plane':(type==='hotel'?'fa-hotel':(type==='train'?'fa-train':'fa-hamburger')));
+        let icon = type === 'bus' ? 'fa-bus' : (type === 'flight' ? 'fa-plane' : (type === 'hotel' ? 'fa-hotel' : (type === 'train' ? 'fa-train' : 'fa-hamburger')));
         div.innerHTML = `
             <div style="flex:1">
                 <span style="font-size:0.7rem; text-transform:uppercase; font-weight:bold; color:var(--primary-color); letter-spacing:1px"><i class="fas ${icon}"></i> ${type}</span>
@@ -1125,11 +1125,11 @@ function renderGlobal(data, keyword) {
         list.appendChild(div);
     };
 
-    if(data.buses) data.buses.forEach(b => makeCard(b, 'bus', b.name, `${b.source} to ${b.destination}`, b.price, 'id'));
-    if(data.trains) data.trains.forEach(t => makeCard(t, 'train', t.name, `${t.source} to ${t.destination} • ${t.status}`, t.price, 'id'));
-    if(data.flights) data.flights.forEach(f => makeCard(f, 'flight', f.airline, `${f.source} to ${f.destination}`, f.price, 'flight_id'));
-    if(data.hotels) data.hotels.forEach(h => makeCard(h, 'hotel', h.name, `${h.location} • ${h.rating}⭐`, h.price_per_night, 'id'));
-    if(data.foods) data.foods.forEach(f => makeCard(f, 'food', f.name, `${f.restaurant} • ${f.type}`, f.price, 'id'));
+    if (data.buses) data.buses.forEach(b => makeCard(b, 'bus', b.name, `${b.source} to ${b.destination}`, b.price, 'id'));
+    if (data.trains) data.trains.forEach(t => makeCard(t, 'train', t.name, `${t.source} to ${t.destination} • ${t.status}`, t.price, 'id'));
+    if (data.flights) data.flights.forEach(f => makeCard(f, 'flight', f.airline, `${f.source} to ${f.destination}`, f.price, 'flight_id'));
+    if (data.hotels) data.hotels.forEach(h => makeCard(h, 'hotel', h.name, `${h.location} • ${h.rating}⭐`, h.price_per_night, 'id'));
+    if (data.foods) data.foods.forEach(f => makeCard(f, 'food', f.name, `${f.restaurant} • ${f.type}`, f.price, 'id'));
 
     document.querySelectorAll('.book-global-btn').forEach(btn => {
         btn.onclick = (e) => {
@@ -1138,11 +1138,11 @@ function renderGlobal(data, keyword) {
             const price = e.target.dataset.price;
             const id = e.target.dataset.id;
 
-            if(type === 'bus') bookingWrapper(() => bookBus(id, name, price), price, name);
-            else if(type === 'train') bookingWrapper(() => bookTrain(id, name, price), price, name);
-            else if(type === 'flight') bookingWrapper(() => bookFlight(id, name, price), price, name);
-            else if(type === 'hotel') bookingWrapper(() => bookHotel(id, name, price), price, name);
-            else if(type === 'food') bookingWrapper(() => bookFood(id, name, price), price, name);
+            if (type === 'bus') bookingWrapper(() => bookBus(id, name, price), price, name);
+            else if (type === 'train') bookingWrapper(() => bookTrain(id, name, price), price, name);
+            else if (type === 'flight') bookingWrapper(() => bookFlight(id, name, price), price, name);
+            else if (type === 'hotel') bookingWrapper(() => bookHotel(id, name, price), price, name);
+            else if (type === 'food') bookingWrapper(() => bookFood(id, name, price), price, name);
         };
     });
 }

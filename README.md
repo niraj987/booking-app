@@ -14,14 +14,22 @@ A comprehensive travel booking application that allows users to easily book flig
 - **Backend:** Python (Flask)
 - **Database:** CSV files pandas integration 
 
-## How to Run Locally
+### How to Run Locally
 
-### Backend
+We have provided a convenient `start.bat` script to launch both the backend and frontend simultaneously.
+
+1. Double-click on `start.bat` in the root folder.
+2. The frontend will be available at `http://127.0.0.1:8080`.
+3. The backend API will run on `http://127.0.0.1:5000`.
+
+Alternatively, to run manually:
+
+**Backend**
 1. Navigate to the `backend` directory.
 2. Install requirements: `pip install -r requirements.txt`
 3. Run the Flask server: `python app.py`
 
-### Frontend
+**Frontend**
 1. Navigate to the `frontend` directory.
-2. Run a local HTTP server: `python -m http.server 8000`
-3. Open `http://localhost:8000/` in your browser.
+2. Run a local HTTP server: `python -m http.server 8080`
+3. Open `http://127.0.0.1:8080/` in your browser.
